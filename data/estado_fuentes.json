@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:19:53-04:00",
+  "generated_at": "2026-11-28T22:39:12-04:00",
   "sources": [
     {
       "id": "fb_abc",
@@ -10,12 +10,12 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/659633585_1374208218069011_4187538719964103958_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1600&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=qPw8tihbAK0Q7kNvwH7NvQf&_nc_oc=Adr2DW6AM6wnQA1vwpskSPlhua4bkPL1UbPFW7ql-t4yKQEI5cv9yNOgx5ZaIrRh_1c&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&_nc_gid=MR_huTbkJEHgp8iIhnhyBw&_nc_ss=7f389&oh=00_AQXmN9LdR12G9hztXrfN1Swv10uz4TFLBkq-0kY0E29bOQ&oe=6B110FD8",
+      "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/659633585_1374208218069011_4187538719964103958_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1600&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=qPw8tihbAK0Q7kNvwFPf5SF&_nc_oc=AdqVeI2YvVoBc-4NRe2Jr-cAaoc0XEc-GLWraZRc6dXX1rpL7f_zFHGJnn3OQyikrmI&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=dTMoAjWA5Ust5HAJC7Wu3w&_nc_ss=7f389&oh=00_AQWsMzhyi4GP6WEQv_feUsA7BmYvsVT6bJKvcWbfXtbZWQ&oe=6B114818",
       "status": "ok",
       "raw_items": 1,
       "alerts": 1,
       "rejected": 0,
-      "images_detected": 4,
+      "images_detected": 5,
       "videos_detected": 0,
       "rejected_samples": [],
       "error": null
@@ -29,15 +29,30 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=fI-Q3m1MkS4Q7kNvwE8-5wq&_nc_oc=Adruwso-w7ZITy7pckz2lvxhWpLP2JhxlpGyky-72OB6aw8Qmcmxy80ji56vw4ZgRQs&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=m__ubneoTkaVzxOmm0BR2g&_nc_ss=7f389&oh=00_AQWS1TOa5SWWE72HgRPfZxkUJ9ylmzOzzQJNfnPcdaNmnw&oe=6B114B6B",
+      "status": "ok",
+      "raw_items": 1,
       "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
+      "rejected": 1,
+      "images_detected": 6,
       "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fbolivia.transito%2F' | Vista previa de la página: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (France) 中文(简体) العربية '"
+      "rejected_samples": [
+        {
+          "reason": "relevancia_vial_insuficiente",
+          "relevance_score": 25,
+          "filter_reasons": [
+            "contexto_vial:4",
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02yH5PBVXqYRws5JyQ2AJUohxQBThbgMnKZKENei4KrCsvaonWYBKQQ6Vnt61iUknpl?__cft__[0]=AZhhI-Soo-A938gxCzQ3rj161XRlApcdLCHXVYIlXF1kmSZT7haoZqdpMUQXu8TIUzMQjKzKX9k_BkE22iB-cnVlLDtS3_E9KFvecm5F8KK_CjiFQet2zLpEAnVL-u8xLAFeuPexsJyO0M5acWj8bk_A1Kx8NmO3gqTaZBKK34bt1hl_4pQfdRJXNmE&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": false,
+          "has_image": true,
+          "text_preview": "🚌🛡️ PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 🇧🇴 ​Este 23 de noviembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Potosí,... 🚌🛡️ PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 🇧🇴 ​Este 23 de noviembre, la Dirección Departamental de Tránsito,... PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 ​Este 23 de noviembre, la Dirección Departamental de Tránsito, Transporte y Seguridad "
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_policia_boliviana",
@@ -75,7 +90,7 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
+      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FMunicipioLaPaz%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. VDB-IMH-PBRU Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -86,7 +101,7 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/845506952_1548647057282865_4991712260108151286_n.jpg?stp=dst-jpg_tt6&cstp=mx2001x2048&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=5TAANLughKoQ7kNvwFD060M&_nc_oc=Adq7iKxT394yghoGygZaimB2dsqgaCmXUVWed3DYNPh9Lhy24_ae0Waszywq3NEwEi0&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=WBzDfaJxACeVdy1szkYw6w&_nc_ss=7f389&oh=00_AQXNE2L1wRrfbuIYOYP_tuvwK4v4gZdnFisuY0Hhaokj7Q&oe=6B111EC0",
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/845506952_1548647057282865_4991712260108151286_n.jpg?stp=dst-jpg_tt6&cstp=mx2001x2048&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=5TAANLughKoQ7kNvwEaGX-F&_nc_oc=AdpNVqGMbiUtPxJetFlut7tPsx2Wz40RV6idtAgmBE5TxfAB_iQJxbuC-hNLaFWr6CU&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=R27JCrdxBfXdKz2kpTKURg&_nc_ss=7f389&oh=00_AQV0MlnOsYBUa5qZpj2Fn8bL0rG2g6tVvKHdyhS1DrH12g&oe=6B115700",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
@@ -101,11 +116,11 @@
             "fuente_oficial_facebook"
           ],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/AMUNLaPaz/posts/pfbid0dGHMPKiPVa5vp74me6yuZUexh7tbDzgSuc7QpdjE6PZvMqpt5wRU9nEFE4quvPaZl?__cft__[0]=AZhuLEJzsbLii4S59uJO1fLL5Wte7GsN3dcaUR4FbiW1o1TMHLCny57jvaJDPi8q333dEuhG_TBDQtZghTTPtXy_RJK5P4ZaR7EcHMlN5W1UDlsxyJgp_1dXAVc9c5uaaWI4r6nIUuriC9-Q7eignJUrWbkkW6xpZwe-aKMZpF5LKsyLldmm2uIiKEU&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/AMUNLaPaz/posts/pfbid0am9F5DK1XhfBqJSoPdoVa7KMPBXfb56EyCekVM2f1teaQiNV8ZkJn1ZcbnxdnAhNl?__cft__[0]=AZjM-r2oXlXLSV1B6o1M9GWQqUI71JRUV65X4S5dfcbO7tttlsfSn2YdmzUa4zGvlGs5AsH2opAVF76mpxv-bIBBfohG0UqFjG_qTZ1EDRwdvH3AXRsFkcSwx6mv9qaiFmB7zbL-7sbhqWfNgD0TkYKrJ0ruar3hSCw7l78arTR_OX7_SaUOuKgoeME&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": false,
           "has_image": true,
-          "text_preview": "Salud, deporte y mejores servicios: GAMLP lleva atención médica y devuelve una ambulancia operativa a Hampaturi Más información en 👉... Salud, deporte y mejores servicios: GAMLP lleva atención médica y devuelve una ambulancia operativa a Hampaturi Más información en https://amun.lapaz.bo/salud-deporte-y-mejores-servicios.../ Salud, deporte y mejores servicios: GAMLP lleva atención médica y devuelve una ambulancia operativa a Hampaturi Más información en https://amun.lapaz.bo/salud-deporte-y-mejores-servicios.../"
+          "text_preview": "La Paz: Dockweiler blinda Bs 750 millones contra el alivio tributario y sube hasta 60% el presupuesto vecinal Más información en 👉... La Paz: Dockweiler blinda Bs 750 millones contra el alivio tributario y sube hasta 60% el presupuesto vecinal Más información en https://amun.lapaz.bo/la-paz-dockweiler-blinda-bs-750.../ La Paz: Dockweiler blinda Bs 750 millones contra el alivio tributario y sube hasta 60% el presupuesto vecinal Más información en https://amun.lapaz.bo/la-paz-dockweiler-blinda-bs-750.../ Jajajajaja s"
         }
       ],
       "error": null
@@ -119,29 +134,27 @@
       "tier": 1,
       "region": "La Paz",
       "city": null,
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/768347805_1502232895265442_2186557397682008895_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=nwyYJJf3ZvMQ7kNvwEXib4h&_nc_oc=AdrtKEpHYOzgeubzLplQSbmekJdgRzwjyW3PE07Q0u44ST0KAQXLjmEbVXZ8xICaUGM&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=4jv90-OfwEUnnrSSSQLFww&_nc_ss=7f389&oh=00_AQUCTBJOCbJASxuDs_e3tlZe8k5rbRjkGkSZcIoDRTk5Ag&oe=6B1117B8",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/768347805_1502232895265442_2186557397682008895_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=nwyYJJf3ZvMQ7kNvwEVuTls&_nc_oc=Adom1tMVlyMuWJ34J4npVCxmvOeQU-9TYmqg431HSB2oXVKvYWiyZiS-Ls7yEsmfDv8&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=YJImpj9NNbVRxylC_sPUKA&_nc_ss=7f389&oh=00_AQXRahk6IxRMQywWXVCA14_iyZHTF7teMJALVvYBf5VfbQ&oe=6B114FF8",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
       "rejected": 1,
-      "images_detected": 6,
-      "videos_detected": 0,
+      "images_detected": 1,
+      "videos_detected": 1,
       "rejected_samples": [
         {
           "reason": "relevancia_vial_insuficiente",
-          "relevance_score": 41,
+          "relevance_score": 32,
           "filter_reasons": [
-            "contexto_vial:1",
             "evento:inundacion",
-            "terminos_viales:2",
             "fuente_oficial_facebook"
           ],
           "detected_event": "inundacion",
-          "url": "https://www.facebook.com/gobernaciondelapaz/posts/pfbid027K5PeGFEV7yq2CCmC1J4hLucHiFmPwwNPZzViayyhSjj7XD7yze3h95ACq7wHjExl?__cft__[0]=AZiISuk8iyQ6KBL-i4IAWvfpQ0EBGTQ_ZpxO0_kDBsAdnsfAsGi0K24qAy2GxXC-jL4n0LGSNiIqCJM3BOsAJAIhEUhoK9RtGD2lYkrfolduMDq0QZDHfByKgFTtaPJTeJF76lhMymIBy7GJqD_MHAKtG6mvXC0aS9o-p64rp-SCNPNWHT_JqHv2gaQ&__tn__=%2CO%2CP-R",
-          "published_at": "Puede ser una imagen de montaña y lago",
-          "has_video": false,
+          "url": "https://www.facebook.com/reel/1590249333137465/?__cft__[0]=AZjVinu3Tx6wu2y_RJy7_euSGQR5t8xoaE0IcYk_CvKgol_lQVLUhCuK44GMjNO11EE0mxSQ6Gru3MYFjIB9LdWexLKOmwE8oemkZTJef-mvSlFIMugkTbofiNjzPukUfaDH6cHv80hascUMrRkm8ucfTr_TgE_2vifw-J0HNjl7WEC7qKwy5Lcf2nERq-tgn3nV&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": true,
           "has_image": true,
-          "text_preview": "🚜🚧 ¡RESPUESTA INMEDIATA ANTE EMERGENCIA EN TIPUANI! La Gobernación, a través del SEDCAM y la Dirección de Riesgos, desplegó este sábado maquinaria y un equipo técnico hasta el municipio de... 🚜🚧 ¡RESPUESTA INMEDIATA ANTE EMERGENCIA EN TIPUANI! La Gobernación, a través del SEDCAM y la Dirección de Riesgos, desplegó este sábado maquinaria y un... ¡RESPUESTA INMEDIATA ANTE EMERGENCIA EN TIPUANI! La Gobernación, a través del SEDCAM y la Dirección de Riesgos, desplegó este sábado maquinaria y un equipo técnico hasta el "
+          "text_preview": "𝐆𝐨𝐛𝐞𝐫𝐧𝐚𝐜𝐢𝐨́𝐧 𝐝𝐞𝐬𝐩𝐥𝐢𝐞𝐠𝐚 𝐦𝐚𝐪𝐮𝐢𝐧𝐚𝐫𝐢𝐚 𝐞𝐧 𝐓𝐢𝐩𝐮𝐚𝐧𝐢 𝐲 𝐫𝐞𝐟𝐨𝐫𝐳𝐚𝐫𝐚́ 𝐝𝐞𝐟𝐞𝐧𝐬𝐢𝐯𝐨𝐬 𝐩𝐚𝐫𝐚 𝐩𝐫𝐞𝐯𝐞𝐧𝐢𝐫 𝐧𝐮𝐞𝐯𝐚𝐬 𝐚𝐟𝐞𝐜𝐭𝐚𝐜𝐢𝐨𝐧𝐞𝐬 𝐩𝐨𝐫 𝐫𝐢𝐚𝐝𝐚𝐬 La Gobernación de La Paz desplazó este sábado un equi… Ver más 𝐆𝐨𝐛𝐞𝐫𝐧𝐚𝐜𝐢𝐨́𝐧 𝐝𝐞𝐬𝐩𝐥𝐢𝐞𝐠𝐚 𝐦𝐚𝐪𝐮𝐢𝐧𝐚𝐫𝐢𝐚 𝐞𝐧 𝐓𝐢𝐩𝐮𝐚𝐧𝐢 𝐲 𝐫𝐞𝐟𝐨𝐫𝐳𝐚𝐫𝐚́ 𝐝𝐞𝐟𝐞𝐧𝐬𝐢𝐯𝐨𝐬 𝐩𝐚𝐫𝐚 𝐩𝐫𝐞𝐯𝐞𝐧𝐢𝐫 𝐧𝐮𝐞𝐯𝐚𝐬 𝐚𝐟𝐞𝐜𝐭𝐚𝐜𝐢𝐨𝐧𝐞𝐬 𝐩𝐨𝐫 𝐫𝐢𝐚𝐝𝐚𝐬 La Gobernación de La Paz desplazó este sábado un equi… Ver más Tenemos problemas para reproducir este video. Más información"
         }
       ],
       "error": null
@@ -155,13 +168,13 @@
       "tier": 1,
       "region": "La Paz",
       "city": "El Alto",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=swDPYlUh-4cQ7kNvwF5nwnI&_nc_oc=Adpn8OLK2tRGdkZNhlM137gEhf5PKCPnBNeLnAySYxYIB-Mx16lIQMV9eFIoHNnU4pc&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=YOcNApLSkn-YJ2yJEEAzxA&_nc_ss=7f389&oh=00_AQXkHFOhxHbEkQcND5P-IvZJU6Ky19gdYRCUSpPeDOHzuA&oe=6B112B40",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=swDPYlUh-4cQ7kNvwFV9o1l&_nc_oc=AdpgA3CBdAS8XkzMpagWdg1n396v7Grgst0l8RujW4qJGv_-j1uQCAeJ2hcNWCAqUhY&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=UawDngsidAdZPQIJ5cmb5A&_nc_ss=7f389&oh=00_AQWw9gFornYGLd7J7tRP9d-imGhzMqVgDIzgnPzZJ45lew&oe=6B116380",
       "status": "ok",
-      "raw_items": 2,
+      "raw_items": 1,
       "alerts": 0,
-      "rejected": 2,
-      "images_detected": 2,
-      "videos_detected": 2,
+      "rejected": 1,
+      "images_detected": 1,
+      "videos_detected": 1,
       "rejected_samples": [
         {
           "reason": "sin_senal_vial_en_el_texto",
@@ -170,24 +183,11 @@
             "fuente_oficial_facebook"
           ],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/reel/1225675516693258/?__cft__[0]=AZioK8VRWnoxckKl1YMM3iJPQ9MjDSrZFhB7bkEd7JyKfq2ldGD6K7Aw-mj52p1eDmbtO_-Rg2flWxsgX9fKZU9hjSxakpUTt9lmzklC-1PKnnjZ4gBuMbDslU9BNjFFKqHn0EYEuGQqKX7_To6c0-DZTvCdO2Af9eC1XGc6vAcmX5qNHpChWVdfSzOOkmOhVLb9&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/reel/1869158917765816/?__cft__[0]=AZgT-TWLLYstOTnNiTYQ05160uG85tgUPhFUB1Ofb_zGC0ImHt_y3-LL0y2INatQgqvk-ByQ2NhI3JkMytYJU5yRAqGHwO2-k0So59tqIoB6HHX6Ee65YC2wdac_QeLZGwBlnnnuLEoxJ43blmLF9kT4_3ObxCa84BFDC9lD6zwwiaRi3sK09Qi1piKSPxw37qBN&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": true,
           "has_image": true,
-          "text_preview": "¡SALUD CON ABASTECIMIENTO GARANTIZADO! 🏥 La Alcaldía culminó la entrega de material de limpieza y escritorio a 58 Centros de Salud, garantizando insumos para brindar una mejor atención a la... ¡SALUD CON ABASTECIMIENTO GARANTIZADO! 🏥 La Alcaldía culminó la entrega de material de limpieza y escritorio a 58 Centros de Salud, garantizando insumos..."
-        },
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 5,
-          "filter_reasons": [
-            "fuente_oficial_facebook"
-          ],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/reel/1225675516693258/?comment_id=1466439888948292&__cft__[0]=AZioK8VRWnoxckKl1YMM3iJPQ9MjDSrZFhB7bkEd7JyKfq2ldGD6K7Aw-mj52p1eDmbtO_-Rg2flWxsgX9fKZU9hjSxakpUTt9lmzklC-1PKnnjZ4gBuMbDslU9BNjFFKqHn0EYEuGQqKX7_To6c0-DZTvCdO2Af9eC1XGc6vAcmX5qNHpChWVdfSzOOkmOhVLb9&__tn__=R-R",
-          "published_at": null,
-          "has_video": true,
-          "has_image": true,
-          "text_preview": "¡SALUD CON ABASTECIMIENTO GARANTIZADO! 🏥 La Alcaldía culminó la entrega de material de limpieza y escritorio a 58 Centros de Salud, garantizando insumos para brindar una mejor atención a la... ¡SALUD CON ABASTECIMIENTO GARANTIZADO! 🏥 La Alcaldía culminó la entrega de material de limpieza y escritorio a 58 Centros de Salud, garantizando insumos..."
+          "text_preview": "¡IMPULSAMOS LA RED DE ATENCIÓN INTEGRAL PARA ADULTOS MAYORES! La Alcaldía fortalece la coordinación con asociaciones e instituciones de los 14 distritos para garanti… Ver más ¡IMPULSAMOS LA RED DE ATENCIÓN INTEGRAL PARA ADULTOS MAYORES! La Alcaldía fortalece la coordinación con asociaciones e instituciones de los 14 distritos para garanti… Ver más Tenemos problemas para reproducir este video. Más información"
         }
       ],
       "error": null
@@ -209,7 +209,7 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgamcochabamba%2F' | Vista previa de la página: 'Explora lo que más te gusta. Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste tu contraseña? Crear cuenta nueva Español English (US) Français (France) 中文(简体) العربية '"
+      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgamcochabamba%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. NEX-MGA-GPCM Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
     },
     {
       "id": "fb_gob_cbba",
@@ -220,7 +220,7 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": null,
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/279669759_364273245744401_480300021015194641_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=KcVv9pgQAfQQ7kNvwGN9-eY&_nc_oc=AdrNwVazb4IGyiijtaGWOGrk8wxWYc7Wdc80ed7A6RNcFy6EDZUGINAPPQyMmj_Fud8&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=vcOpforUZFDoHMCdNeqkkQ&_nc_ss=7f389&oh=00_AQW_oklpe7cvqwbgxTTKW8uk8ek49gB3cp9MkoqPgTj7ng&oe=6B1111D7",
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/279669759_364273245744401_480300021015194641_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=KcVv9pgQAfQQ7kNvwG71WSq&_nc_oc=AdpZXsGOL100XPxG7tpoWB9nlxfHnFPxS6s3BgXoRAE-0BnTdkO63tMrXcusMSlCLBU&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=G0pinRw1xZZ5icdcSse2OQ&_nc_ss=7f389&oh=00_AQX5CE-RMte18_wbJCTAex7ilsHw_vMb0MhTujj1Cu96oA&oe=6B114A17",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
@@ -235,7 +235,7 @@
             "fuente_oficial_facebook"
           ],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/reel/4788825621346138/?__cft__[0]=AZjNlJLQqsZULYnzU8jWngIJONxqVYNhZBpWwZOdRuGm7hyAr5AROmmjCae2ujr_BiASizWJnPcw4Vnal3XdwMVL9AckUsNNhn6JHccOrkkNamRRjk3uraE0ZOVbAHaJYLqDYiI5BvgPns3lm25l_Ln7AbmgfZn9mULWppAodJ84-qRjBMUj6zi4zjgILrozzFWJ&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/reel/4788825621346138/?__cft__[0]=AZiub4YCat-eJO0u49v8mvLEOnZIb0WuTOMtv2uCSfi0h1ns0pCBTEHqbWlfND6Zj62c_KqJ4g8bGaI_pKeOwiRgrVIJy4oq4Tn_xn7RHA35oh7MDJbmfL7rSiDvWsjcd0AJm6huDlubLkE-Gb8T2ypTNHyyJ4D5-fE2LkMb-_pkllNkuxTtlvTvvWKAqKf2fTBC&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": true,
           "has_image": true,
@@ -272,15 +272,42 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/634249713_1481918636648424_7729020261847016394_n.jpg?stp=dst-jpg_tt6&cstp=mx1264x1264&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=gCQ4CyXF3YsQ7kNvwHlFITM&_nc_oc=AdoMsAcAYgY5cbK3UMiOFdgnbxUhJCMxZ1BHg2vVYxWdWFWqllk3OgfDPmos0_gsgwo&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=8aAzlAQF15NHBbokxXkHZA&_nc_ss=7f389&oh=00_AQXnfPa20kyM6LBuFWI9i36kye4yZUiOIWnwnsSlCttHRA&oe=6B116B45",
+      "status": "ok",
+      "raw_items": 2,
       "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
-      "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
+      "rejected": 2,
+      "images_detected": 2,
+      "videos_detected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 5,
+          "filter_reasons": [
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/reel/1660344152211017/?__cft__[0]=AZiNkwa9dfbQmXu-4PRmZOWOPqy8AhIPSgMo5ucbPaKPP-D1E3QwddYmet74kXdGJAFhp9s0Zd6wqeK24HTK4aCGV3rA4_vJJyiiitnOjTAo3V5pttE2RlFWX00lqeoj3MWV6-hhEm3mo8GSBK8zTrEfaJGvVDeP9pjWYDhFR3nIGkSqMnDK87p2WifWtn_tTT_H&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "#Cochabamba | 𝟏𝟕𝟖 𝐍𝐔𝐄𝐕𝐎𝐒 𝐒𝐀𝐑𝐆𝐄𝐍𝐓𝐎𝐒 𝐒𝐄 𝐒𝐔𝐌𝐀𝐍 𝐀 𝐋𝐀𝐒 𝐅𝐔𝐄𝐑𝐙𝐀𝐒 𝐏𝐎𝐋𝐈𝐂𝐈𝐀𝐋𝐄𝐒 𝐄𝐍 𝐂𝐎𝐂𝐇𝐀𝐁𝐀𝐌𝐁𝐀 ​Bajo los lineamientos de nuestro Sr. Comandante Departamenta… Ver más #Cochabamba | 𝟏𝟕𝟖 𝐍𝐔𝐄𝐕𝐎𝐒 𝐒𝐀𝐑𝐆𝐄𝐍𝐓𝐎𝐒 𝐒𝐄 𝐒𝐔𝐌𝐀𝐍 𝐀 𝐋𝐀𝐒 𝐅𝐔𝐄𝐑𝐙𝐀𝐒 𝐏𝐎𝐋𝐈𝐂𝐈𝐀𝐋𝐄𝐒 𝐄𝐍 𝐂𝐎𝐂𝐇𝐀𝐁𝐀𝐌𝐁𝐀 ​Bajo los lineamientos de nuestro Sr. Comandante Departamenta… Ver más Bienvebidos a las filas de mi Institucion verde olivo Tenemos problemas para reproducir este video. Más información Ver más comentarios Rita Lau Rita Ver las 3 respuestas"
+        },
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 5,
+          "filter_reasons": [
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/reel/1660344152211017/?comment_id=2379137206252644&__cft__[0]=AZiNkwa9dfbQmXu-4PRmZOWOPqy8AhIPSgMo5ucbPaKPP-D1E3QwddYmet74kXdGJAFhp9s0Zd6wqeK24HTK4aCGV3rA4_vJJyiiitnOjTAo3V5pttE2RlFWX00lqeoj3MWV6-hhEm3mo8GSBK8zTrEfaJGvVDeP9pjWYDhFR3nIGkSqMnDK87p2WifWtn_tTT_H&__tn__=R-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "#Cochabamba | 🎓 𝟏𝟕𝟖 𝐍𝐔𝐄𝐕𝐎𝐒 𝐒𝐀𝐑𝐆𝐄𝐍𝐓𝐎𝐒 𝐒𝐄 𝐒𝐔𝐌𝐀𝐍 𝐀 𝐋𝐀𝐒 𝐅𝐔𝐄𝐑𝐙𝐀𝐒 𝐏𝐎𝐋𝐈𝐂𝐈𝐀𝐋𝐄𝐒 𝐄𝐍 𝐂𝐎𝐂𝐇𝐀𝐁𝐀𝐌𝐁𝐀 👮‍♂️🇧🇴 ​Bajo los lineamientos de nuestro Sr. Comandante Departamental de Policía Cochabamba, Cnl. MSc. CAD. Henry... #Cochabamba | 🎓 𝟏𝟕𝟖 𝐍𝐔𝐄𝐕𝐎𝐒 𝐒𝐀𝐑𝐆𝐄𝐍𝐓𝐎𝐒 𝐒𝐄 𝐒𝐔𝐌𝐀𝐍 𝐀 𝐋𝐀𝐒 𝐅𝐔𝐄𝐑𝐙𝐀𝐒 𝐏𝐎𝐋𝐈𝐂𝐈𝐀𝐋𝐄𝐒 𝐄𝐍 𝐂𝐎𝐂𝐇𝐀𝐁𝐀𝐌𝐁𝐀 👮‍♂️🇧🇴 ​Bajo los lineamientos de nuestro Sr. Comandante..."
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_terminal_cbba",
@@ -310,12 +337,12 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=q_F918lhDAcQ7kNvwGILId6&_nc_oc=AdrGHNUWmtDOxLFkIXXHvmvTcjiH7-7G1tvvKGDM3q4CGI1D9SYuHDHq_kiOMBae7ts&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=d4Qjjhia-CQcT7WeUf3H2g&_nc_ss=7f389&oh=00_AQWJC3XKvgyshpfftT3u9KiCWMJI2BPwvu_fNe7IfRBIXw&oe=6B110997",
+      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=CJFwxz9ha18Q7kNvwHpTUqh&_nc_oc=AdpJAaQCZu-HEsYGkyY4MTg4n2uhxfudbn0hf8MBmJjrWn1ARANVLfdR0Nz9__mUi8c&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=A4NNHlknBUupYSU7XiwQLQ&_nc_ss=7f389&oh=00_AQXLMTXeqVL_Bv7RDpSjAECDBLg49j7T6zrbtvDu_dhvuA&oe=6B117A17",
       "status": "ok",
-      "raw_items": 1,
-      "alerts": 1,
+      "raw_items": 2,
+      "alerts": 2,
       "rejected": 0,
-      "images_detected": 6,
+      "images_detected": 7,
       "videos_detected": 0,
       "rejected_samples": [],
       "error": null
@@ -329,15 +356,44 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/696497519_1292090033039124_5001391766428296422_n.jpg?stp=dst-jpg_tt6&cstp=mx1313x1313&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=xgJU_qNCYAEQ7kNvwGyyEIC&_nc_oc=AdpZfs3L5ObNCX0SQRNYjaNRHt74puQv4ViFQv0gJHqOPFQxczm2mqutaQEo507Y0Zs&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=6VBFMHkyYBaCom-lqXsdDw&_nc_ss=7f389&oh=00_AQVKaJJiXhZvm5QT9sF9Nib1HLZipagz24ehNk40VWcSEA&oe=6B116D91",
+      "status": "ok",
+      "raw_items": 2,
       "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
-      "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
+      "rejected": 2,
+      "images_detected": 2,
+      "videos_detected": 2,
+      "rejected_samples": [
+        {
+          "reason": "relevancia_vial_insuficiente",
+          "relevance_score": 15,
+          "filter_reasons": [
+            "contexto_vial:2",
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/reel/2209133783006438/?__cft__[0]=AZi-TaP6CmlPAqynWOicEpQQK-ykQ7dW-rRFvbK59pp0_ZciXN5CD7Wm5WtUvjxCsEwubhnLRECopvFlBhj94BLPA5xY9tTbkoYW66xdAF1gKpSAHJyxRrwEAWxsFXNkp2Jh72DdBIr4at5ilQdfoaY10gTcsKbdFDJ8e2TeuL0EbwU0rOdxCoJ1b9Coy54NpHJD&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "¡Las calles son para transitar! En atención a las denuncias ciudadanas, realizamos control vial ante la ocupación de la vía pública por comerciantes que obstaculizan … Ver más ¡Las calles son para transitar! En atención a las denuncias ciudadanas, realizamos control vial ante la ocupación de la vía pública por comerciantes que obstaculizan … Ver más Bien estaba esperando los tres Doritos Después Tenemos problemas para reproducir este video. Más información Ver más comentarios Pao Coronado"
+        },
+        {
+          "reason": "relevancia_vial_insuficiente",
+          "relevance_score": 20,
+          "filter_reasons": [
+            "contexto_vial:3",
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/reel/2209133783006438/?comment_id=1719213349768399&__cft__[0]=AZi-TaP6CmlPAqynWOicEpQQK-ykQ7dW-rRFvbK59pp0_ZciXN5CD7Wm5WtUvjxCsEwubhnLRECopvFlBhj94BLPA5xY9tTbkoYW66xdAF1gKpSAHJyxRrwEAWxsFXNkp2Jh72DdBIr4at5ilQdfoaY10gTcsKbdFDJ8e2TeuL0EbwU0rOdxCoJ1b9Coy54NpHJD&__tn__=R-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "🚧 ¡Las calles son para transitar! En atención a las denuncias ciudadanas, realizamos control vial ante la ocupación de la vía pública por comerciantes que obstaculizan la circulación peatonal y... 🚧 ¡Las calles son para transitar! En atención a las denuncias ciudadanas, realizamos control vial ante la ocupación de la vía pública por comerciantes..."
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_gob_scz",
@@ -348,15 +404,42 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": null,
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=bGKQKrmRCxIQ7kNvwHrxxff&_nc_oc=Adqkdj6358MLH_RTn8kmUpigVarETQ7TtKuQGslPyXOxgjU1_0ZJb_tY4PPz6B-cmDc&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=IqzhPaaPao73jcNkCO0HEQ&_nc_ss=7f389&oh=00_AQUdZisWfg8xyDaiNvpiabQg1k30mThxwfIHs9tc2ChvIw&oe=6B11573E",
+      "status": "ok",
+      "raw_items": 2,
       "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
+      "rejected": 2,
+      "images_detected": 3,
       "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 5,
+          "filter_reasons": [
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/GobSantaCruz/posts/pfbid0sPU5oXysCHHvS4Yx6S9otyYAjNGb2Gp8iaEpZWBLsxHc2BZdT39BFxgoTd15pyShl?__cft__[0]=AZhnruC9nD-i7fxA_kAWDeIa5_RbNo91yjSdoFCuS59nwpRPTXu8neKMKBEfOh4WqtIK-miq-10sn1uT2oGa53nmouJjLPPvr-E4OW7lOeLvXVZ-UJpUraIopiMt3pabQTVM7yFXsYPNC1AkyIaox8jyllmjhOJFa5V0-VNlYWgwKMN8FiMyvA5gMkQ&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": false,
+          "has_image": true,
+          "text_preview": "ESTÁS INVITADO A HACKEAR LA GOBERNACIÓN DE SANTA CRUZ Premiamos la curiosidad y no la vamos a castigar. Lanzamos el Programa de Divulgación Responsable (VDP), un canal oficial para que... ESTÁS INVITADO A HACKEAR LA GOBERNACIÓN DE SANTA CRUZ Premiamos la curiosidad y no la vamos a castigar. Lanzamos el Programa de Divulgación Responsable... ESTÁS INVITADO A HACKEAR LA GOBERNACIÓN DE SANTA CRUZ Premiamos la curiosidad y no la vamos a castigar. Lanzamos el Programa de Divulgación Responsable (VDP), un canal oficial p"
+        },
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 5,
+          "filter_reasons": [
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/GobSantaCruz/posts/pfbid0sPU5oXysCHHvS4Yx6S9otyYAjNGb2Gp8iaEpZWBLsxHc2BZdT39BFxgoTd15pyShl?comment_id=1861454485046423&__cft__[0]=AZhnruC9nD-i7fxA_kAWDeIa5_RbNo91yjSdoFCuS59nwpRPTXu8neKMKBEfOh4WqtIK-miq-10sn1uT2oGa53nmouJjLPPvr-E4OW7lOeLvXVZ-UJpUraIopiMt3pabQTVM7yFXsYPNC1AkyIaox8jyllmjhOJFa5V0-VNlYWgwKMN8FiMyvA5gMkQ&__tn__=R-R",
+          "published_at": null,
+          "has_video": false,
+          "has_image": true,
+          "text_preview": "ESTÁS INVITADO A HACKEAR LA GOBERNACIÓN DE SANTA CRUZ Premiamos la curiosidad y no la vamos a castigar. Lanzamos el Programa de Divulgación Responsable... ESTÁS INVITADO A HACKEAR LA GOBERNACIÓN DE SANTA CRUZ Premiamos la curiosidad y no la vamos a castigar. Lanzamos el Programa de Divulgación Responsable (VDP), un canal oficial para que investigadores, estudiantes y apasionados de la ciberseguridad nos ayuden a proteger los servicios que usan millones de cruceños todos los días. Documentás el hallazgo y el equipo "
+        }
+      ],
+      "error": null
     },
     {
       "id": "web_abc",
@@ -369,9 +452,9 @@
       "city": null,
       "icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "status": "ok",
-      "raw_items": 8,
+      "raw_items": 7,
       "alerts": 4,
-      "rejected": 4,
+      "rejected": 3,
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [
@@ -391,21 +474,17 @@
         },
         {
           "reason": "relevancia_vial_insuficiente",
-          "relevance_score": 49,
+          "relevance_score": 8,
           "filter_reasons": [
-            "contexto_vial:3",
-            "via_detectada:12",
-            "kilometro_detectado",
-            "terminos_viales:3",
-            "accion_social:1",
+            "contexto_vial:1",
             "fuente_oficial_web"
           ],
           "detected_event": "otro",
-          "url": "https://www.abc.gob.bo/wp-content/uploads/2025/10/Mapa-Oficial-2026-1-1-scaled.png",
+          "url": "https://www.abc.gob.bo/tramitev2/certificacion-de-transitabilidad/",
           "published_at": null,
           "has_video": false,
           "has_image": false,
-          "text_preview": "�PNG \u001a \u0000\u0000\u0000 IHDR\u0000\u0000\u0007�\u0000\u0000 \u0000\b\u0006\u0000\u0000\u0000�g\u001a<\u0000\u0000\u0000 pHYs\u0000\u0000\u000e�\u0000\u0000\u000e�\u0001�+\u000e\u001b\u0000\u0000 \u0000IDATx����ʮ&�\u0001IJe�����3��~\u0013 3�g�^v��L�\u000f\u0000ycR�T*���\u0011aW�D&�yA\u0002 n�����[0$�\b@D\u0010I�+R�[%m�O)\u0001�i�È���O�Ϙ���\b\u0000A��߉$�������\"\u0000{/���)A�\u00006\u000eQ\u0012V� ��'����\u0017\u000e(ApI붍@ \u0000!\u0004\u0010Q +\"\u0002�v,s{6 A\"���\u001a�9��L\u0004�Ț�%\u0010f `�މɧ\u0012�\u0019 zpԎQJ b�޿H�_N��n@h��BD��C ��6�o_SHl/\u000e\"b۳�\u00030��W���|���:��Z�v�ٯck��y��\u0010�]k D�w��I\u0004�$Σk^-H1!�h<.�9v~Wƨ���~�6\u0017 ��Ҟ�WA�Iyj�H)UϖrM�ƈ�\u0018�<�\u0016�x�'����3�Ϸ�\u001b�+�(�Q^;�\u0006 X;��ݬ�\u00011\u0013�\u00038�m\u0003�[yF\u0018���D �\u0010���׍���\u000f\u0000���S\u0004I\"b�����+�\"ňTͻ�3��L����$YĸȚ�zM/<�/L ny' ��#�w^�\u0018�r������u�)���L�:�iȫ\u0000��@����"
+          "text_preview": "Sitio oficial del Estado Plurinacional de Bolivia Uso de .gob.bo Los portales oficiales del Estado Plurinacional de Bolivia emplean el dominio .gob.bo de forma exclusiva. Uso de https:// Los portales oficiales incorporan en sus direcciones el protocolo https:// y/o muestran un candado en la barra de direccion del navegador. Esto significa que estás conectado a un dominio .gob.bo de manera segura. Se sugiere compartir información sensible únicamnete con portales oficiales asegurados. ABC Administradora Boliviana de "
         }
       ],
       "error": null
@@ -461,7 +540,7 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "sin respuesta tras 2 intentos (55s en total, timeouts de 18s y 36s) — no parece ser lentitud puntual, el sitio no contesta dentro de ese margen"
+      "error": "sin respuesta tras 2 intentos (54s en total, timeouts de 18s y 36s) — no parece ser lentitud puntual, el sitio no contesta dentro de ese margen"
     },
     {
       "id": "web_amun",
@@ -480,7 +559,7 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "sin respuesta tras 2 intentos (55s en total, timeouts de 18s y 36s) — no parece ser lentitud puntual, el sitio no contesta dentro de ese margen"
+      "error": "sin respuesta tras 2 intentos (54s en total, timeouts de 18s y 36s) — no parece ser lentitud puntual, el sitio no contesta dentro de ese margen"
     },
     {
       "id": "web_cbba",
@@ -566,7 +645,7 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=9bZ1505LXaoQ7kNvwGjijl-&_nc_oc=AdoVeGpB06WKGqlw-ocNO4Kv0L8V3iGRdZbIsx1wF8Qj-XACjkGSlijXolQAmlbHEB8&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_ss=7f389&oh=00_AQVtRSvDzCr-2xLOGcvKYMfkFQqfAABlLM8gO8vwIGnjGg&oe=6B32CC7A",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=9bZ1505LXaoQ7kNvwEbPMHn&_nc_oc=AdpphTsmidet_Rp-Z9wiLYzwza_VIuDic4CpTsPQnd6VQINvswrOGH4VJnDiJiFMhQI&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_ss=7f389&oh=00_AQVrcKi0bZOWdYe-zcYmpyIGmxk2f5IiHIFNpAjb-Cb9lA&oe=6B3304BA",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
@@ -579,11 +658,11 @@
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/RedUnotv/posts/pfbid0iUo3kiL75Q61RBSVzi6MnpPWa2KBMpxEAt1MDi88ePprxucNgvXNTGyFh5aSejStl?__cft__[0]=AZiDiH68zlCGutWGwLOwqT261Y0avf0EAof38zDe92h7xXR2d9ZT80HYO2gqSFb75bc04pborStA6dlx8-M13EmMfiRne2-5p3FIBt74inX6QLPkzeRCINpdw-1kP2O3vTI5lHtUuqJsK2Il9MiYQZrlSbzvv9LKaz80coUYc09jUm3zO73J6x3Mw5Y&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/RedUnotv/posts/pfbid0SHb551FQwSxuUitWSJ7Nb3fwVMWJpty3RS3XqnLbE15fXitkT7Ap2RkxzB78xCAol?__cft__[0]=AZgeVJWlgMUeilXR0QED9GqJA9JNo8NRqCG3KmWU7Is9qRFg6pFpHoTj9ekXWxOMIoEPx093RkZJ1Wf2bbHyt2PMpFvwC5Je5ReiHiaXU92j1USg8-oogsQK_gs4dZGOLTRVSS-Gx8CXFtzFRd9Pvm62Dyj1w-jyR8-Mt2KrWvHTI5TmPpAvhgMvHBY&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": false,
           "has_image": true,
-          "text_preview": "👉📲 https://r-1.tv/3ac20a Los recursos podrán destinarse a la compra de insumos, maquinaria, equipos y ampliación de negocios. https://r-1.tv/3ac20a Los recursos podrán destinarse a la compra de insumos, maquinaria, equipos y ampliación de negocios."
+          "text_preview": "#Deportes | Una noche complicada vivió el conjunto refinero en la Villa Imperial. El equipo cruceño apostó por varios jóvenes en su alineación, pero terminó superado por un rival contundente que... #Deportes | Una noche complicada vivió el conjunto refinero en la Villa Imperial. El equipo cruceño apostó por varios jóvenes en su alineación, pero... #Deportes | Una noche complicada vivió el conjunto refinero en la Villa Imperial. El equipo cruceño apostó por varios jóvenes en su alineación, pero terminó superado por "
         }
       ],
       "error": null
@@ -597,24 +676,29 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=t1GzlwnGQzcQ7kNvwE2aOE8&_nc_oc=AdrPRrcKfFHkKHwIaC44gBoY6SkPrJoFPTdh5k_PFyiURRb9pTAxvQ_s5N0BxRA7YWM&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=Ec_kgZodUdzoyahlQn7OFw&_nc_ss=7f389&oh=00_AQXKfSKk8xtnVuGIRt3zYxO5BbDU7lTaCD2cmAMZkBXreg&oe=6B111D4D",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=t1GzlwnGQzcQ7kNvwGjQWrO&_nc_oc=Adry-z60qExf6SDdCbxK029oQ5uw5FR78OumprrmqgFUas6zv8GmXIWU-p-nDVu7PbU&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=fgx9HtzlrUk4IZuCRcLFlA&_nc_ss=7f389&oh=00_AQX7hHu9O5n1-u6BHqAg-UkJ1IUaRckmHrqUpgDgiNXztA&oe=6B11558D",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
       "rejected": 1,
-      "images_detected": 2,
-      "videos_detected": 0,
+      "images_detected": 1,
+      "videos_detected": 1,
       "rejected_samples": [
         {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 0,
-          "filter_reasons": [],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/unitelbolivia/posts/pfbid02wPsCNpoDAxoLf5MMpiwSfinC2GMmFHAeUMxnSgbgdkVCj1h2NZjbzfCqe6Ve7NF2l?__cft__[0]=AZgZaML0kLx8KlCSlntHFiAmOAz_CH7JIJ5ks02YS1qx8qr3mnS8sYEeevrGq6J7vpID2q2kbfbfzAya8sPwbIRi7qUUT4z_KJWZK1LQXfykWGilt23byZnD-p633P-w0DxAoQ-GP-30I153Dghtx-Z9mbgczB-qa-idOc8C6XGIvgF9Fv8yUeKV0Tw&__tn__=%2CO%2CP-R",
+          "reason": "relevancia_vial_insuficiente",
+          "relevance_score": 37,
+          "filter_reasons": [
+            "evento:accidente",
+            "sector_detectado:1",
+            "terminos_viales:4",
+            "accion_social:1"
+          ],
+          "detected_event": "accidente",
+          "url": "https://www.facebook.com/unitelbolivia/posts/pfbid0tHzpw21Tjrrm5hcfV5eJXgmMpXbo6aFK4TDiKXd2d3SVdD1EGYXMAaHoapkSBeS3l?__cft__[0]=AZinXyVT9Jr8w_tzEerIKqSNeA95S6ER0JB5jZYm427dcYiFYg93gG9xuI5HHcOkXmF2PRv5DBjIylBE12ss-T7Fz83UmKLjEflA6QD-ZGQEynv6zdw6qKmxazXx3RDVS4h0TdtFwoVrIas4PKFJn3fbCUxMkH3RAU8Or9b6qkTShheWFhXc6qGKryz1NALaQs_q62BxFvr_8Aavpx4&__tn__=%2CO%2CP-R",
           "published_at": null,
-          "has_video": false,
+          "has_video": true,
           "has_image": true,
-          "text_preview": "📲 Más información en los comentarios Más información en los comentarios https://unitel.bo/.../pasion-en-las-tribunas-asi-se-vive... A q hora es el partido x favor"
+          "text_preview": "Un sismo de magnitud 5.0 sacudió este sábado 28 de noviembre la costa de Los Ángeles, un avión que se aproximaba a la pista abortó el aterrizaje por orden del control aéreo y tuvo que volver a ganar... Un sismo de magnitud 5.0 sacudió este sábado 28 de noviembre la costa de Los Ángeles, un avión que se aproximaba a la pista abortó el aterrizaje por orden del control aéreo y tuvo que volver a ganar altura. Más información en Unitel.bo #Unitel #Bolivia #LosÁngeles #Sismo #lax Un sismo de magnitud 5.0 sacudió este sáb"
         }
       ],
       "error": null
@@ -628,38 +712,15 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/445368692_847415944090863_7823262783277165368_n.jpg?stp=dst-jpg_tt6&cstp=mx800x792&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=euESM_8Pfl4Q7kNvwH3DGJs&_nc_oc=AdrDjgv2HjHJG_vJO69CJsC1yQETIa62s00kq-EsRQxZY29UaTqPkmj-FNyYw3nWaYU&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=mQrxP5VUjumBYQzgmUzemw&_nc_ss=7f389&oh=00_AQUOfdsdN3SGyNpISIkuhwYnFdlQLRRmzTIOgydXeKNmug&oe=6B112F4C",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "error",
+      "raw_items": 0,
       "alerts": 0,
-      "rejected": 2,
-      "images_detected": 2,
-      "videos_detected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 0,
-          "filter_reasons": [],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/reel/2197450861123172/?__cft__[0]=AZjOCEn0qSQaqbmWUrxEHM834il2S2ooTh-Bg5Bwj_xTe4lbB42WCwPA85nftjgDROW5upVFH8UEwEEiE-X1nHCB0lxTVD4-eS8M-bE9OZ2cqipvxqwf71BGZiAuViMtLwixJOr1AX60T9VwiQV1nTj1beblD5DnFqf8m-kTGUPn9DCHHLlh04Y4c5HwwT-kOib8&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": true,
-          "has_image": true,
-          "text_preview": "La fe y la devoción se hacen presentes en la Catedral. La Mamita de Cotoca recibe la visita de los fieles, que llegan para acompañarla y expresar su devoción. #NoticiasBolivisión La fe y la devoción se hacen presentes en la Catedral. La Mamita de Cotoca recibe la visita de los fieles, que llegan para acompañarla y expresar su..."
-        },
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 0,
-          "filter_reasons": [],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/reel/2197450861123172/?comment_id=1617512272935331&__cft__[0]=AZjOCEn0qSQaqbmWUrxEHM834il2S2ooTh-Bg5Bwj_xTe4lbB42WCwPA85nftjgDROW5upVFH8UEwEEiE-X1nHCB0lxTVD4-eS8M-bE9OZ2cqipvxqwf71BGZiAuViMtLwixJOr1AX60T9VwiQV1nTj1beblD5DnFqf8m-kTGUPn9DCHHLlh04Y4c5HwwT-kOib8&__tn__=R-R",
-          "published_at": null,
-          "has_video": true,
-          "has_image": true,
-          "text_preview": "La fe y la devoción se hacen presentes en la Catedral. La Mamita de Cotoca recibe la visita de los fieles, que llegan para acompañarla y expresar su devoción. #NoticiasBolivisión La fe y la devoción se hacen presentes en la Catedral. La Mamita de Cotoca recibe la visita de los fieles, que llegan para acompañarla y expresar su..."
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "images_detected": 0,
+      "videos_detected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
     },
     {
       "id": "fb_rtp",
@@ -670,28 +731,28 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=u4U3YtfrL5sQ7kNvwEI8R3B&_nc_oc=Adpg25sZT3rhXtHIk3-C5hkOLZUP_-aXHmJFUhl-wZyy8XpgmwJl2n174BW2PokBgQY&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=MZzDRWCvxeCSAlZEkR6VFg&_nc_ss=7f389&oh=00_AQUmWZ0ZLNeVbxlYklXzVRiggt_edNUdmY14vkQpxvPEjg&oe=6B111185",
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=u4U3YtfrL5sQ7kNvwGmzPaP&_nc_oc=AdrDmbv4DvgV9XcFYSEeiHio7RzRWhz-KnqEvuTP2zZit5cw3f50ZYYcJyCRVJz2b4o&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=IxF3WWX-CcsLJnX6Xnv16A&_nc_ss=7f389&oh=00_AQUTRk9Z52EKlvb6N6rXwaMT7NHdMZs5y03ZOOuBrdcccA&oe=6B1149C5",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
       "rejected": 1,
-      "images_detected": 1,
-      "videos_detected": 1,
+      "images_detected": 2,
+      "videos_detected": 0,
       "rejected_samples": [
         {
           "reason": "relevancia_vial_insuficiente",
-          "relevance_score": 27,
+          "relevance_score": 24,
           "filter_reasons": [
-            "evento:paro_transporte",
-            "sector_detectado:1",
-            "accion_social:1"
+            "contexto_vial:2",
+            "via_detectada:1",
+            "sector_detectado:1"
           ],
-          "detected_event": "paro_transporte",
-          "url": "https://www.facebook.com/reel/1630903795719539/?__cft__[0]=AZiqRiiDHq1cLH3hqEgFesihaK9L8GApcRHazJDZXk3K40FBCBad_wGNYSaroiQi2JpTTRAIdizm_ytzlagmVD1jX020VL5KmqqaqMEMx1btFcgD3qMufC56NnvM2WVCeNwXwYX6evQnoGjsMFhJLdWiJFNnTOP7DRF0ZjWDwbSu0tJTAw2VCKz82RovsOj34vmr&__tn__=%2CO%2CP-R",
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/rtpbolivia/posts/pfbid0PrpJdmPvGkJu3bKxvw8EhdbJKoBZDVpAkpHfSHpNNuzBg5gZmywoAohCYUKUVwT4l?__cft__[0]=AZhtcNw-7zlifob9GZdEp81t5YieZH9GUJxFU7YYTv3yXCTRNI03ExdM-UuKScTiQV-DqPnuRLIVKwaoi5a4IVykuJdVp4Fs05CcGqFTMiKBpoIseXCR35oKhsVHHp86vnpkdEwSUoRWVNO4vj5YPn9C_DRSql0fUV4JExcEYVk7VvPxpM_ylZInJcE&__tn__=%2CO%2CP-R",
           "published_at": null,
-          "has_video": true,
+          "has_video": false,
           "has_image": true,
-          "text_preview": "El sector confirma la determinación de iniciar un paro indefinido desde este lunes en Santa Cruz. Bismar Daza brinda detalles sobre la medida y las razones que motivaron esta decisión. #Bolivia #paro... El sector confirma la determinación de iniciar un paro indefinido desde este lunes en Santa Cruz. Bismar Daza brinda detalles sobre la medida y las..."
+          "text_preview": "#RTPInforma 🚨 Hallan un c4dáv3r dentro de dos bolsas de yute en Santa Cruz; comunarios denuncian que fue abandonado desde un minibús Un cu3rpo sin v1da fue encontrado este sábado 28 de noviembre... #RTPInforma 🚨 Hallan un c4dáv3r dentro de dos bolsas de yute en Santa Cruz; comunarios denuncian que fue abandonado desde un minibús Un cu3rpo sin v1da... #RTPInforma Hallan un c4dáv3r dentro de dos bolsas de yute en Santa Cruz; comunarios denuncian que fue abandonado desde un minibús Un cu3rpo sin v1da fue encontrado es"
         }
       ],
       "error": null
@@ -705,27 +766,15 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/382593160_702270788601842_957792633703830521_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=-itQPBi36DYQ7kNvwG7_Iy-&_nc_oc=AdqFSVA79khXlInfqvQzLXl8b6NA8-r5Iz0yJkoeAR4XH6W5jNXZB7gvJv_Sp8uFYNY&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=1Uaxv_Yp2aNoI_id5d-UYQ&_nc_ss=7f389&oh=00_AQWOjuFTVzuNLD1s8uqOQpHtedOIooFwt0vrY7jeFuN46w&oe=6B10FFFA",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "error",
+      "raw_items": 0,
       "alerts": 0,
-      "rejected": 1,
-      "images_detected": 2,
+      "rejected": 0,
+      "images_detected": 0,
       "videos_detected": 0,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 0,
-          "filter_reasons": [],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/ANFidesBolivia/posts/pfbid026iZngDkT82xUE7pTTpyyGWanGPCyXaGrwqboq9XSQfcZQBDcv2acG7hLxPwiGEJcl?__cft__[0]=AZjlxyDOrQng4VF6OAtRsU858Z71iCCzHOZ4KeNnL31lhhbUrZaIZfSxHwrG1zVubCzPLrKiDY26rgJOxWcfaBZUHL9-4qJ_hjRsTTSJAHJd2iYVzJB1s-JHsMmjhOUezN3Oz_iq_Z8zRmooZX-IURa8EP5hFCa_tFgL-7Qi1ILxFmyFiFbU7KIh7ZE&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": false,
-          "has_image": true,
-          "text_preview": "🔵#GrupoFides | #ANF #Seguridad 𝐓𝐨́𝐚́𝐬𝐨́ 𝐝𝐞𝐧𝐮𝐧𝐜𝐢𝐚 𝐪𝐮𝐞 𝐞𝐱𝐟𝐢𝐬𝐜𝐚𝐥 𝐏𝐫𝐮𝐝𝐞𝐧𝐜𝐢𝐨 𝐅𝐥𝐨𝐫𝐞𝐬 𝐝𝐞𝐥 𝐜𝐚𝐬𝐨 𝐓𝐞𝐫𝐫𝐨𝐫𝐢𝐬𝐦𝐨 𝐭𝐫𝐚𝐛𝐚𝐣𝐚 𝐞𝐧 𝐥𝐚 𝐏𝐫𝐨𝐜𝐮𝐫𝐚𝐝𝐮𝐫𝐢́𝐚, 𝐩𝐢𝐝𝐞 𝐬𝐮 𝐫𝐞𝐧𝐮𝐧𝐜𝐢𝐚 Lea la nota aquí 👉 https://acortar.link/VKTcSS 🔵#GrupoFides | #ANF #Seguridad 𝐓𝐨́𝐚́𝐬𝐨́ 𝐝𝐞𝐧𝐮𝐧𝐜𝐢𝐚 𝐪𝐮𝐞 𝐞𝐱𝐟𝐢𝐬𝐜𝐚𝐥 𝐏𝐫𝐮𝐝𝐞𝐧𝐜𝐢𝐨 𝐅𝐥𝐨𝐫𝐞𝐬 𝐝𝐞𝐥 𝐜𝐚𝐬𝐨 𝐓𝐞𝐫𝐫𝐨𝐫𝐢𝐬𝐦𝐨 𝐭𝐫𝐚𝐛𝐚𝐣𝐚 𝐞𝐧 𝐥𝐚 𝐏𝐫𝐨𝐜𝐮𝐫𝐚𝐝𝐮𝐫𝐢́𝐚, 𝐩𝐢𝐝𝐞 𝐬𝐮 𝐫𝐞𝐧𝐮𝐧𝐜𝐢𝐚 Lea la... #GrupoFides | #ANF #Seguridad 𝐓𝐨́𝐚́𝐬𝐨́ 𝐝𝐞𝐧𝐮𝐧𝐜𝐢𝐚 𝐪𝐮𝐞 𝐞𝐱𝐟𝐢𝐬𝐜𝐚𝐥 𝐏𝐫𝐮𝐝𝐞𝐧𝐜𝐢𝐨 𝐅𝐥𝐨𝐫𝐞𝐬 𝐝𝐞𝐥 𝐜𝐚𝐬𝐨 𝐓𝐞𝐫𝐫𝐨𝐫𝐢𝐬𝐦𝐨 𝐭𝐫𝐚𝐛𝐚𝐣𝐚 𝐞𝐧 𝐥𝐚 𝐏𝐫𝐨𝐜𝐮𝐫𝐚𝐝𝐮𝐫𝐢́𝐚, 𝐩𝐢𝐝𝐞 𝐬𝐮 𝐫𝐞𝐧𝐮𝐧𝐜𝐢𝐚 Lea la nota aquí https://acor"
-        }
-      ],
-      "error": null
+      "rejected_samples": [],
+      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
     },
     {
       "id": "fb_opinion",
@@ -736,29 +785,14 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=GrNjYQiuT6MQ7kNvwH0HitY&_nc_oc=Adr7tFGUq616o8gKAm7fbHGtnwX9Eqf9DL-L5SqIf6D5sNOf_DFUOCKVXCM9XgYNXIM&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=zI2CSRw8wqX_zMPr19_gpg&_nc_ss=7f389&oh=00_AQVVQPQiZnowvALgYj4C3eSEzyN5uL7avbEJU4pFJN9XtA&oe=6B1122E6",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=3e_IgpTNiHgQ7kNvwEn4zkk&_nc_oc=AdoJm5odRVkLfTTUPEwYRIsikNZM06MRqxqqf7SACt5nfby2KawLwQYFyQQi05esdZQ&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=I6pW3QY8upjnKAHfJb5Zmg&_nc_ss=7f389&oh=00_AQUNOLpuVJS0jwqr6a-aQbKvtcjcKCT4crj1LCjUW4zxGw&oe=6B115B26",
       "status": "ok",
-      "raw_items": 1,
-      "alerts": 0,
-      "rejected": 1,
-      "images_detected": 1,
+      "raw_items": 2,
+      "alerts": 2,
+      "rejected": 0,
+      "images_detected": 3,
       "videos_detected": 0,
-      "rejected_samples": [
-        {
-          "reason": "relevancia_vial_insuficiente",
-          "relevance_score": 34,
-          "filter_reasons": [
-            "evento:bloqueo",
-            "terminos_viales:2"
-          ],
-          "detected_event": "bloqueo",
-          "url": "https://www.facebook.com/DiarioOpinion/posts/pfbid021tDxTCz5qa976tRvKB5Y22LXL8XgY5UM8aemEWiDhuuVUJb5p7MemTQ5HASrkWZGl?__cft__[0]=AZhhQZB4JiNnr-inat0wRpNH51fcVPGBQwpoVFsJkdxKn4XRvGWbr9UhhxL8hJMFKHM4Vb7FFQY5luw4buVG3AfRDNXhPbThqPJ03cUC-33-Kg5xyEMVnbYbwO7aUgEOSsqzr5hBXlSVqjH2JoB13Tk-IRPh7NlrbVd9xvEt5oV6wYq9ksB6Acx0FxM&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": false,
-          "has_image": true,
-          "text_preview": "#ministro | El #Estado de #EXCEPCIÓN fue ampliado y está vigente hasta mediados de diciembre. En su régimen, están los prohibidos los bloqueos, en tanto que las fuerzas… Ver más OPINION.COM.BO Ministro de Defensa afirma que el estado de excepción funcionó y “las cosas que funcionan deberían continuar”"
-        }
-      ],
+      "rejected_samples": [],
       "error": null
     },
     {
@@ -770,24 +804,24 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=7ivsPM7XQzAQ7kNvwGBk90g&_nc_oc=AdrUI9ew0aeYY_S2p703DKKLPiwtPZRRK8dAsmeXUfe4-d8LvTts7mZQuoC1zFUjoJs&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=za1Y8Ho8jRtyKvwiwVBIRw&_nc_ss=7f389&oh=00_AQVNOxVOHhBqnA895ndX9QGFwCOAmkk7US5kVf1GG3DGfw&oe=6B1130EF",
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=7ivsPM7XQzAQ7kNvwHilcWH&_nc_oc=Adol55V9h51nDgI7GVjX7V2uzGhoGcykdhWFVRXpTYOawfx4pies0wxLvrJLOV0_OOE&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=Mdz3EJOOGKnTsycgTspg8A&_nc_ss=7f389&oh=00_AQWFbnEva-qjjpg_XGxWXIenI5SANlKw1lyPexC-2CZ6mQ&oe=6B11692F",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
       "rejected": 1,
-      "images_detected": 2,
-      "videos_detected": 0,
+      "images_detected": 1,
+      "videos_detected": 1,
       "rejected_samples": [
         {
           "reason": "sin_senal_vial_en_el_texto",
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/GrupoELDEBER/posts/pfbid0WyrAy2ATXQBKkg5VGwFmQ3if9HZn96akumeSoDTxi8VutqdzKUdrrpTjiv5JpxQbl?__cft__[0]=AZiTCByhxPlRPfLnOM7S7nW5XB04wzcjWK4K_SFqztVDbAIYOaM9JucZxu9ur9AJzx_KOzhS5RYtD37Y8E3O5y8gQfO4wXwrSBS5hv9ebLapdRLLhf53el1qQcsoodGyjOEPCGs8uOAlDxzfNe2IAKD9YCq8VH4UC_bTLGKvcYQqKL6oMGVg0qrwmKY&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/reel/1949217826459969/?__cft__[0]=AZgZhclIbUQ5qWmp7HFrWLfDo2vgvfNIdDCgYc-HgI54szW2ogCP-eSXk3yijycBceWA5Q3bs6TTFq7M58EesPXLIH-sytXnflB8fIWENR3T8vwKCCudJm2Gcuv6kVJuDtI60fSAweOlBJayfxMBMAGevkUvf0J-9DoSRDvh_E_wi18uU26urq8IBWd5PczCGjJt&__tn__=%2CO%2CP-R",
           "published_at": null,
-          "has_video": false,
+          "has_video": true,
           "has_image": true,
-          "text_preview": "Pese a las investigaciones y a las conclusiones de una comisión parlamentaria brasileña que atribuyó responsabilidades a varias empresas vinculadas al vuelo, diez años después de la catástrofe una... Pese a las investigaciones y a las conclusiones de una comisión parlamentaria brasileña que atribuyó responsabilidades a varias empresas vinculadas al... Pese a las investigaciones y a las conclusiones de una comisión parlamentaria brasileña que atribuyó responsabilidades a varias empresas vinculadas al vuelo, diez año"
+          "text_preview": "¿El reggaeton es música del diablo? Dico de la Face opina sobre las críticas que recibe este género y sostiene que cada persona tiene sus preferencias musicales.… Ver más ¿El reggaeton es música del diablo? Dico de la Face opina sobre las críticas que recibe este género y sostiene que cada persona tiene sus preferencias musicales.… Ver más Tenemos problemas para reproducir este video. Más información"
         }
       ],
       "error": null
@@ -801,38 +835,15 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/671497781_122231114474544446_2152142393396283238_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=_MUvPjoZm-cQ7kNvwFcKkJh&_nc_oc=AdpVTYdGsvA7yJZeg_bKXJ85bps9Psb4yROhEyiV7Il_7ZuY6IB42sWDTHfAcDKnP5A&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=NsPWsBYyLxlXRb-hxx-GaA&_nc_ss=7f389&oh=00_AQW0YAnJ2kxtiSIiEfB-jVJLdkMuEL6Eu6UCW_LfKw7MWQ&oe=6B10FC41",
-      "status": "ok",
-      "raw_items": 2,
+      "icon_url": null,
+      "status": "error",
+      "raw_items": 0,
       "alerts": 0,
-      "rejected": 2,
-      "images_detected": 2,
-      "videos_detected": 2,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 0,
-          "filter_reasons": [],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/ATBDigital/videos/1479774047452959/?__cft__[0]=AZjs2uuqhQ8-VIAdncdlhpx1ItKJbnasWCnEo-0Rm0O9hEONgSlruj4CsuDnzqdzvcoeXXWTzMoArI0L6WK3QEp4lGPQzbmRMpOrMqMlRmurwUA7FoUt5AEjBVxE3oYmipo8EDKstfoXgYr7XeSUrqzIMolE4ysOFb7uXkjP22-tRFht7bI9mlRmNXX2JYjUyX8&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": true,
-          "has_image": true,
-          "text_preview": "🔴EN VIVO🔴 ➡Bolívar Recibe a Always Ready en un Partido de Infarto ➡La Selección Boliviana de Talla Baja llega a la Semifinal y se Enfrentara a Marruecos ➡Comienza la Fecha 27 de la Liga Boliviana 🔴EN VIVO🔴 ➡Bolívar Recibe a Always Ready en un Partido de Infarto ➡La Selección Boliviana de Talla Baja llega a la Semifinal y se Enfrentara a... EN VIVO Seri q. Pase eso con. Bolivar. Y sus. Dirigentes LOPERA.."
-        },
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 0,
-          "filter_reasons": [],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/ATBDigital/videos/1479774047452959/?comment_id=1169839015498723&__cft__[0]=AZjs2uuqhQ8-VIAdncdlhpx1ItKJbnasWCnEo-0Rm0O9hEONgSlruj4CsuDnzqdzvcoeXXWTzMoArI0L6WK3QEp4lGPQzbmRMpOrMqMlRmurwUA7FoUt5AEjBVxE3oYmipo8EDKstfoXgYr7XeSUrqzIMolE4ysOFb7uXkjP22-tRFht7bI9mlRmNXX2JYjUyX8&__tn__=R-R",
-          "published_at": null,
-          "has_video": true,
-          "has_image": true,
-          "text_preview": "🔴EN VIVO🔴 ➡Bolívar Recibe a Always Ready en un Partido de Infarto ➡La Selección Boliviana de Talla Baja llega a la Semifinal y se Enfrentara a Marruecos ➡Comienza la Fecha 27 de la Liga Boliviana 🔴EN VIVO🔴 ➡Bolívar Recibe a Always Ready en un Partido de Infarto ➡La Selección Boliviana de Talla Baja llega a la Semifinal y se Enfrentara a... EN VIVO Seri q. Pase eso con. Bolivar. Y sus. Dirigentes LOPERA.."
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "images_detected": 0,
+      "videos_detected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
     },
     {
       "id": "fb_erbol",
@@ -843,11 +854,11 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/455193141_907027488130978_7154724612594296265_n.jpg?stp=dst-jpg_tt6&cstp=mx593x593&ctp=s593x593&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=w99eollYTjAQ7kNvwEgmnHq&_nc_oc=AdoQx2j1wihAHhaAbT_ZSNc4F9zVQPMR-pY-D2B7FiVUEssrm_gPIOx6C4FTIB-V1BA&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=JREuVEU9bHboIyGTQSJYQg&_nc_ss=7f389&oh=00_AQWTbziwOma-ZUGeEllf834uoxZywDEq4s_XxxMJLL-ieg&oe=6B110568",
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/455193141_907027488130978_7154724612594296265_n.jpg?stp=dst-jpg_tt6&cstp=mx593x593&ctp=s593x593&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=w99eollYTjAQ7kNvwFcs15X&_nc_oc=AdosB4aPyEAlMFO8ebOxxp-PQlKZMocYrCAfUK4ffRQl7bjcR64KcqKq_6KFmVz-fWo&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=aZTUiM00SQR65_HrzTjT6Q&_nc_ss=7f389&oh=00_AQW0dWv8jTPqAhJI6EivcHMPmMxjHBGecELGxXc7ScKVHg&oe=6B1175E8",
       "status": "ok",
-      "raw_items": 2,
+      "raw_items": 3,
       "alerts": 0,
-      "rejected": 2,
+      "rejected": 3,
       "images_detected": 3,
       "videos_detected": 0,
       "rejected_samples": [
@@ -856,7 +867,7 @@
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/ErbolDigital/posts/pfbid0HmrByWTDwZwV22S7D7PK4AW6ssUdynckecQNswJnbqipKKx7ixxeNGnyBXMDU8eel?__cft__[0]=AZgl6ZqJMSH1f0TI8nmxBpHsS01QgEu9VEYnHKwDptncuj9VBolR4bWuHIKFT2xRyOYr80LeSgFnKM87nLFCKFf0iqtwZxYm7FFYsd6n_TPEx6gs7eEyv-ObmmBvUhmP1AJm8KbtBrQ0FJMV9WWQSZt9GCYxms4BuRK_DxTbTewZOhDCgg0i-iH3_vk&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/ErbolDigital/posts/pfbid0HmrByWTDwZwV22S7D7PK4AW6ssUdynckecQNswJnbqipKKx7ixxeNGnyBXMDU8eel?__cft__[0]=AZhvsyf-Tgbj_ddIvS-8ekqGGgkgKU6U7rJS154eq8erNa0S9Kmvyb-dtmxi3dvkEBgQoP8FcbyF_1IqYOznLQ_emPMysyjFfDeG2ziAFHWDReFRg9wIthM9UPltg-g4wp4LK4gGRXc_iaD_kfABbN8RneHnBvVCYUNrkYktCoPi6tttG6nYiIBpTtA&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": false,
           "has_image": true,
@@ -867,11 +878,11 @@
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/ErbolDigital/posts/pfbid0HmrByWTDwZwV22S7D7PK4AW6ssUdynckecQNswJnbqipKKx7ixxeNGnyBXMDU8eel?comment_id=1727635448942943&__cft__[0]=AZgl6ZqJMSH1f0TI8nmxBpHsS01QgEu9VEYnHKwDptncuj9VBolR4bWuHIKFT2xRyOYr80LeSgFnKM87nLFCKFf0iqtwZxYm7FFYsd6n_TPEx6gs7eEyv-ObmmBvUhmP1AJm8KbtBrQ0FJMV9WWQSZt9GCYxms4BuRK_DxTbTewZOhDCgg0i-iH3_vk&__tn__=R-R",
+          "url": "https://www.facebook.com/ErbolDigital/posts/pfbid0HmrByWTDwZwV22S7D7PK4AW6ssUdynckecQNswJnbqipKKx7ixxeNGnyBXMDU8eel?comment_id=1727635448942943&__cft__[0]=AZhvsyf-Tgbj_ddIvS-8ekqGGgkgKU6U7rJS154eq8erNa0S9Kmvyb-dtmxi3dvkEBgQoP8FcbyF_1IqYOznLQ_emPMysyjFfDeG2ziAFHWDReFRg9wIthM9UPltg-g4wp4LK4gGRXc_iaD_kfABbN8RneHnBvVCYUNrkYktCoPi6tttG6nYiIBpTtA&__tn__=R-R",
           "published_at": null,
           "has_video": false,
           "has_image": true,
-          "text_preview": "Aseguró que el estado de excepción “realmente ha servido, ha funcionado, porque al final el resultado es lo que importa y en este caso es que hemos... Aseguró que el estado de excepción “realmente ha servido, ha funcionado, porque al final el resultado es lo que importa y en este caso es que hemos tenido una normalidad en el país”. Deberían preguntarse que va pasar después del 17 de diciembre No pueden sin eso...ahí se ve su temor A servido ,a funcionado para puedan robar a gusto ... Ni lo piensen Ahora te van func"
+          "text_preview": "Aseguró que el estado de excepción “realmente ha servido, ha funcionado, porque al final el resultado es lo que importa y en este caso es que hemos... Aseguró que el estado de excepción “realmente ha servido, ha funcionado, porque al final el resultado es lo que importa y en este caso es que hemos tenido una normalidad en el país”. Deberían preguntarse que va pasar después del 17 de diciembre Gumiel Rosales otro estado de excepción? No pueden sin eso...ahí se ve su temor Funcionó? para quién? Claro que ha servido p"
         }
       ],
       "error": null
@@ -885,7 +896,7 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/462177243_947080740783807_138883739190192321_n.jpg?stp=dst-jpg_tt6&cstp=mx851x851&ctp=s720x720&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j9GCUy4_LqYQ7kNvwEOVXck&_nc_oc=Ado4uJgvhPyDVOU3uxpXnG0lm_k2c1YyyrjW2W3UCszYSEitU33YreeEVq1gSHYF8OI&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=iqCRECk5OvJzB3iSTglHBA&_nc_ss=7f389&oh=00_AQV0eV987BUinvYIZbzp_vu2UXG1jei5CFN12smpB6dgzQ&oe=6B1129C8",
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/462177243_947080740783807_138883739190192321_n.jpg?stp=dst-jpg_tt6&cstp=mx851x851&ctp=s720x720&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j9GCUy4_LqYQ7kNvwGEl9WG&_nc_oc=Adr9ub2R7Ti_zpw4k0EGeTBeAjlLhVBP2E0SNkwTSfZTztzp1XUm0T-NFvm0PL6Dr9k&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=5Nm0oulMhXI_qtOkUcayAQ&_nc_ss=7f389&oh=00_AQWoYhnJCG4zSNFW705BO32nH8xzK3ddMXtBLUO9nUjaHw&oe=6B116208",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
@@ -898,7 +909,7 @@
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/RadioFidesBolivia/posts/pfbid0CasCQC3TCFn36iVHD53SxZeYBMKxyCreoJ28QU75h2hUPydDTyKmXKuDUCgnVvFel?__cft__[0]=AZhn5z3nhpReP57edreGyjGO6Lh1BcfAh2V7VWSiBHqxyq_1infM1smRIaraeYhY-1lSyOrI2xPkof9Il175Lfa8bRS7t7Z_iTGbboZkwB6NNb0xjI87LjH-rsV-gNh3imDZJUijyzMBpX3cgUypc8eozqT13quX8pNSwLpOrcDu8oTmr6CZfpugNIE&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/RadioFidesBolivia/posts/pfbid0CasCQC3TCFn36iVHD53SxZeYBMKxyCreoJ28QU75h2hUPydDTyKmXKuDUCgnVvFel?__cft__[0]=AZjnUvCkWVvMTMU2cubDGQhT-MeHmTWxR2fcSeEhnk0b5Lw1UO5G1eZjUkpIZDf0gQTA4q8CZJFDZR_hP9dxG8Nbr3JB7gdh7vcsPWZ_cjUQzTiPFcMakkAsDH5pVfx6X8wQ_kaFFX5jHMEFjLB9U1G5dbFVMgCRYFVMxucB3LhqICJzvsClslt-nns&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": false,
           "has_image": true,
@@ -916,7 +927,7 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/902755443_1180396121052196_5761275687725298277_n.avif?stp=dst-jpg_tt6&cstp=mx753x753&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=QF7sEir6MaQQ7kNvwEidVOh&_nc_oc=AdoYzLNXniTH8j_dkUheRrZfNj_FPfLqLjHSOvODqCkolX-3RphdV45nq6-eJnWfsd8&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=uFywqHJY3LUHWvbzOTjnIg&_nc_ss=7f389&oh=00_AQVI2BDOep0hM-RY9xTvFPPodGG4-H5fAwXHwG6uYr7WaQ&oe=6B11237F",
+      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/902755443_1180396121052196_5761275687725298277_n.avif?stp=dst-jpg_tt6&cstp=mx753x753&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=QF7sEir6MaQQ7kNvwHytHNp&_nc_oc=AdpBQ4ju8Ljlf4-MZYm0oLOmcR2GsLf_wHLPrUaIXxtUpQciTRVsFKSL5JdxdPvmDEA&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=uynkmxnZu8nkPhyrjZVtGw&_nc_ss=7f389&oh=00_AQVppqv3X3ZpH-TaZ-q90OqPy-vdZlNa1PlBcvYkGoU1yQ&oe=6B115BBF",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
@@ -929,7 +940,7 @@
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/eldeberradio/videos/4666852563634942/?__cft__[0]=AZgb8Nypg9bRZs5G9YvtDKWMJr9kkiTxyW57hv-88_VOsrNRvQi__n80_zYtcwLhqb5yeIkRezN2oxk2vtjBdJwfVnAachQyCz350kOej9FFhge4-7VeBsDWigZkJkjxUFZGwNhtC0cQnqEev_tkdAibd8Vu1hJcCKs28kQ0ZXqetPcidqcnNvaYT_g9-Qr4ZL0&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/eldeberradio/videos/4666852563634942/?__cft__[0]=AZj9rUXRqXvqDgbBut5juv82WNFBT8HlhEimNThoHZKSIj1AdIMQ8m9CnfnJ9AXo0RAaGJJbZCaTqVrPOJwHvMmB_e3xrZ86VpSb8cBo1udtjthFucovixeFojfgImcIt3-Q6TVImBouYIKiARuDXCAxT5ET6B4TNISBOz7OPqMLAe552vo1CgexifARM3PuMAo&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": true,
           "has_image": true,
@@ -947,7 +958,7 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/608954805_1753269002592699_8721920969112624285_n.jpg?stp=dst-jpg_tt6&cstp=mx891x779&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=6YQTtuL6p_cQ7kNvwEjTUEd&_nc_oc=AdoJvrDI4qpMC3qIt0hQ0A135muQw7GPQhxQQs_3ii8GWWhul8Bg0mitNJw76m-cPAU&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=rTD2nGE4A4zSS5xOQSJwWA&_nc_ss=7f389&oh=00_AQUR_l7UOkSVy5ztEpS9AeaUn7Z5WTkXAuyHGmzpH2GLrg&oe=6B112C37",
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/608954805_1753269002592699_8721920969112624285_n.jpg?stp=dst-jpg_tt6&cstp=mx891x779&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=6YQTtuL6p_cQ7kNvwELymWF&_nc_oc=AdrtLUtx9AuQbADShaC6Cz_vPnpA_-xUvfDSKiNeoaYFQgJuCevLPWFYraV8lQLsuE0&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=u9culnwVm1hRrcQ3qCSRSA&_nc_ss=7f389&oh=00_AQWeywuHmouNj9RPaTbjb9JlM0cT4eEsEgVZMe0gg7W0iw&oe=6B116477",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
@@ -960,7 +971,7 @@
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/reel/1172161525230848/?__cft__[0]=AZgxW6pzWVshn7TdSfvbUBLkC_ZGyHa8zfQ33gN_Jqci0gBuUxRp_JQHrcXLBXrOFB7jc7KrPIxW-f4PZQ2nBRdhr9LJweViTohSkQ8dAY4FxiA7GyWY6W_7iMt0YhxVpyH0gcr0SPzvz1N6p6fNuqZrUuetd7byT59UOS7q548_QEUCiDclx1lhTfytzjq8DEx7&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/reel/1172161525230848/?__cft__[0]=AZjo0SsFvI7Fp0R4p6SssJBW0BzjnZyPOVvrPewjYY5JVtpLdI02paWbpnWfQWM2xNRAtpGtr3nvOQ39as2cqmEf8Nnh1m8yLnmGjdC5FUPnEqSPpL_obdl2lzWD1X0t8dkCun7NyKH9nYGFtLQ8P93_S2fsKBvPzyZyOVXto5IoFWyXJGWgIoybMEdh6G0SxITb&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": true,
           "has_image": true,
@@ -978,7 +989,7 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-1/275106952_7178915782179260_4458913939073249228_n.jpg?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=DJmfvxAch3IQ7kNvwF216EY&_nc_oc=Adp4Jx2OJN5sbxDnbukMpXWBumSy-q99wNnNASPuxzWmdqhecBNv-Sa_OsPFgkzUwSU&_nc_zt=24&_nc_ht=scontent-dfw6-1.xx&_nc_gid=KhIEYiug5chPmstGs_K2Tg&_nc_ss=7f389&oh=00_AQXpFWROkoue_qifSfqGlJ5WQdKXH8VOFlMoVVDAHwYRcg&oe=6B112EFD",
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/275106952_7178915782179260_4458913939073249228_n.jpg?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=DJmfvxAch3IQ7kNvwFtQR5f&_nc_oc=AdrJguqHryuzlUlrdc20rgfuSScBXzFraIljLHTnt4bhYv_uBZ60Zh98zeg8nLl3LUk&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=qvUCoVOIS5xu5lUEHFEjbQ&_nc_ss=7f389&oh=00_AQXkR_G1guzagWgaf5oxjth0ImkJprwG_eDdeOT_O-IEAA&oe=6B11673D",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
@@ -991,7 +1002,7 @@
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/reel/1683890246469580/?__cft__[0]=AZhMVgeyyol7rxUnEubDLgRMjpsLZYM5_8rk_5wX5jEe3FMXBmMCsmbddc_bCGD5-scVevwXJG2zN56hoir2-csYEGl7BR9lobyvnYXV45tHfq1R7hSLHcCvqPPao4B0peBXEgn2IMNUdUOmYOT5jne-TecBLuNZuNb6EuNbg9tYx9JhAy3RZF509fQsKWH2zrEn&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/reel/1683890246469580/?__cft__[0]=AZjV4977F_urLKly4mR5VokrhIZok7A_a8v-MxfAm9nBprxSl35byF1-29lSzoBXTH40qgso24W0n3Wj12p8yEu1hBtdqS6OlNcn5lx5y7Wcg3ycxDntzF6WVjPzJFu_KGUf0G3WCghxv5JyT11BdjrjIkYF-p9CmvlaPsQIG7m0Ma4TsdQ16rv-jQAfLzwbntg5&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": true,
           "has_image": true,
@@ -1009,32 +1020,15 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/339919125_1058763662177679_7324750540752210608_n.jpg?stp=dst-jpg_tt6&cstp=mx839x839&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=phNMDOFMv-0Q7kNvwF6cSMC&_nc_oc=AdqbjopbdqzRMNV7PDiDU1en6tiuD8YPUGYFLD24KmkToumjGrYAiVei_3ZTzpuA5F8&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=5151xvGMfypmzZWZS-AXOw&_nc_ss=7f389&oh=00_AQWH3PLFcHRhz_zg3Lubhel6TZsQElj8JNuvp8rvfaaA3Q&oe=6B10FD61",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "error",
+      "raw_items": 0,
       "alerts": 0,
-      "rejected": 1,
-      "images_detected": 2,
+      "rejected": 0,
+      "images_detected": 0,
       "videos_detected": 0,
-      "rejected_samples": [
-        {
-          "reason": "relevancia_vial_insuficiente",
-          "relevance_score": 42,
-          "filter_reasons": [
-            "contexto_vial:3",
-            "via_detectada:3",
-            "sector_detectado:2",
-            "terminos_viales:3"
-          ],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/eldiario.bolivia/posts/pfbid08eBPNZzHM5ae37TFdkJBjDvTVVn7BGpgdLWnsYnhFjJX82XmjY1yJWQh6MyVahCnl?__cft__[0]=AZg7EmPaUO0lGof7Vqd18DPkOFlm6rpLNkJ5gx6Y2rxXy2c979SD38yiCYMOcqonsPzODpw3_76xp_bWke48ZccM7ktgJdW3FJ7-qGxIsKHO4PxfmKo2Zrrr6OL0LUpDoKK-n0wQTrhmd7Hn3aL-G_ccUL21_3k4IwXte11ShDQ8t8dyjXpD-Jom4gI&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": false,
-          "has_image": true,
-          "text_preview": "#Nacional #ElDiarioBo Santa Cruz Acuerdan inspección al tramo entre Los Troncos-Okinawa La Administradora Boliviana de Carreteras (ABC) sostuvo una reunión con la dirigencia del sector del transporte... #Nacional #ElDiarioBo Santa Cruz Acuerdan inspección al tramo entre Los Troncos-Okinawa La Administradora Boliviana de Carreteras (ABC) sostuvo una... #Nacional #ElDiarioBo Santa Cruz Acuerdan inspección al tramo entre Los Troncos-Okinawa La Administradora Boliviana de Carreteras (ABC) sostuvo una reunión con la dir"
-        }
-      ],
-      "error": null
+      "rejected_samples": [],
+      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
     },
     {
       "id": "fb_abya_yala",
@@ -1045,27 +1039,15 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/871000228_1760278452768967_5369085719919323129_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=p720x720&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=xGop-oNS0akQ7kNvwHvOhwb&_nc_oc=AdoxR3hDljvI7MMETykTXXbVYwdPzmsre5vsesXvfo2R42t-RiP-WZldMy2-WO9UfRU&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=cHejskzp4p1qEPoEoPJ7Vg&_nc_ss=7f389&oh=00_AQW9cbvC7pSDpeUJr76m3QrtKxDiioW8YyIjBn5TC5i0Yg&oe=6B110270",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "error",
+      "raw_items": 0,
       "alerts": 0,
-      "rejected": 1,
-      "images_detected": 2,
+      "rejected": 0,
+      "images_detected": 0,
       "videos_detected": 0,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 0,
-          "filter_reasons": [],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/AbyaYalaTv/posts/pfbid0F8dKuAZRSL1KpakgmrpnRgPpGSpGKdVUXATH3knVJ5mPWy2U6rwXkjtx5UwSjotXl?__cft__[0]=AZjOhgpkvB2iIoKQyvW37w1V5KztX6CHlgripw66NqT-9FfaonWwF5bzpSEorFtpaYScsFnL5vIONMwssoquPZdHyIHj7qI2pVT5-UqXikgiplXdZEFIs0JVW3hWyOZQG5AhdxGuxJ_YfNR6f3mlqJZMjKqK2mcYbfDOQj-L6k0gXQBCKxr-RYKvFgw&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": false,
-          "has_image": true,
-          "text_preview": "#Lima 🤝 Rodrigo Paz Pereira y Keiko Fujimori suscriben acuerdos para el puerto de Ilo y la industria. Sábado, 28 de noviembre 2026.- El presidente Rodrigo Paz Pereira y su homóloga de Perú, Keiko... #Lima 🤝 Rodrigo Paz Pereira y Keiko Fujimori suscriben acuerdos para el puerto de Ilo y la industria. Sábado, 28 de noviembre 2026.- El presidente... #Lima Rodrigo Paz Pereira y Keiko Fujimori suscriben acuerdos para el puerto de Ilo y la industria. Sábado, 28 de noviembre 2026.- El presidente Rodrigo Paz Pereira y su h"
-        }
-      ],
-      "error": null
+      "rejected_samples": [],
+      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
     }
   ]
 }
