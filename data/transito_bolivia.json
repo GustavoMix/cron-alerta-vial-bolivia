@@ -1,17 +1,441 @@
 {
   "schema_version": "3.2-fast",
-  "generated_at": "2026-12-03T09:20:47-04:00",
+  "generated_at": "2026-12-04T04:24:56-04:00",
   "timezone": "America/La_Paz",
   "summary": {
     "facebook_sources": 30,
     "web_sources": 7,
-    "sources_ok": 26,
-    "sources_error": 11,
-    "raw_publications": 43,
-    "vial_publications": 9,
-    "incidents": 7
+    "sources_ok": 20,
+    "sources_error": 17,
+    "raw_publications": 31,
+    "vial_publications": 10,
+    "incidents": 9
   },
   "incidents": [
+    {
+      "id": "d5ec3c336302c451",
+      "source_id": "fb_abc",
+      "source_name": "ABC Carreteras Bolivia",
+      "source_url": "https://www.facebook.com/CarreterasBo/",
+      "source_class": "facebook_official",
+      "source_tier": 1,
+      "source_icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j3l89bJ6PJcQ7kNvwEG2K5w&_nc_oc=AdqVGZKVpdRSG3sVtiSsHwHszzQ9orxBEQBy7iwsY7JM4UpPFmAdAPDDrGTxhU6TBZs&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=Qr9U5cheDuG14pVG57WGhA&_nc_ss=7f389&oh=00_AQWO33n2RyeAxdH1iX0f9r3EL0t3xPM9pykN6kbyBIz3LA&oe=6B184A9B",
+      "url": "https://www.facebook.com/CarreterasBo/posts/pfbid0dvHpeVqfSfA1XQzTmPfRSBYSdbCgL11uDDBwrYNMgph2FCyu7yBAdJFJLS4NEcbGl?__cft__[0]=AZi_QL8tsV2w-I79IJ7XhZpyGUF4nwM3rvI1nokyyTJVDMZj671TkxNFsoeUwyIKFLd-N-Adr--VoplKrp4kYX9cla9ydwqwjurFHBLG02ZMCwkNpHsj-Vfs2aT1nBUDsVLh7MZ-qcb0jQVi9ODC5U8-rhLfP5sWes8_uuSegZi59UU8vsKlNnMTe8w&__tn__=%2CO%2CP-R",
+      "published_at": null,
+      "scraped_at": "2026-12-04T04:24:56-04:00",
+      "department": "Bolivia",
+      "municipality": null,
+      "city": null,
+      "event_type": "derrumbe",
+      "cause": "derrumbe_deslizamiento",
+      "status": "precaucion",
+      "closure_scope": null,
+      "severity": "alta",
+      "confidence": 0.95,
+      "relevance_score": 56,
+      "filter_reasons": [
+        "contexto_vial:1",
+        "evento:derrumbe",
+        "via_detectada:1",
+        "sector_detectado:1",
+        "terminos_viales:2",
+        "fuente_oficial_facebook"
+      ],
+      "title": "EN CHUQUISACA, LA ABC DESPEJA DERRUMBE DE ROCAS EN EL SECTOR ABRA DE PISCO Y HABILITA LA RUTA PADILLA – MONTEAGUDO...",
+      "description": "EN CHUQUISACA, LA ABC DESPEJA DERRUMBE DE ROCAS EN EL SECTOR ABRA DE PISCO Y HABILITA LA RUTA PADILLA – MONTEAGUDO... Ver más",
+      "original_text": "EN CHUQUISACA, LA ABC DESPEJA DERRUMBE DE ROCAS EN EL SECTOR ABRA DE PISCO Y HABILITA LA RUTA PADILLA – MONTEAGUDO... Ver más",
+      "roads": [
+        "RUTA PADILLA – MONTEAGUDO"
+      ],
+      "places": [
+        "SECTOR ABRA DE PISCO Y HABILITA LA RUTA PADILLA – MONTEAGUDO"
+      ],
+      "kilometer_mentions": [],
+      "directions": [
+        "LA ABC DESPEJA DERRUMBE DE ROC -> S EN EL SECTOR ABRA DE PISCO Y HABILITA L",
+        "RUTA P -> DILLA",
+        "MONTE -> GUDO... Ver más"
+      ],
+      "alternative_routes": [],
+      "affected_vehicles": [],
+      "time_mentions": [],
+      "keywords": [
+        "derrumbe",
+        "ruta"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "location_query": "RUTA PADILLA – MONTEAGUDO, Bolivia",
+      "image_urls": [
+        "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/934330130_1440095048114384_4925524059429513428_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=q9AeL0bjxyAQ7kNvwGsJYfw&_nc_oc=AdrNhWnJ2-izN0tocvjmQJ1YJFub8CAedI69Cvrg4tYmr9Zv3Kf-Md6KnWjxSmq5U3g&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=sCN9MdyZxs068FzVnNqQCQ&_nc_ss=7f389&oh=00_AQUqIh_MpSKcZS-d3dPjGFAH9Mg_FdlBJn43XhuGO4U38Q&oe=6B183677",
+        "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/926853546_1188707590177195_3876107984983107367_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mUj9H1WkJT8Q7kNvwH2zO1z&_nc_oc=Adoa4xNn5BwUQ3vssQGTVcfq10kh7J8v6xW8P1AiETDwo1noBIIfLgRmBpqwFphMTrg&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=sCN9MdyZxs068FzVnNqQCQ&_nc_ss=7f389&oh=00_AQW8mr6zuaff7B66tzKCS4dfRLzSROb1U6ZHrIzVSP_13g&oe=6B1843DF"
+      ],
+      "video_url": null,
+      "video_thumbnail_url": null,
+      "video_type": null,
+      "is_official": true,
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/934330130_1440095048114384_4925524059429513428_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=q9AeL0bjxyAQ7kNvwGsJYfw&_nc_oc=AdrNhWnJ2-izN0tocvjmQJ1YJFub8CAedI69Cvrg4tYmr9Zv3Kf-Md6KnWjxSmq5U3g&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=sCN9MdyZxs068FzVnNqQCQ&_nc_ss=7f389&oh=00_AQUqIh_MpSKcZS-d3dPjGFAH9Mg_FdlBJn43XhuGO4U38Q&oe=6B183677",
+      "has_image": true,
+      "has_video": false,
+      "media": {
+        "images": [
+          "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/934330130_1440095048114384_4925524059429513428_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=q9AeL0bjxyAQ7kNvwGsJYfw&_nc_oc=AdrNhWnJ2-izN0tocvjmQJ1YJFub8CAedI69Cvrg4tYmr9Zv3Kf-Md6KnWjxSmq5U3g&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=sCN9MdyZxs068FzVnNqQCQ&_nc_ss=7f389&oh=00_AQUqIh_MpSKcZS-d3dPjGFAH9Mg_FdlBJn43XhuGO4U38Q&oe=6B183677",
+          "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/926853546_1188707590177195_3876107984983107367_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mUj9H1WkJT8Q7kNvwH2zO1z&_nc_oc=Adoa4xNn5BwUQ3vssQGTVcfq10kh7J8v6xW8P1AiETDwo1noBIIfLgRmBpqwFphMTrg&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=sCN9MdyZxs068FzVnNqQCQ&_nc_ss=7f389&oh=00_AQW8mr6zuaff7B66tzKCS4dfRLzSROb1U6ZHrIzVSP_13g&oe=6B1843DF"
+        ],
+        "main_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/934330130_1440095048114384_4925524059429513428_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=q9AeL0bjxyAQ7kNvwGsJYfw&_nc_oc=AdrNhWnJ2-izN0tocvjmQJ1YJFub8CAedI69Cvrg4tYmr9Zv3Kf-Md6KnWjxSmq5U3g&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=sCN9MdyZxs068FzVnNqQCQ&_nc_ss=7f389&oh=00_AQUqIh_MpSKcZS-d3dPjGFAH9Mg_FdlBJn43XhuGO4U38Q&oe=6B183677",
+        "videos": []
+      },
+      "status_conflict": false,
+      "status_evidence": [
+        {
+          "status": "precaucion",
+          "published_at": null,
+          "source_id": "fb_abc",
+          "source_name": "ABC Carreteras Bolivia",
+          "tier": 1,
+          "url": "https://www.facebook.com/CarreterasBo/posts/pfbid0dvHpeVqfSfA1XQzTmPfRSBYSdbCgL11uDDBwrYNMgph2FCyu7yBAdJFJLS4NEcbGl?__cft__[0]=AZi_QL8tsV2w-I79IJ7XhZpyGUF4nwM3rvI1nokyyTJVDMZj671TkxNFsoeUwyIKFLd-N-Adr--VoplKrp4kYX9cla9ydwqwjurFHBLG02ZMCwkNpHsj-Vfs2aT1nBUDsVLh7MZ-qcb0jQVi9ODC5U8-rhLfP5sWes8_uuSegZi59UU8vsKlNnMTe8w&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "latest_update_at": null,
+      "videos": [],
+      "sources": [
+        {
+          "id": "fb_abc",
+          "name": "ABC Carreteras Bolivia",
+          "class": "facebook_official",
+          "tier": 1,
+          "page_url": "https://www.facebook.com/CarreterasBo/",
+          "post_url": "https://www.facebook.com/CarreterasBo/posts/pfbid0dvHpeVqfSfA1XQzTmPfRSBYSdbCgL11uDDBwrYNMgph2FCyu7yBAdJFJLS4NEcbGl?__cft__[0]=AZi_QL8tsV2w-I79IJ7XhZpyGUF4nwM3rvI1nokyyTJVDMZj671TkxNFsoeUwyIKFLd-N-Adr--VoplKrp4kYX9cla9ydwqwjurFHBLG02ZMCwkNpHsj-Vfs2aT1nBUDsVLh7MZ-qcb0jQVi9ODC5U8-rhLfP5sWes8_uuSegZi59UU8vsKlNnMTe8w&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j3l89bJ6PJcQ7kNvwEG2K5w&_nc_oc=AdqVGZKVpdRSG3sVtiSsHwHszzQ9orxBEQBy7iwsY7JM4UpPFmAdAPDDrGTxhU6TBZs&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=Qr9U5cheDuG14pVG57WGhA&_nc_ss=7f389&oh=00_AQWO33n2RyeAxdH1iX0f9r3EL0t3xPM9pykN6kbyBIz3LA&oe=6B184A9B",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "verification": "una_fuente",
+      "corroborated": false,
+      "all_urls": [
+        "https://www.facebook.com/CarreterasBo/posts/pfbid0dvHpeVqfSfA1XQzTmPfRSBYSdbCgL11uDDBwrYNMgph2FCyu7yBAdJFJLS4NEcbGl?__cft__[0]=AZi_QL8tsV2w-I79IJ7XhZpyGUF4nwM3rvI1nokyyTJVDMZj671TkxNFsoeUwyIKFLd-N-Adr--VoplKrp4kYX9cla9ydwqwjurFHBLG02ZMCwkNpHsj-Vfs2aT1nBUDsVLh7MZ-qcb0jQVi9ODC5U8-rhLfP5sWes8_uuSegZi59UU8vsKlNnMTe8w&__tn__=%2CO%2CP-R"
+      ],
+      "merged_items": 1,
+      "incident_id": "inc_490bc8753b4a6b",
+      "first_seen_at": "2026-12-04T04:24:56-04:00",
+      "history": [
+        {
+          "at": "2026-12-04T04:24:56-04:00",
+          "detected_at": "2026-12-04T04:24:56-04:00",
+          "reason": "primera_deteccion",
+          "status": "precaucion",
+          "lifecycle_status": "activo",
+          "severity": "alta",
+          "closure_scope": null,
+          "source_count": 1,
+          "sources": [
+            "ABC Carreteras Bolivia"
+          ],
+          "url": "https://www.facebook.com/CarreterasBo/posts/pfbid0dvHpeVqfSfA1XQzTmPfRSBYSdbCgL11uDDBwrYNMgph2FCyu7yBAdJFJLS4NEcbGl?__cft__[0]=AZi_QL8tsV2w-I79IJ7XhZpyGUF4nwM3rvI1nokyyTJVDMZj671TkxNFsoeUwyIKFLd-N-Adr--VoplKrp4kYX9cla9ydwqwjurFHBLG02ZMCwkNpHsj-Vfs2aT1nBUDsVLh7MZ-qcb0jQVi9ODC5U8-rhLfP5sWes8_uuSegZi59UU8vsKlNnMTe8w&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "lifecycle_status": "activo",
+      "is_active": true,
+      "last_seen_at": "2026-12-04T04:24:56-04:00",
+      "seen_this_run": true,
+      "history_count": 1
+    },
+    {
+      "id": "ffa7a2e87d87160a",
+      "source_id": "fb_gob_scz",
+      "source_name": "Gobernación de Santa Cruz",
+      "source_url": "https://www.facebook.com/GobSantaCruz/",
+      "source_class": "facebook_official",
+      "source_tier": 1,
+      "source_icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=t23CYHPg6J4Q7kNvwH-W9iC&_nc_oc=AdqIzicKzFzofEMnFDECxYPLosN1P_u3LAOJzF9B5a4G-BiopRem_3i0x0b1SZxo9LI&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=SKO0QkX9vaRIAbq8jD7WsQ&_nc_ss=7f389&oh=00_AQW0CC40kA-gMi8BD2rGUF8WapmMiqLuGfygPDnGm9WrJg&oe=6B185F3E",
+      "url": "https://www.facebook.com/GobSantaCruz/posts/pfbid02egQmq9rT5HdpoeyxRPMRXv7876y9jXfxH8GjCuFBCQQQbZ79s8SEVebGiFdMvnjjl?__cft__[0]=AZjv68fn1hbBCY6Ow0BZ12q4N7JxwHQpCKnWcPLNmeel9pr-tlZgPE2g-dEKhzlbRdYAJViOHOOJUcZheXGp0BCXirsehhF_7dIPlZxQQp9EhYXjj2fju35ES9k8lfh-lp9rOsA2EWE2aT4qiJrNx8cO2igywqhK7SqakzQdbmFONgkMoI0c_mxJDS8&__tn__=%2CO%2CP-R",
+      "published_at": null,
+      "scraped_at": "2026-12-04T04:24:56-04:00",
+      "department": "Santa Cruz",
+      "municipality": "Santa Cruz de la Sierra",
+      "city": "Santa Cruz de la Sierra",
+      "event_type": "bloqueo",
+      "cause": "protesta_bloqueo",
+      "status": "cerrado",
+      "closure_scope": null,
+      "severity": "media",
+      "confidence": 0.98,
+      "relevance_score": 88,
+      "filter_reasons": [
+        "contexto_vial:5",
+        "evento:bloqueo",
+        "via_detectada:5",
+        "terminos_viales:8",
+        "accion_social:1",
+        "fuente_oficial_facebook"
+      ],
+      "title": "Gobernación de Santa Cruz",
+      "description": "¡Vivamos la Navidad apoyando el talento y el emprendimiento cruceño! Te invitamos a la segunda versión de la feria “Manos Emprendedoras – Edición Navideña”, un espacio donde más de 30 hogares... ¡Vivamos la Navidad apoyando el talento y el emprendimiento cruceño! Te invitamos a la segunda versión de la feria “Manos Emprendedoras – Edición... ¡Vivamos la Navidad apoyando el talento y el emprendimiento cruceño! Te invitamos a la segunda versión de la feria “Manos Emprendedoras – Edición Navideña”, un espacio donde más de 30 hogares mostrarán el talento, la creatividad y el esfuerzo de niños, jóvenes, mujeres y adultos mayores. Encontrá artesanías, adornos navideños, pinturas, gastronomía y muchas opciones para tus regalos de fin de año. Cada compra es una oportunidad para apoyar y fortalecer el trabajo de quienes, con sus propias manos, elaboran estos productos. 5 y 6 de diciembre 15:00 a 22:00 Plaza 24 de Septiembre, frontis de la Casa de Gobierno. ¡Te esperamos! Esta Navidad, regalá solidaridad, apoyá el talento y sumate a esta iniciativa que nos une como cruceños. ¡Vivamos la Navidad apoyando el talento y el emprendimiento cruceño! Te invitamos a la segunda versión de la feria “Manos Emprendedoras – Edición Navideña”, un espacio donde más de 30 hogares mostrarán el talento, la creatividad y el esfuerzo de niños, jóvenes, mujeres y adultos mayores. Encontrá artesanías, adornos navideños, pinturas, gastronomía y muchas opciones para tus regalos de fin de año. Cada compra es una oportunidad para apoyar y fortalecer el trabajo de quienes, con sus propias manos, elaboran estos productos. 5 y 6 de diciembre 15:00 a 22:00 Plaza 24 de Septiembre, frontis de la Casa de Gobierno. ¡Te esperamos! Esta Navidad, regalá solidaridad, apoyá el talento y sumate a esta iniciativa que nos une como cruceños. Desde el Despacho de la Primera Dama departamental lanzamos la segunda versión de la feria ‘Manos Emprendedoras’, un espacio destinado a promover el talento, la creatividad y el trabajo de más de 30 hogares. Se realizará este sábado 5 y domingo 6 de diciembre, de 15:00 a 22:00, en la plaza 24 de Septiembre, en el frontis de la Casa de Gobierno. Desde el Despacho de la Primera Dama departamental lanzamos la segunda versión de la feria ‘Manos Emprendedoras’, un espacio destinado a promover el talento, la creatividad y el trabajo de más de 30 hogares. Se realizará este sábado 5 y domingo 6 de diciembre, de 15:00 a 22:00, en la plaza 24 de Septiembre, en el frontis de la Casa de Gobierno. Realizamos trabajos de mantenimiento vial en la provincia Chiquitos, mediante nivelación a máquina, incluyendo conformación de cunetas, en la ruta Río Tucavaca – Aguas Negras – Límite Provincial, con el objetivo de mejorar las condiciones de transitabilidad y facilitar la circulación vehicular. A través del Servicio Departamental de Caminos seguimos trabajando en territorio para mantener y mejorar nuestra Red Vial Departamental en beneficio de las comunidades. Realizamos trabajos de mantenimiento vial en la provincia Chiquitos, mediante nivelación a máquina, incluyendo conformación de cunetas, en la ruta Río Tucavaca – Aguas Negras – Límite Provincial, con el objetivo de mejorar las condiciones de transitabilidad y facilitar la circulación vehicular. A través del Servicio Departamental de Caminos seguimos trabajando en territorio para mantener y mejorar nuestra Red Vial Departamental en beneficio de las comunidades. En el municipio de Concepción, se realizan labores de mantenimiento rutinario con motoniveladora y nivelación de plataforma en la ruta El Carmen – Medio Mote. Asimismo, en el municipio de Cuatro Cañadas, se desarrollan trabajos de carguío de material y reparación de alcantarillas en la ruta Las Conchas – Las Cachas, contribuyendo a mejorar las condiciones de transitabilidad y el drenaje de la vía. El Servicio Departamental de Caminos continúa trabajando en territorio para mantener y mejorar nuestra Red Vial Departamental en beneficio de las comunidades. En el municipio de Concepción, se realizan labores de mantenimiento rutinario con motoniveladora y nivelación de plataforma en la ruta El Carmen – Medio Mote. Asimismo, en el municipio de Cuatro Cañadas, se desarrollan trabajos de carguío de material y reparación de alcantarillas en la ruta Las Conchas – Las Cachas, contribuyendo a mejorar las condiciones de transitabilidad y el drenaje de la vía. El Servicio Departamental de Caminos continúa trabajando en territorio para mantener y mejorar nuestra Red Vial Departamental en beneficio de las comunidades. Así se habla Sarita, inculcando nuestra cultura. Muchas gracias por tan lindas palabras, por estar siempre para nosotros, un gran abrazo Sarita Mansilla ¡Atentos saludos a Sarah Mansilla, excelente Directora de Turismo y Cultura de Santa Cruz! muchas felicidades a mi querido pueblo San Xavier Que pena los bloqueos La Gobernación de Santa Cruz, a través del Centro de Atención y Derivación (CAD), recibió dos individuos de mono capuchi",
+      "original_text": "¡Vivamos la Navidad apoyando el talento y el emprendimiento cruceño! Te invitamos a la segunda versión de la feria “Manos Emprendedoras – Edición Navideña”, un espacio donde más de 30 hogares... ¡Vivamos la Navidad apoyando el talento y el emprendimiento cruceño! Te invitamos a la segunda versión de la feria “Manos Emprendedoras – Edición... ¡Vivamos la Navidad apoyando el talento y el emprendimiento cruceño! Te invitamos a la segunda versión de la feria “Manos Emprendedoras – Edición Navideña”, un espacio donde más de 30 hogares mostrarán el talento, la creatividad y el esfuerzo de niños, jóvenes, mujeres y adultos mayores. Encontrá artesanías, adornos navideños, pinturas, gastronomía y muchas opciones para tus regalos de fin de año. Cada compra es una oportunidad para apoyar y fortalecer el trabajo de quienes, con sus propias manos, elaboran estos productos. 5 y 6 de diciembre 15:00 a 22:00 Plaza 24 de Septiembre, frontis de la Casa de Gobierno. ¡Te esperamos! Esta Navidad, regalá solidaridad, apoyá el talento y sumate a esta iniciativa que nos une como cruceños. ¡Vivamos la Navidad apoyando el talento y el emprendimiento cruceño! Te invitamos a la segunda versión de la feria “Manos Emprendedoras – Edición Navideña”, un espacio donde más de 30 hogares mostrarán el talento, la creatividad y el esfuerzo de niños, jóvenes, mujeres y adultos mayores. Encontrá artesanías, adornos navideños, pinturas, gastronomía y muchas opciones para tus regalos de fin de año. Cada compra es una oportunidad para apoyar y fortalecer el trabajo de quienes, con sus propias manos, elaboran estos productos. 5 y 6 de diciembre 15:00 a 22:00 Plaza 24 de Septiembre, frontis de la Casa de Gobierno. ¡Te esperamos! Esta Navidad, regalá solidaridad, apoyá el talento y sumate a esta iniciativa que nos une como cruceños. Desde el Despacho de la Primera Dama departamental lanzamos la segunda versión de la feria ‘Manos Emprendedoras’, un espacio destinado a promover el talento, la creatividad y el trabajo de más de 30 hogares. Se realizará este sábado 5 y domingo 6 de diciembre, de 15:00 a 22:00, en la plaza 24 de Septiembre, en el frontis de la Casa de Gobierno. Desde el Despacho de la Primera Dama departamental lanzamos la segunda versión de la feria ‘Manos Emprendedoras’, un espacio destinado a promover el talento, la creatividad y el trabajo de más de 30 hogares. Se realizará este sábado 5 y domingo 6 de diciembre, de 15:00 a 22:00, en la plaza 24 de Septiembre, en el frontis de la Casa de Gobierno. Realizamos trabajos de mantenimiento vial en la provincia Chiquitos, mediante nivelación a máquina, incluyendo conformación de cunetas, en la ruta Río Tucavaca – Aguas Negras – Límite Provincial, con el objetivo de mejorar las condiciones de transitabilidad y facilitar la circulación vehicular. A través del Servicio Departamental de Caminos seguimos trabajando en territorio para mantener y mejorar nuestra Red Vial Departamental en beneficio de las comunidades. Realizamos trabajos de mantenimiento vial en la provincia Chiquitos, mediante nivelación a máquina, incluyendo conformación de cunetas, en la ruta Río Tucavaca – Aguas Negras – Límite Provincial, con el objetivo de mejorar las condiciones de transitabilidad y facilitar la circulación vehicular. A través del Servicio Departamental de Caminos seguimos trabajando en territorio para mantener y mejorar nuestra Red Vial Departamental en beneficio de las comunidades. En el municipio de Concepción, se realizan labores de mantenimiento rutinario con motoniveladora y nivelación de plataforma en la ruta El Carmen – Medio Mote. Asimismo, en el municipio de Cuatro Cañadas, se desarrollan trabajos de carguío de material y reparación de alcantarillas en la ruta Las Conchas – Las Cachas, contribuyendo a mejorar las condiciones de transitabilidad y el drenaje de la vía. El Servicio Departamental de Caminos continúa trabajando en territorio para mantener y mejorar nuestra Red Vial Departamental en beneficio de las comunidades. En el municipio de Concepción, se realizan labores de mantenimiento rutinario con motoniveladora y nivelación de plataforma en la ruta El Carmen – Medio Mote. Asimismo, en el municipio de Cuatro Cañadas, se desarrollan trabajos de carguío de material y reparación de alcantarillas en la ruta Las Conchas – Las Cachas, contribuyendo a mejorar las condiciones de transitabilidad y el drenaje de la vía. El Servicio Departamental de Caminos continúa trabajando en territorio para mantener y mejorar nuestra Red Vial Departamental en beneficio de las comunidades. Así se habla Sarita, inculcando nuestra cultura. Muchas gracias por tan lindas palabras, por estar siempre para nosotros, un gran abrazo Sarita Mansilla ¡Atentos saludos a Sarah Mansilla, excelente Directora de Turismo y Cultura de Santa Cruz! muchas felicidades a mi querido pueblo San Xavier Que pena los bloqueos La Gobernación de Santa Cruz, a través del Centro de Atención y Derivación (CAD), recibió dos individuos de mono capuchino decomisados por el municipio de Yapacaní. Tras recibir la primera atención médico-veterinaria en el Bioparque Curucusí de Buena Vista, ambos ejemplares fueron trasladados al CAD para continuar con su evaluación, atención especializada y recuperación. Desde la Gobernación recordamos que los animales silvestres no son mascotas. ¡No compres ni fomentes el tráfico ilegal de fauna silvestre! La Gobernación de Santa Cruz, a través del Centro de Atención y Derivación (CAD), recibió dos individuos de mono capuchino decomisados por el municipio de Yapacaní. Tras recibir la primera atención médico-veterinaria en el Bioparque Curucusí de Buena Vista, ambos ejemplares fueron trasladados al CAD para continuar con su evaluación, atención especializada y recuperación. Desde la Gobernación recordamos que los animales silvestres no son mascotas. ¡No compres ni fomentes el tráfico ilegal de fauna silvestre! Hay que informar una y otra vez a la población que la tenencia de animales silvestres es penada por ley y que muchos de estos animales tarde o temprano representan un peligro y una carga para la gente, que nadie quiere asumir. Algún teléfono por favor Gracias por el rescate asi de vulnerables y desprotegidas estan nuestra fauna salvaje y silvestre facil para el trafico ilegal urge leyes duras en favor de ellos El parque se eliminó los animales no porque protegen si no porque les cuesta dinero En un operativo conjunto entre la Gobernación de Santa Cruz, la Autoridad de Fiscalización y Control Social de Bosques y Tierra (ABT) y el Gobierno Municipal, se identificaron más de 65 árboles talados, aproximadamente cinco hectáreas afectadas y actividades que incumplen la normativa ambiental en el cordón ecológico. Las instituciones coordinarán acciones para establecer responsabilidades, aplicar las sanciones correspondientes y promover la recuperación de esta importante barrera natural frente a las crecidas del río Piraí. En un operativo conjunto entre la Gobernación de Santa Cruz, la Autoridad de Fiscalización y Control Social de Bosques y Tierra (ABT) y el Gobierno Municipal, se identificaron más de 65 árboles talados, aproximadamente cinco hectáreas afectadas y actividades que incumplen la normativa ambiental en el cordón ecológico. Las instituciones coordinarán acciones para establecer responsabilidades, aplicar las sanciones correspondientes y promover la recuperación de esta importante barrera natural frente a las crecidas del río Piraí. Felicidades Federico, estamos prestos para apoyar en la campaña de Reforestación de nuestro Cordón Ecológico. Esta es la época ideal. Gloria B. Representante de Amigos del Árbol Buen trabajo El cordón ecológico es intocable... Reforestación Muy bien Excelente Gracias trabajo Excelente! Todo mi apoyo! Revisen bien. Los que dieron autorización de planificación y aprobación de loteamiento, son varias alcaldías en diferentes gestiones. Un patrimonio es un patrimonio y mas si es para evitar inundaciones Nuestro equipo del Servicio Departamental de Caminos ejecuta trabajos de mantenimiento vial en la provincia Andrés Ibáñez. En la ruta Limoncito – Límite Municipal La Guardia, se realizan labores de carguío de material. Asimismo, en la ruta El Torno – La Forestal, se desarrollan trabajos de nivelación a máquina, incluyendo limpieza y conformación de cunetas, con el objetivo de mejorar las condiciones de transitabilidad. Continuamos trabajando en territorio para mantener y mejorar nuestra Red Vial Departamental en beneficio de las comunidades. Nuestro equipo del Servicio Departamental de Caminos ejecuta trabajos de mantenimiento vial en la provincia Andrés Ibáñez. En la ruta Limoncito – Límite Municipal La Guardia, se realizan labores de carguío de material. Asimismo, en la ruta El Torno – La Forestal, se desarrollan trabajos de nivelación a máquina, incluyendo limpieza y conformación de cunetas, con el objetivo de mejorar las condiciones de transitabilidad. Continuamos trabajando en territorio para mantener y mejorar nuestra Red Vial Departamental en beneficio de las comunidades. ¡San Javier, 335 años de fe, historia y tradición! En su fiesta patronal, celebramos a la primera misión jesuítica de Chiquitos, cuna de un invaluable legado cultural, musical y arquitectónico que engrandece nuestra identidad cruceña. Nuestro homenaje al pueblo javiereño, que mantiene vivas sus costumbres y transmite su riqueza cultural de generación en generación. ¡Felicidades, San Javier! ¡San Javier, 335 años de fe, historia y tradición! En su fiesta patronal, celebramos a la primera misión jesuítica de Chiquitos, cuna de un invaluable legado cultural, musical y arquitectónico que engrandece nuestra identidad cruceña. Nuestro homenaje al pueblo javiereño, que mantiene vivas sus costumbres y transmite su riqueza cultural de generación en generación. ¡Felicidades, San Javier! Felicidades a gente maravillosa de San Javier tengo muy lindos recuerdos de amigos de ese pueblo hospitalario Que Dios bendiga a esa hermosa tierra esa hermosa gente y que haya siempre la paz y la prosperidad y más que toda la bendición de Dios. Felicidades mi hermoso pueblo de San Javier Que pena con el transporte no hay por donde pasar, quería disfrutar de una excelente estadía en este pueblo hermoso y lleno de costumbres de antaño, felicidades san Javier mi pueblito amado muchas felicidades al Santo Patrono San Francisco Xavier PARAISO TERRENAL Felicidades!! Orgullosa de mi hermoso pueblo q me vio nacer Qué pena que los bloqueos impidan llegar a San Javier para la celebración que con tanto esfuerzo organizó la Alcaldía !!!! La vicegobernadora Paola Aguirre sostuvo hoy una serie e reuniones en la ciudad de La Paz. Desde La Paz, llevamos adelante una agenda de reuniones con ministros y viceministros para gestionar soluciones a temas que afectan directamente a Santa Cruz y a los demás gobiernos departamentales. Estamos trabajando para que el Gobierno Nacional asuma el pago del bono de vacunación y los prediarios, responsabilidades que deben ser atendidas para evitar conflictos, paros y la interrupción de servicios que perjudican a la población. También abordamos con el Ministerio de Trabajo la necesidad de impulsar una normativa nacional que garantice la continuidad de los servicios públicos, especialmente la salud. No podemos permitir que las medidas de presión a asumidas por sindicatos terminen afectando el derecho de la ciudadanía a recibir atención médica. Asimismo, planteamos la descentralización de la educación como una alternativa para aliviar la presión financiera de las gobernaciones. Seguimos gestionando y defendiendo los intereses de Santa Cruz, con una visión de autonomía, responsabilidad institucional y respeto a los derechos de todos los cruceños. #PaolaVicegobernadora Desde La Paz, llevamos adelante una agenda de reuniones con ministros y viceministros para gestionar soluciones a temas que afectan directamente a Santa Cruz y a los demás gobiernos departamentales. Estamos trabajando para que e",
+      "roads": [
+        "ruta Río Tucavaca – Aguas Negras – Límite Provincial",
+        "ruta El Carmen – Medio Mote",
+        "ruta Las Conchas – Las Cachas",
+        "ruta Limoncito – Límite Municipal La Guardia",
+        "ruta El Torno – La Forestal"
+      ],
+      "places": [],
+      "kilometer_mentions": [],
+      "directions": [
+        "Vivamos la Navidad apoyando el t -> lento y el emprendimiento cruceño",
+        "Te invitamos a la segunda versión de l -> feria",
+        "Edición N -> videña",
+        "un espacio donde más de 30 hog -> res",
+        "un espacio donde más de 30 hogares mostr -> rán el talento",
+        "la creativid -> d y el esfuerzo de niños",
+        "mujeres y adultos mayores. Encontrá artes -> nías",
+        "adornos n -> videños"
+      ],
+      "alternative_routes": [],
+      "affected_vehicles": [],
+      "time_mentions": [
+        "15:00",
+        "22:00"
+      ],
+      "keywords": [
+        "bloqueo",
+        "bloqueos",
+        "medidas de presión",
+        "paro",
+        "tráfico",
+        "ruta",
+        "transitabilidad",
+        "mantenimiento vial"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "location_query": "ruta Río Tucavaca – Aguas Negras – Límite Provincial, Santa Cruz de la Sierra, Santa Cruz, Bolivia",
+      "image_urls": [
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/936830780_1478386134256253_3643112461438381299_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=KxyMgoQqpdUQ7kNvwGhc3aR&_nc_oc=Adr2U7aI1kX2fmCoslqI1ZYeN5X5o6DQp5l2mj3V810xCIee29RXfjirIVnjE433VSE&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=XxeoFMEUuikiDhTns0v-nQ&_nc_ss=7f389&oh=00_AQWaHxCds64wo021gnwtnhGNfK0ozsvtyIevGE6zMoUd1A&oe=6B1860C4",
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/936830780_1478386134256253_3643112461438381299_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=KxyMgoQqpdUQ7kNvwGhc3aR&_nc_oc=Adr2U7aI1kX2fmCoslqI1ZYeN5X5o6DQp5l2mj3V810xCIee29RXfjirIVnjE433VSE&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=nW58EQxyc_rU0-aYU4D2DQ&_nc_ss=7f389&oh=00_AQVqob7gSBghmE_hKcE0rgnJkFa-0NuEvDbcctBXyDbytA&oe=6B1860C4",
+        "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/932732979_1870169627339241_7792080809985771498_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=GjmkNQgQwxMQ7kNvwHlOb0U&_nc_oc=AdqUPZCirtWthfZluu4rghXLV-qLVbq3N-dPlEv-UrZy-lMybVjbWg7TebSj-C7zuaY&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=nW58EQxyc_rU0-aYU4D2DQ&_nc_ss=7f389&oh=00_AQW1bH1t06Nz72tTpPGwVnWTptHvVwTzCyfT0_qEVemZKQ&oe=6B185DD5",
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/933409192_1139636752319881_2586975879498639201_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=RAiWsOER9OMQ7kNvwGfGUZo&_nc_oc=Adq07FZ1t5tRF9WzynPuaYZmew-5mKpFFHDLD9gkTLnvokGBX_EYJce8-_q3RNm8g30&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=nW58EQxyc_rU0-aYU4D2DQ&_nc_ss=7f389&oh=00_AQXe98OgehyOEDlGnxBbnlKrnjcnC0Toa37QolCLL87P8g&oe=6B186154",
+        "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/932974845_4436832123198764_3841049188553318753_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=HspLNkDcZ5EQ7kNvwEyi-76&_nc_oc=Adpxp2iYAddigiSnSd7gpBjhtsBcZh6bj8Vk8Sz6hoxGU3i58iLBsIHUw4PszpI1Jao&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=nW58EQxyc_rU0-aYU4D2DQ&_nc_ss=7f389&oh=00_AQUGgYV35j2nS1ufPK0lmCkDbFs1OhwG8fp1Cwj7RAjgrg&oe=6B18650A",
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/939601706_2624266795232885_3770608103851747246_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=bhBQPFJEm6oQ7kNvwGWrRQE&_nc_oc=Adr3_3nyCg7xtmpHRyzRq9WHPXHDyKZ2VfIlFpt4LKL3cGEyrIEC_xv1O9JP9UgZ1Zg&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=nW58EQxyc_rU0-aYU4D2DQ&_nc_ss=7f389&oh=00_AQXxJI7effbdvXZhVwOg0dtwHWJbKHds_bY3VaYT0x4Bew&oe=6B185C69"
+      ],
+      "video_url": null,
+      "video_thumbnail_url": null,
+      "video_type": null,
+      "is_official": true,
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/936830780_1478386134256253_3643112461438381299_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=KxyMgoQqpdUQ7kNvwGhc3aR&_nc_oc=Adr2U7aI1kX2fmCoslqI1ZYeN5X5o6DQp5l2mj3V810xCIee29RXfjirIVnjE433VSE&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=XxeoFMEUuikiDhTns0v-nQ&_nc_ss=7f389&oh=00_AQWaHxCds64wo021gnwtnhGNfK0ozsvtyIevGE6zMoUd1A&oe=6B1860C4",
+      "has_image": true,
+      "has_video": false,
+      "media": {
+        "images": [
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/936830780_1478386134256253_3643112461438381299_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=KxyMgoQqpdUQ7kNvwGhc3aR&_nc_oc=Adr2U7aI1kX2fmCoslqI1ZYeN5X5o6DQp5l2mj3V810xCIee29RXfjirIVnjE433VSE&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=XxeoFMEUuikiDhTns0v-nQ&_nc_ss=7f389&oh=00_AQWaHxCds64wo021gnwtnhGNfK0ozsvtyIevGE6zMoUd1A&oe=6B1860C4",
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/936830780_1478386134256253_3643112461438381299_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=KxyMgoQqpdUQ7kNvwGhc3aR&_nc_oc=Adr2U7aI1kX2fmCoslqI1ZYeN5X5o6DQp5l2mj3V810xCIee29RXfjirIVnjE433VSE&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=nW58EQxyc_rU0-aYU4D2DQ&_nc_ss=7f389&oh=00_AQVqob7gSBghmE_hKcE0rgnJkFa-0NuEvDbcctBXyDbytA&oe=6B1860C4",
+          "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/932732979_1870169627339241_7792080809985771498_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=GjmkNQgQwxMQ7kNvwHlOb0U&_nc_oc=AdqUPZCirtWthfZluu4rghXLV-qLVbq3N-dPlEv-UrZy-lMybVjbWg7TebSj-C7zuaY&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=nW58EQxyc_rU0-aYU4D2DQ&_nc_ss=7f389&oh=00_AQW1bH1t06Nz72tTpPGwVnWTptHvVwTzCyfT0_qEVemZKQ&oe=6B185DD5",
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/933409192_1139636752319881_2586975879498639201_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=RAiWsOER9OMQ7kNvwGfGUZo&_nc_oc=Adq07FZ1t5tRF9WzynPuaYZmew-5mKpFFHDLD9gkTLnvokGBX_EYJce8-_q3RNm8g30&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=nW58EQxyc_rU0-aYU4D2DQ&_nc_ss=7f389&oh=00_AQXe98OgehyOEDlGnxBbnlKrnjcnC0Toa37QolCLL87P8g&oe=6B186154",
+          "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/932974845_4436832123198764_3841049188553318753_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=HspLNkDcZ5EQ7kNvwEyi-76&_nc_oc=Adpxp2iYAddigiSnSd7gpBjhtsBcZh6bj8Vk8Sz6hoxGU3i58iLBsIHUw4PszpI1Jao&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=nW58EQxyc_rU0-aYU4D2DQ&_nc_ss=7f389&oh=00_AQUGgYV35j2nS1ufPK0lmCkDbFs1OhwG8fp1Cwj7RAjgrg&oe=6B18650A",
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/939601706_2624266795232885_3770608103851747246_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=bhBQPFJEm6oQ7kNvwGWrRQE&_nc_oc=Adr3_3nyCg7xtmpHRyzRq9WHPXHDyKZ2VfIlFpt4LKL3cGEyrIEC_xv1O9JP9UgZ1Zg&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=nW58EQxyc_rU0-aYU4D2DQ&_nc_ss=7f389&oh=00_AQXxJI7effbdvXZhVwOg0dtwHWJbKHds_bY3VaYT0x4Bew&oe=6B185C69"
+        ],
+        "main_image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/936830780_1478386134256253_3643112461438381299_n.png?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=KxyMgoQqpdUQ7kNvwGhc3aR&_nc_oc=Adr2U7aI1kX2fmCoslqI1ZYeN5X5o6DQp5l2mj3V810xCIee29RXfjirIVnjE433VSE&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=XxeoFMEUuikiDhTns0v-nQ&_nc_ss=7f389&oh=00_AQWaHxCds64wo021gnwtnhGNfK0ozsvtyIevGE6zMoUd1A&oe=6B1860C4",
+        "videos": []
+      },
+      "status_conflict": false,
+      "status_evidence": [
+        {
+          "status": "cerrado",
+          "published_at": null,
+          "source_id": "fb_gob_scz",
+          "source_name": "Gobernación de Santa Cruz",
+          "tier": 1,
+          "url": "https://www.facebook.com/GobSantaCruz/posts/pfbid02egQmq9rT5HdpoeyxRPMRXv7876y9jXfxH8GjCuFBCQQQbZ79s8SEVebGiFdMvnjjl?__cft__[0]=AZjv68fn1hbBCY6Ow0BZ12q4N7JxwHQpCKnWcPLNmeel9pr-tlZgPE2g-dEKhzlbRdYAJViOHOOJUcZheXGp0BCXirsehhF_7dIPlZxQQp9EhYXjj2fju35ES9k8lfh-lp9rOsA2EWE2aT4qiJrNx8cO2igywqhK7SqakzQdbmFONgkMoI0c_mxJDS8&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "latest_update_at": null,
+      "videos": [],
+      "sources": [
+        {
+          "id": "fb_gob_scz",
+          "name": "Gobernación de Santa Cruz",
+          "class": "facebook_official",
+          "tier": 1,
+          "page_url": "https://www.facebook.com/GobSantaCruz/",
+          "post_url": "https://www.facebook.com/GobSantaCruz/posts/pfbid02egQmq9rT5HdpoeyxRPMRXv7876y9jXfxH8GjCuFBCQQQbZ79s8SEVebGiFdMvnjjl?__cft__[0]=AZjv68fn1hbBCY6Ow0BZ12q4N7JxwHQpCKnWcPLNmeel9pr-tlZgPE2g-dEKhzlbRdYAJViOHOOJUcZheXGp0BCXirsehhF_7dIPlZxQQp9EhYXjj2fju35ES9k8lfh-lp9rOsA2EWE2aT4qiJrNx8cO2igywqhK7SqakzQdbmFONgkMoI0c_mxJDS8&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=t23CYHPg6J4Q7kNvwH-W9iC&_nc_oc=AdqIzicKzFzofEMnFDECxYPLosN1P_u3LAOJzF9B5a4G-BiopRem_3i0x0b1SZxo9LI&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=SKO0QkX9vaRIAbq8jD7WsQ&_nc_ss=7f389&oh=00_AQW0CC40kA-gMi8BD2rGUF8WapmMiqLuGfygPDnGm9WrJg&oe=6B185F3E",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "verification": "una_fuente",
+      "corroborated": false,
+      "all_urls": [
+        "https://www.facebook.com/GobSantaCruz/posts/pfbid02egQmq9rT5HdpoeyxRPMRXv7876y9jXfxH8GjCuFBCQQQbZ79s8SEVebGiFdMvnjjl?__cft__[0]=AZjv68fn1hbBCY6Ow0BZ12q4N7JxwHQpCKnWcPLNmeel9pr-tlZgPE2g-dEKhzlbRdYAJViOHOOJUcZheXGp0BCXirsehhF_7dIPlZxQQp9EhYXjj2fju35ES9k8lfh-lp9rOsA2EWE2aT4qiJrNx8cO2igywqhK7SqakzQdbmFONgkMoI0c_mxJDS8&__tn__=%2CO%2CP-R"
+      ],
+      "merged_items": 1,
+      "incident_id": "inc_0c22c3d9ff42b8",
+      "first_seen_at": "2026-12-04T04:24:56-04:00",
+      "history": [
+        {
+          "at": "2026-12-04T04:24:56-04:00",
+          "detected_at": "2026-12-04T04:24:56-04:00",
+          "reason": "primera_deteccion",
+          "status": "cerrado",
+          "lifecycle_status": "activo",
+          "severity": "media",
+          "closure_scope": null,
+          "source_count": 1,
+          "sources": [
+            "Gobernación de Santa Cruz"
+          ],
+          "url": "https://www.facebook.com/GobSantaCruz/posts/pfbid02egQmq9rT5HdpoeyxRPMRXv7876y9jXfxH8GjCuFBCQQQbZ79s8SEVebGiFdMvnjjl?__cft__[0]=AZjv68fn1hbBCY6Ow0BZ12q4N7JxwHQpCKnWcPLNmeel9pr-tlZgPE2g-dEKhzlbRdYAJViOHOOJUcZheXGp0BCXirsehhF_7dIPlZxQQp9EhYXjj2fju35ES9k8lfh-lp9rOsA2EWE2aT4qiJrNx8cO2igywqhK7SqakzQdbmFONgkMoI0c_mxJDS8&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "lifecycle_status": "activo",
+      "is_active": true,
+      "last_seen_at": "2026-12-04T04:24:56-04:00",
+      "seen_this_run": true,
+      "history_count": 1
+    },
+    {
+      "id": "20f8a3ef705286e8",
+      "source_id": "fb_transito_nacional",
+      "source_name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
+      "source_url": "https://www.facebook.com/bolivia.transito/",
+      "source_class": "facebook_official",
+      "source_tier": 1,
+      "source_icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=UtiADEWjuT0Q7kNvwGVOLqj&_nc_oc=AdrVcAC_BRX2v5MHHKf7eNJpPL5MY8kGcG_NOM585cQ8INRBpEcEcMmKCwxFq3bBJsc&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=t7jIo2xtVvG8Uk5LVRX-DQ&_nc_ss=7f389&oh=00_AQUYmxor9eyagSHpHv02Z_oSzCeq3vTlooaEri93BMOMoA&oe=6B18536B",
+      "url": "https://www.facebook.com/bolivia.transito/posts/pfbid0us5iEgwCssRUx63vQGRojHo7w788UZ1q22Edy3Upvp9QMTYMs2Eb9GA3zr4XGQSGl?__cft__[0]=AZiTa2RbWkc4WAK1L-_HVCrbVAJYtsIz9Enct-fVk8Hgi9CqtI_baNK2TeXPnRods_LkckmeNH6OWWllRVmahwaAczMMvhgNBWBRUVA9wMexMkMj6ZspS0S4uq1r0D-hxjeGbluv3p3Uw27eOJyW9sZFVe2NsRIiuDWPyTHwlJHy1YiwoG5jhxjVFXk&__tn__=%2CO%2CP-R",
+      "published_at": null,
+      "scraped_at": "2026-12-04T04:24:56-04:00",
+      "department": "Cochabamba",
+      "municipality": "Cochabamba",
+      "city": "Cochabamba",
+      "event_type": "congestion",
+      "cause": "evento",
+      "status": "precaucion",
+      "closure_scope": null,
+      "severity": "media",
+      "confidence": 0.9,
+      "relevance_score": 67,
+      "filter_reasons": [
+        "contexto_vial:7",
+        "evento:congestion",
+        "terminos_viales:6",
+        "fuente_oficial_facebook"
+      ],
+      "title": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
+      "description": "🚌🛡️ PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 🇧🇴 ​Este 23 de noviembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Potosí,... 🚌🛡️ PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 🇧🇴 ​Este 23 de noviembre, la Dirección Departamental de Tránsito,... PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 ​Este 23 de noviembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Potosí, participó en la Feria Interinstitucional organizada por el Órgano Judicial y la Cámara de Senadores en coordinación con el Ministerio de Gobierno, junto a distintas unidades especializadas de la Policía Boliviana FELCV, FELCC, FELCN y DIPROVE. ​Durante la jornada, Tránsito Potosí promovió la prevención, la seguridad ciudadana, la educación vial y la socialización de los servicios policiales en beneficio de la población, fortaleciendo el acercamiento entre la Policía Boliviana y la sociedad. ​ Temas expuestos: Señales de tránsito: ​Señales preventivas, reglamentarias e informativas. ​Identificación de señales de prohibición. Educación vial para peatones: ​Uso correcto de la via y uso de pasos peatonales. ​Evitar el uso del teléfono celular al caminar por la vía. Seguridad para motociclistas: ​Uso obligatorio del casco de seguridad. ​Respeto a los límites de velocidad y prevención de maniobras peligrosas. Seguridad para conductores: ​Uso del cinturón de seguridad. ​Prohibición de conducir bajo influencia del alcohol. ​Respeto a las normas de circulación y no hacer uso del teléfono celular al conducir. \"200 AÑOS DE HISTORIA, VOCACIÓN Y SERVICIO A LA PATRIA\" ​#PoliciaBoliviana #IntegridadDignidadYTransparenciaAlServicioDeLaSociedad #TránsitoBolivia #FeriaInterinstitucional #Potosí www.policia.bo PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 ​Este 23 de noviembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Potosí, participó en la Feria Interinstitucional organizada por el Órgano Judicial y la Cámara de Senadores en coordinación con el Ministerio de Gobierno, junto a distintas unidades especializadas de la Policía Boliviana FELCV, FELCC, FELCN y DIPROVE. ​Durante la jornada, Tránsito Potosí promovió la prevención, la seguridad ciudadana, la educación vial y la socialización de los servicios policiales en beneficio de la población, fortaleciendo el acercamiento entre la Policía Boliviana y la sociedad. ​ Temas expuestos: Señales de tránsito: ​Señales preventivas, reglamentarias e informativas. ​Identificación de señales de prohibición. Educación vial para peatones: ​Uso correcto de la via y uso de pasos peatonales. ​Evitar el uso del teléfono celular al caminar por la vía. Seguridad para motociclistas: ​Uso obligatorio del casco de seguridad. ​Respeto a los límites de velocidad y prevención de maniobras peligrosas. Seguridad para conductores: ​Uso del cinturón de seguridad. ​Prohibición de conducir bajo influencia del alcohol. ​Respeto a las normas de circulación y no hacer uso del teléfono celular al conducir. \"200 AÑOS DE HISTORIA, VOCACIÓN Y SERVICIO A LA PATRIA\" ​#PoliciaBoliviana #IntegridadDignidadYTransparenciaAlServicioDeLaSociedad #TránsitoBolivia #FeriaInterinstitucional #Potosí www.policia.bo DESPLIEGUE DEL OPERATIVO DE PATRULLAJE PREVENTIVO AEREO NO TRIPULADO (DRONES) Y CONCIENTIZACION SOBRE EL USO DEL CASCO DE SEGURIDAD El Sr. Cnl. MSc. CAD. Wilson Ernesto Flores Claros, Subcomandante Departamental de Policía Oruro, junto al Sr. Cnl. MSc. CAD. Charlon Burt Torrez Valenzuela, Director Departamental de Tránsito, Transporte y Seguridad Vial, encabezó el despliegue del Operativo Aéreo No Tripulado (Drones) focalizado en puntos estratégicos de nuestra ciudad. Durante esta intervención, se desplegó al personal policial para ejecutar patrullajes preventivos con apoyo tecnológico aéreo, acompañados de una campaña directa de concientización dirigida a los conductores de motocicletas sobre el uso obligatorio y correcto del casco de seguridad, con el firme objetivo de reducir los índices de accidentabilidad y proteger la integridad física de la ciudadanía. \"200 AÑOS DE HISTORIA, VOCACIÓN Y SERVICIO A LA PATRIA\" ​#PoliciaBoliviana #IntegridadDignidadYTransparenciaAlServicioDeLaSociedad #TránsitoBolivia #Oruro www.policia.bo DESPLIEGUE DEL OPERATIVO DE PATRULLAJE PREVENTIVO AEREO NO TRIPULADO (DRONES) Y CONCIENTIZACION SOBRE EL USO DEL CASCO DE SEGURIDAD El Sr. Cnl. MSc. CAD. Wilson Ernesto Flores Claros, Subcomandante Departamental de Policía Oruro, junto al Sr. Cnl. MSc. CAD. Charlon Burt Torrez Valenzuela, Director Departamental de Tránsito, Transporte y Seguridad Vial, encabezó el despliegue del Operativo Aéreo No Tripulado (Drones) focalizado en puntos estratégicos de nuestra ciudad. Durante esta intervención, se desplegó al personal policial para ejecutar patrullajes preventivos con apoyo tecnológico aéreo, acompañados",
+      "original_text": "🚌🛡️ PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 🇧🇴 ​Este 23 de noviembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Potosí,... 🚌🛡️ PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 🇧🇴 ​Este 23 de noviembre, la Dirección Departamental de Tránsito,... PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 ​Este 23 de noviembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Potosí, participó en la Feria Interinstitucional organizada por el Órgano Judicial y la Cámara de Senadores en coordinación con el Ministerio de Gobierno, junto a distintas unidades especializadas de la Policía Boliviana FELCV, FELCC, FELCN y DIPROVE. ​Durante la jornada, Tránsito Potosí promovió la prevención, la seguridad ciudadana, la educación vial y la socialización de los servicios policiales en beneficio de la población, fortaleciendo el acercamiento entre la Policía Boliviana y la sociedad. ​ Temas expuestos: Señales de tránsito: ​Señales preventivas, reglamentarias e informativas. ​Identificación de señales de prohibición. Educación vial para peatones: ​Uso correcto de la via y uso de pasos peatonales. ​Evitar el uso del teléfono celular al caminar por la vía. Seguridad para motociclistas: ​Uso obligatorio del casco de seguridad. ​Respeto a los límites de velocidad y prevención de maniobras peligrosas. Seguridad para conductores: ​Uso del cinturón de seguridad. ​Prohibición de conducir bajo influencia del alcohol. ​Respeto a las normas de circulación y no hacer uso del teléfono celular al conducir. \"200 AÑOS DE HISTORIA, VOCACIÓN Y SERVICIO A LA PATRIA\" ​#PoliciaBoliviana #IntegridadDignidadYTransparenciaAlServicioDeLaSociedad #TránsitoBolivia #FeriaInterinstitucional #Potosí www.policia.bo PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 ​Este 23 de noviembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Potosí, participó en la Feria Interinstitucional organizada por el Órgano Judicial y la Cámara de Senadores en coordinación con el Ministerio de Gobierno, junto a distintas unidades especializadas de la Policía Boliviana FELCV, FELCC, FELCN y DIPROVE. ​Durante la jornada, Tránsito Potosí promovió la prevención, la seguridad ciudadana, la educación vial y la socialización de los servicios policiales en beneficio de la población, fortaleciendo el acercamiento entre la Policía Boliviana y la sociedad. ​ Temas expuestos: Señales de tránsito: ​Señales preventivas, reglamentarias e informativas. ​Identificación de señales de prohibición. Educación vial para peatones: ​Uso correcto de la via y uso de pasos peatonales. ​Evitar el uso del teléfono celular al caminar por la vía. Seguridad para motociclistas: ​Uso obligatorio del casco de seguridad. ​Respeto a los límites de velocidad y prevención de maniobras peligrosas. Seguridad para conductores: ​Uso del cinturón de seguridad. ​Prohibición de conducir bajo influencia del alcohol. ​Respeto a las normas de circulación y no hacer uso del teléfono celular al conducir. \"200 AÑOS DE HISTORIA, VOCACIÓN Y SERVICIO A LA PATRIA\" ​#PoliciaBoliviana #IntegridadDignidadYTransparenciaAlServicioDeLaSociedad #TránsitoBolivia #FeriaInterinstitucional #Potosí www.policia.bo DESPLIEGUE DEL OPERATIVO DE PATRULLAJE PREVENTIVO AEREO NO TRIPULADO (DRONES) Y CONCIENTIZACION SOBRE EL USO DEL CASCO DE SEGURIDAD El Sr. Cnl. MSc. CAD. Wilson Ernesto Flores Claros, Subcomandante Departamental de Policía Oruro, junto al Sr. Cnl. MSc. CAD. Charlon Burt Torrez Valenzuela, Director Departamental de Tránsito, Transporte y Seguridad Vial, encabezó el despliegue del Operativo Aéreo No Tripulado (Drones) focalizado en puntos estratégicos de nuestra ciudad. Durante esta intervención, se desplegó al personal policial para ejecutar patrullajes preventivos con apoyo tecnológico aéreo, acompañados de una campaña directa de concientización dirigida a los conductores de motocicletas sobre el uso obligatorio y correcto del casco de seguridad, con el firme objetivo de reducir los índices de accidentabilidad y proteger la integridad física de la ciudadanía. \"200 AÑOS DE HISTORIA, VOCACIÓN Y SERVICIO A LA PATRIA\" ​#PoliciaBoliviana #IntegridadDignidadYTransparenciaAlServicioDeLaSociedad #TránsitoBolivia #Oruro www.policia.bo DESPLIEGUE DEL OPERATIVO DE PATRULLAJE PREVENTIVO AEREO NO TRIPULADO (DRONES) Y CONCIENTIZACION SOBRE EL USO DEL CASCO DE SEGURIDAD El Sr. Cnl. MSc. CAD. Wilson Ernesto Flores Claros, Subcomandante Departamental de Policía Oruro, junto al Sr. Cnl. MSc. CAD. Charlon Burt Torrez Valenzuela, Director Departamental de Tránsito, Transporte y Seguridad Vial, encabezó el despliegue del Operativo Aéreo No Tripulado (Drones) focalizado en puntos estratégicos de nuestra ciudad. Durante esta intervención, se desplegó al personal policial para ejecutar patrullajes preventivos con apoyo tecnológico aéreo, acompañados de una campaña directa de concientización dirigida a los conductores de motocicletas sobre el uso obligatorio y correcto del casco de seguridad, con el firme objetivo de reducir los índices de accidentabilidad y proteger la integridad física de la ciudadanía. #Oruro Buen trabajo Felicidades por el trabajo en bien de la sociedad ¡Guarda el celular! Un segundo de distracción en moto lo cambia todo. ​En las calles y carreteras, cada segundo cuenta. Mirar el teléfono celular mientras conduces una motocicleta no solo pone en riesgo tu integridad, sino también la de todos los usuarios de la vía. ​Ningún mensaje, llamada o notificación es más importante que tu vida y la tranquilidad de quienes te esperan en casa. ​ Recuerda: ​Guarda el celular antes de arrancar. ​Concéntrate plenamente en el camino. ​¡Llega seguro a tu destino! ​ ​#PoliciaBoliviana #IntegridadDignidadYTransparenciaAlServicioDeLaSociedad #TránsitoBolivia #SeguridadVial #ConduceSinDistracciones #EnLaVíaTodaVidaEsImportante www.policia.bo ¡Guarda el celular! Un segundo de distracción en moto lo cambia todo. ​En las calles y carreteras, cada segundo cuenta. Mirar el teléfono celular mientras conduces una motocicleta no solo pone en riesgo tu integridad, sino también la de todos los usuarios de la vía. ​Ningún mensaje, llamada o notificación es más importante que tu vida y la tranquilidad de quienes te esperan en casa. ​ Recuerda: ​Guarda el celular antes de arrancar. ​Concéntrate plenamente en el camino. ​¡Llega seguro a tu destino! #SeguridadVial #ConduceSinDistracciones #EnLaVíaTodaVidaEsImportante RELANZAMIENTO DE LA PATRULLA DE REACCIÓN VIAL EN LA DIRECCION DEPARTAMENTAL DE TRANSITO TRANSPORTE Y SEGURIDAD VIAL COCHABAMBA: ¡TRABAJANDO POR TU SEGURIDAD I La Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Cochabamba se complace en informar a la ciudadanía sobre el relanzamiento oficial de la Patrulla de Reacción Vial, que ahora cuenta con 15 motocicletas restauradas y operativas para brindar un mejor servicio a la sociedad. Esta unidad está desplegada para fortalecer el control y dirección del tráfico vehicular, especialmente en zonas con alta congestión. Con este incremento en cantidad y funcionalidad, la patrulla de reacción vial pone a disposición de la población una respuesta más rápida y efectiva ante problemas de transporte, reafirmando el compromiso de la Dirección Departamental de Tránsito de Cochabamba con la seguridad vial y el bienestar de todos. El relanzamiento se celebró en presencia del comandante Departamental de Policía de Cochabamba. Cnl. MSc. CAD. Henry Ontiveros Gambarte. Para cocluir este importante acto, Invitamos a la ciudadanía a seguir colaborando y a confiar en el trabajo de nuestra patrulla para garantizar un tránsito más seguro y ordenado en nuestra región. \"200 AÑOS DE HISTORIA, VOCACIÓN Y SERVICIO A LA PATRIA\" ​#PoliciaBoliviana #TránsitoBolivia #SeguridadVial #Cochabamba www.policia.bo RELANZAMIENTO DE LA PATRULLA DE REACCIÓN VIAL EN LA DIRECCION DEPARTAMENTAL DE TRANSITO TRANSPORTE Y SEGURIDAD VIAL COCHABAMBA: ¡TRABAJANDO POR TU SEGURIDAD I La Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Cochabamba se complace en informar a la ciudadanía sobre el relanzamiento oficial de la Patrulla de Reacción Vial, que ahora cuenta con 15 motocicletas restauradas y operativas para brindar un mejor servicio a la sociedad. Esta unidad está desplegada para fortalecer el control y dirección del tráfico vehicular, especialmente en zonas con alta congestión. Con este incremento en cantidad y funcionalidad, la patrulla de reacción vial pone a disposición de la población una respuesta más rápida y efectiva ante problemas de transporte, reafirmando el compromiso de la Dirección Departamental de Tránsito de Cochabamba con la seguridad vial y el bienestar de todos. El relanzamiento se celebró en presencia del comandante Departamental de Policía de Cochabamba. Cnl. MSc. CAD. Henry Ontiveros Gambarte. Para cocluir este importante acto, Invitamos a la ciudadanía a seguir colaborando y a confiar en el trabajo de nuestra patrulla para garantizar un tránsito más seguro y ordenado en nuestra región. #Cochabamba CAMPAÑA DE PREVENCIÓN Y CONCIENTIZACIÓN \"CON MI CASCO SEGURO, MI VIDA ASEGURO\" ​Este miércoles 11 de noviembre se llevó a cabo la campaña de prevención \"Con mi Casco Seguro, Mi Vida Aseguro\", con la presencia del Comandante Departamental de Policía de Tarija, Cnl. Msc. CAD. Heriberto Carlos Valencia Colque; el Director Departamental de Tránsito, Transporte y Seguridad Vial, Tcnl. DEAP. Iván Roberto Garnica Peñarrieta; y autoridades del departamento. ​El propósito central es fomentar una cultura de respeto a las normas viales en la ciudadanía y unir esfuerzos para disminuir los accidentes de tránsito con consecuencias fatales en la región. ​¡Sé parte de este movimiento e incorpora el uso del casco como un hábito fundamental para cuidar tu vida en Tarija! ​ Dirección Departamental de Tránsito - Tarija \"200 AÑOS DE HISTORIA, VOCACIÓN Y SERVICIO A LA PATRIA\" ​#PolicíaBoliviana #IntegridadDignidadYTransparenciaAlServicioDeLaSociedad #TránsitoBolivia #Tarija #EnLaVíaTodaVidaEsImportante www.policia.bo CAMPAÑA DE PREVENCIÓN Y CONCIENTIZACIÓN \"CON MI CASCO SEGURO, MI VIDA ASEGURO\" ​Este miércoles 11 de noviembre se llevó a cabo la campaña de prevención \"Con mi Casco Seguro, Mi Vida Aseguro\", con la presencia del Comandante Departamental de Policía de Tarija, Cnl. Msc. CAD. Heriberto Carlos Valencia Colque; el Director Departamental de Tránsito, Transporte y Seguridad Vial, Tcnl. DEAP. Iván Roberto Garnica Peñarrieta; y autoridades del departamento. ​El propósito central es fomentar una cultura de respeto a las normas viales en la ciudadanía y unir esfuerzos para disminuir los accidentes de tránsito con consecuencias fatales en la región. ​¡Sé parte de este movimiento e incorpora el uso del casco como un hábito fundamental para cuidar tu vida en Tarija! ​ Dirección Departamental de Tránsito - Tarija ​#PolicíaBoliviana #Tarija",
+      "roads": [],
+      "places": [],
+      "kilometer_mentions": [],
+      "directions": [
+        "Departamental de Tránsito",
+        "DEPARTAMENTAL DE TRANSITO TRANSPORTE Y SEGURIDAD VIAL COCHABAMBA: ¡TRABAJANDO PO",
+        "del tráfico vehicular",
+        "Departamental de Tránsito de Cochabamba con la seguridad vial y el bienestar de",
+        "Departamental de Tránsito - Tarija \"200 AÑOS DE HISTORIA",
+        "Departamental de Tránsito - Tarija ​#PolicíaBoliviana #Tarija",
+        "PLAN INTEGRAL DE SEGURID -> D INTERNA",
+        "FERIA INTERINSTITUCION -> L 2026"
+      ],
+      "alternative_routes": [],
+      "affected_vehicles": [
+        "motocicletas"
+      ],
+      "time_mentions": [],
+      "keywords": [
+        "accidente",
+        "tráfico",
+        "tránsito",
+        "congestión",
+        "carretera",
+        "calle"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "location_query": "Cochabamba, Bolivia",
+      "image_urls": [
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/921476225_1480855790897138_5286458164785936068_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=hKxSrvN6jOMQ7kNvwGHVuzr&_nc_oc=AdqTz7aXT45UFX8h1pmdxG5kwYyaR1vhGJXgTMdbVHivWD_ZBvASAYjcFFYTrEkxF4U&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=uHBXUYPeaVlhNGnOqo-Rfg&_nc_ss=7f389&oh=00_AQUFpejqbsyAayt7FVW8xXF-PfYzm6utsfGanETApmcJCw&oe=6B1857FB",
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/921476225_1480855790897138_5286458164785936068_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=hKxSrvN6jOMQ7kNvwGHVuzr&_nc_oc=AdqTz7aXT45UFX8h1pmdxG5kwYyaR1vhGJXgTMdbVHivWD_ZBvASAYjcFFYTrEkxF4U&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=t7z0pAPd8ipP38PfhgukOw&_nc_ss=7f389&oh=00_AQV4flcJCL2lSmvwf5l0BTdmr6pkuoxS2c7CJ_eQcIZBFQ&oe=6B1857FB",
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/921189866_1480855830897134_268469390834417372_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1gijEKbj320Q7kNvwEoDcaz&_nc_oc=AdpjJoyE--ENVw8tpjmfEuF6XLSsYFiGojPZIyuG_KwMvaqHOK5IuFV2Uxz-bm8i508&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=t7z0pAPd8ipP38PfhgukOw&_nc_ss=7f389&oh=00_AQXnYlkWCVWOEKrdi5omfJSMLwRwtVkFCEImojJYXH3SUQ&oe=6B183F71",
+        "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/929521474_1480855944230456_618767809261844214_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ghGBpGmnIIIQ7kNvwHqBUi0&_nc_oc=AdrMPmuZoAQ0NeJwaqSGO_MaDPBfRnLSPdiO7Lxf9GJni0gQZl11dD4IMBYYEemOv44&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=t7z0pAPd8ipP38PfhgukOw&_nc_ss=7f389&oh=00_AQUluyTdDMjLH4f97OfGCX1E86LlDrQJbLkqfNm1hdoYag&oe=6B1857DA",
+        "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/925486857_1480856050897112_6162471953211314974_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1DS6WZjJsG0Q7kNvwHiL3W1&_nc_oc=AdpcfeJpz9oM4HfQ-iwNwpsJ11wlD-AcVHh5z5emlP6rLmFrbNEHNyyoAnRXUDNgBQ4&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=t7z0pAPd8ipP38PfhgukOw&_nc_ss=7f389&oh=00_AQVRkt9ORGD2ajSM8TYhmb9sEhji5sDr7_EVdNKrc0bEgg&oe=6B1839F3",
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/924077435_1480856097563774_1319117350819000048_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=y_eOUW-U-8gQ7kNvwHYzP03&_nc_oc=Ado5d20DNi-DORrc-aIyQ5_ZieTWHk5UzbMDx3O9CkYb1v7UyCY2Cum8wEXU3ARuHpY&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=t7z0pAPd8ipP38PfhgukOw&_nc_ss=7f389&oh=00_AQWy7wEQ4ecmlvlQtmrZ7ctYP623YQmX2QDMadJ3yFkmgw&oe=6B183CE5"
+      ],
+      "video_url": null,
+      "video_thumbnail_url": null,
+      "video_type": null,
+      "is_official": true,
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/921476225_1480855790897138_5286458164785936068_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=hKxSrvN6jOMQ7kNvwGHVuzr&_nc_oc=AdqTz7aXT45UFX8h1pmdxG5kwYyaR1vhGJXgTMdbVHivWD_ZBvASAYjcFFYTrEkxF4U&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=uHBXUYPeaVlhNGnOqo-Rfg&_nc_ss=7f389&oh=00_AQUFpejqbsyAayt7FVW8xXF-PfYzm6utsfGanETApmcJCw&oe=6B1857FB",
+      "has_image": true,
+      "has_video": false,
+      "media": {
+        "images": [
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/921476225_1480855790897138_5286458164785936068_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=hKxSrvN6jOMQ7kNvwGHVuzr&_nc_oc=AdqTz7aXT45UFX8h1pmdxG5kwYyaR1vhGJXgTMdbVHivWD_ZBvASAYjcFFYTrEkxF4U&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=uHBXUYPeaVlhNGnOqo-Rfg&_nc_ss=7f389&oh=00_AQUFpejqbsyAayt7FVW8xXF-PfYzm6utsfGanETApmcJCw&oe=6B1857FB",
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/921476225_1480855790897138_5286458164785936068_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=hKxSrvN6jOMQ7kNvwGHVuzr&_nc_oc=AdqTz7aXT45UFX8h1pmdxG5kwYyaR1vhGJXgTMdbVHivWD_ZBvASAYjcFFYTrEkxF4U&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=t7z0pAPd8ipP38PfhgukOw&_nc_ss=7f389&oh=00_AQV4flcJCL2lSmvwf5l0BTdmr6pkuoxS2c7CJ_eQcIZBFQ&oe=6B1857FB",
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/921189866_1480855830897134_268469390834417372_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1gijEKbj320Q7kNvwEoDcaz&_nc_oc=AdpjJoyE--ENVw8tpjmfEuF6XLSsYFiGojPZIyuG_KwMvaqHOK5IuFV2Uxz-bm8i508&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=t7z0pAPd8ipP38PfhgukOw&_nc_ss=7f389&oh=00_AQXnYlkWCVWOEKrdi5omfJSMLwRwtVkFCEImojJYXH3SUQ&oe=6B183F71",
+          "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/929521474_1480855944230456_618767809261844214_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ghGBpGmnIIIQ7kNvwHqBUi0&_nc_oc=AdrMPmuZoAQ0NeJwaqSGO_MaDPBfRnLSPdiO7Lxf9GJni0gQZl11dD4IMBYYEemOv44&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=t7z0pAPd8ipP38PfhgukOw&_nc_ss=7f389&oh=00_AQUluyTdDMjLH4f97OfGCX1E86LlDrQJbLkqfNm1hdoYag&oe=6B1857DA",
+          "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/925486857_1480856050897112_6162471953211314974_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1DS6WZjJsG0Q7kNvwHiL3W1&_nc_oc=AdpcfeJpz9oM4HfQ-iwNwpsJ11wlD-AcVHh5z5emlP6rLmFrbNEHNyyoAnRXUDNgBQ4&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&_nc_gid=t7z0pAPd8ipP38PfhgukOw&_nc_ss=7f389&oh=00_AQVRkt9ORGD2ajSM8TYhmb9sEhji5sDr7_EVdNKrc0bEgg&oe=6B1839F3",
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/924077435_1480856097563774_1319117350819000048_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=y_eOUW-U-8gQ7kNvwHYzP03&_nc_oc=Ado5d20DNi-DORrc-aIyQ5_ZieTWHk5UzbMDx3O9CkYb1v7UyCY2Cum8wEXU3ARuHpY&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=t7z0pAPd8ipP38PfhgukOw&_nc_ss=7f389&oh=00_AQWy7wEQ4ecmlvlQtmrZ7ctYP623YQmX2QDMadJ3yFkmgw&oe=6B183CE5"
+        ],
+        "main_image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/921476225_1480855790897138_5286458164785936068_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=hKxSrvN6jOMQ7kNvwGHVuzr&_nc_oc=AdqTz7aXT45UFX8h1pmdxG5kwYyaR1vhGJXgTMdbVHivWD_ZBvASAYjcFFYTrEkxF4U&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=uHBXUYPeaVlhNGnOqo-Rfg&_nc_ss=7f389&oh=00_AQUFpejqbsyAayt7FVW8xXF-PfYzm6utsfGanETApmcJCw&oe=6B1857FB",
+        "videos": []
+      },
+      "status_conflict": false,
+      "status_evidence": [
+        {
+          "status": "precaucion",
+          "published_at": null,
+          "source_id": "fb_transito_nacional",
+          "source_name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
+          "tier": 1,
+          "url": "https://www.facebook.com/bolivia.transito/posts/pfbid0us5iEgwCssRUx63vQGRojHo7w788UZ1q22Edy3Upvp9QMTYMs2Eb9GA3zr4XGQSGl?__cft__[0]=AZiTa2RbWkc4WAK1L-_HVCrbVAJYtsIz9Enct-fVk8Hgi9CqtI_baNK2TeXPnRods_LkckmeNH6OWWllRVmahwaAczMMvhgNBWBRUVA9wMexMkMj6ZspS0S4uq1r0D-hxjeGbluv3p3Uw27eOJyW9sZFVe2NsRIiuDWPyTHwlJHy1YiwoG5jhxjVFXk&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "latest_update_at": null,
+      "videos": [],
+      "sources": [
+        {
+          "id": "fb_transito_nacional",
+          "name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
+          "class": "facebook_official",
+          "tier": 1,
+          "page_url": "https://www.facebook.com/bolivia.transito/",
+          "post_url": "https://www.facebook.com/bolivia.transito/posts/pfbid0us5iEgwCssRUx63vQGRojHo7w788UZ1q22Edy3Upvp9QMTYMs2Eb9GA3zr4XGQSGl?__cft__[0]=AZiTa2RbWkc4WAK1L-_HVCrbVAJYtsIz9Enct-fVk8Hgi9CqtI_baNK2TeXPnRods_LkckmeNH6OWWllRVmahwaAczMMvhgNBWBRUVA9wMexMkMj6ZspS0S4uq1r0D-hxjeGbluv3p3Uw27eOJyW9sZFVe2NsRIiuDWPyTHwlJHy1YiwoG5jhxjVFXk&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=UtiADEWjuT0Q7kNvwGVOLqj&_nc_oc=AdrVcAC_BRX2v5MHHKf7eNJpPL5MY8kGcG_NOM585cQ8INRBpEcEcMmKCwxFq3bBJsc&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=t7jIo2xtVvG8Uk5LVRX-DQ&_nc_ss=7f389&oh=00_AQUYmxor9eyagSHpHv02Z_oSzCeq3vTlooaEri93BMOMoA&oe=6B18536B",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "verification": "una_fuente",
+      "corroborated": false,
+      "all_urls": [
+        "https://www.facebook.com/bolivia.transito/posts/pfbid0us5iEgwCssRUx63vQGRojHo7w788UZ1q22Edy3Upvp9QMTYMs2Eb9GA3zr4XGQSGl?__cft__[0]=AZiTa2RbWkc4WAK1L-_HVCrbVAJYtsIz9Enct-fVk8Hgi9CqtI_baNK2TeXPnRods_LkckmeNH6OWWllRVmahwaAczMMvhgNBWBRUVA9wMexMkMj6ZspS0S4uq1r0D-hxjeGbluv3p3Uw27eOJyW9sZFVe2NsRIiuDWPyTHwlJHy1YiwoG5jhxjVFXk&__tn__=%2CO%2CP-R"
+      ],
+      "merged_items": 1,
+      "incident_id": "inc_bb44469ae67027",
+      "first_seen_at": "2026-11-28T00:15:44-04:00",
+      "history": [
+        {
+          "at": "2026-11-28T00:15:44-04:00",
+          "detected_at": "2026-11-28T00:15:44-04:00",
+          "reason": "primera_deteccion",
+          "status": "precaucion",
+          "lifecycle_status": "activo",
+          "severity": "media",
+          "closure_scope": null,
+          "source_count": 1,
+          "sources": [
+            "Dirección Nacional de Tránsito, Transporte y Seguridad Vial"
+          ],
+          "url": "https://www.facebook.com/bolivia.transito/posts/pfbid0uubCZUBDWjww9uNkfHhsfQEAgowfiFnXDsKTxKQe77y4X2MSZihyQwi9VgTEHu8fl?__cft__[0]=AZhNLf67rB01Bcm3rYLMAF2LyPBgfY9RcYO1R0Hjuc20TUcgSDHX1wAj1p6P0xdde0XACS0oCIT7HAKNDPIIUWzcPH5lugHWK36eEN0ud4MhsS_1NZZf4L9ppSkCk8BXMC9womJaFM_K_oPPMHFDVsJjKjG13no6ab6PDxW8iy44RKtijNRehUOxLb8&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "lifecycle_status": "activo",
+      "is_active": true,
+      "last_seen_at": "2026-12-04T04:24:56-04:00",
+      "seen_this_run": true,
+      "history_count": 1
+    },
     {
       "id": "014ba46091d59f91",
       "source_id": "web_abc",
@@ -22,7 +446,7 @@
       "source_icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "url": "https://www.abc.gob.bo/nota_prensa/gobierno-nacional-garantiza-inversion-de-mas-de-bs-57-millones-para-pavimentar-la-avenida-circunvalacion-de-san-lorenzo-en-tarija/",
       "published_at": null,
-      "scraped_at": "2026-12-03T09:20:47-04:00",
+      "scraped_at": "2026-12-04T04:24:56-04:00",
       "department": "Bolivia",
       "municipality": "Cochabamba",
       "city": null,
@@ -153,7 +577,7 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-03T09:20:47-04:00",
+      "last_seen_at": "2026-12-04T04:24:56-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
@@ -167,7 +591,7 @@
       "source_icon_url": "https://www.gmsantacruz.gob.bo/images/LOGO-DEL-GAMSCS-ok-02.png",
       "url": "https://www.gmsantacruz.gob.bo/Noticias/Detalle/?id=1101",
       "published_at": null,
-      "scraped_at": "2026-12-03T09:20:47-04:00",
+      "scraped_at": "2026-12-04T04:24:56-04:00",
       "department": "Santa Cruz",
       "municipality": "Santa Cruz de la Sierra",
       "city": "Santa Cruz de la Sierra",
@@ -296,7 +720,7 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-03T09:20:47-04:00",
+      "last_seen_at": "2026-12-04T04:24:56-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
@@ -310,7 +734,7 @@
       "source_icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "url": "https://www.abc.gob.bo/",
       "published_at": null,
-      "scraped_at": "2026-12-03T09:20:47-04:00",
+      "scraped_at": "2026-12-04T04:24:56-04:00",
       "department": "La Paz",
       "municipality": "Quillacollo",
       "city": "Cochabamba",
@@ -468,7 +892,7 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-03T09:20:47-04:00",
+      "last_seen_at": "2026-12-04T04:24:56-04:00",
       "seen_this_run": true,
       "history_count": 2
     },
@@ -482,7 +906,7 @@
       "source_icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "url": "https://www.abc.gob.bo/lista-comunicados-page/",
       "published_at": null,
-      "scraped_at": "2026-12-03T09:20:47-04:00",
+      "scraped_at": "2026-12-04T04:24:56-04:00",
       "department": "Cochabamba",
       "municipality": "Cochabamba",
       "city": "Cochabamba",
@@ -604,263 +1028,123 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-03T09:20:47-04:00",
+      "last_seen_at": "2026-12-04T04:24:56-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
     {
-      "id": "496d52185febc82d",
-      "source_id": "fb_bolivision",
-      "source_name": "Noticias Bolivisión",
-      "source_url": "https://www.facebook.com/NoticiasBolivision/",
-      "source_class": "media",
-      "source_tier": 3,
-      "source_icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/445368692_847415944090863_7823262783277165368_n.jpg?stp=dst-jpg_tt6&cstp=mx800x792&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=cGACjIsfY2UQ7kNvwF5n-wB&_nc_oc=AdovyDyQdyRcZRsf5aRKSz4Pl31UqfUONSgajNWWLqX1uyARGGWfPicLDy9Y8oZpwZk&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=xbIIrd_KrW0qzVof_qE0DA&_nc_ss=7f389&oh=00_AQXZuDNUIAL1fb-h0PjmB2SdWW5xXSRce9TchraF7_w-lQ&oe=6B17564C",
-      "url": "https://www.facebook.com/NoticiasBolivision/posts/pfbid0cLE5WQxYzFgyVhgwgbTqX7KhGhSSEKaACEZaNzEgQpPkd6TNuzs5aPGcpF9YwurWl?__cft__[0]=AZhqA8J3mOcld45yT0S2_9VBAuyDadP1hO8dHt0FtfuDK7tq65gKSnIVOpAV69D_wcVIz8jzruAoDnxBI2IFrZB2yVapD63DqZvfnOCl3F6QcgeeGnTihKY5Wm0vJ2cEerT0Q1HVIrPxJNeAAcIyFYDG5RWIlir4IwV57Xk9h024M8_WsT8ZygY7r9g&__tn__=%2CO%2CP-R",
+      "id": "5ccff48e29519a69",
+      "source_id": "fb_policia_cbba",
+      "source_name": "Comando Departamental de Policía Cochabamba",
+      "source_url": "https://www.facebook.com/PoliciaBolivianaCochabamba/",
+      "source_class": "facebook_official",
+      "source_tier": 1,
+      "source_icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/634249713_1481918636648424_7729020261847016394_n.jpg?stp=dst-jpg_tt6&cstp=mx1264x1264&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j2jmdmE-9SMQ7kNvwGiCYoL&_nc_oc=AdoGIvJC0UwQNF0ckCN3pxFnmnqfPC77FKY6QV6o4ix2N_xOHJqTDgJuQiuuy9d_hxY&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=R_1oiozfAAPIvzZwq1-6uw&_nc_ss=7f389&oh=00_AQV2Y1hNdF3qYP_3sswqt2SLcqdpoMnjjn2qzrx6D1jwMw&oe=6B183B05",
+      "url": "https://www.facebook.com/PoliciaBolivianaCochabamba/posts/pfbid02cNQj8UnyxoN9BGoWSXqEHqCZWvr4hHhvMFj2L232JBUedVJS9ohuSwQweW3MWkftl?__cft__[0]=AZjC2L7QEygDt4ck1CAAOOr0yLXAzABluJ8I7Q2ob5niEVo_ajhXWhAzFPv2hpayVCjJYqnwUahk-T3SuP_nbU6QvUixJL90EnGus-T14ovXzzY8ch34x0hpNmvaI0mRs60qj2IgAQ9RlUJ2lhGmLt34nk6FcnZCrRb3bhruDcC1Hjh0-hFDkDxpyqA&__tn__=%2CO%2CP-R",
       "published_at": null,
-      "scraped_at": "2026-12-03T09:20:47-04:00",
-      "department": "La Paz",
+      "scraped_at": "2026-12-04T04:24:56-04:00",
+      "department": "Cochabamba",
       "municipality": "Cochabamba",
       "city": "Cochabamba",
-      "event_type": "paro_transporte",
-      "cause": "protesta_bloqueo",
-      "status": "restringido",
+      "event_type": "control_transito",
+      "cause": null,
+      "status": "desconocido",
       "closure_scope": null,
-      "severity": "media",
-      "confidence": 0.75,
-      "relevance_score": 66,
+      "severity": "baja",
+      "confidence": 0.96,
+      "relevance_score": 72,
       "filter_reasons": [
         "contexto_vial:5",
-        "evento:paro_transporte",
-        "via_detectada:1",
-        "terminos_viales:11",
-        "accion_social:2"
-      ],
-      "title": "Noticias Bolivisión",
-      "description": "¿Qué pasó con el paro del transporte pesado en La Paz? Un preacuerdo con el Gobierno podría cambiar el rumbo del conflicto, pero hay tres demandas que todavía están sobre la mesa. ¿Qué se negoció?... ¿Qué pasó con el paro del transporte pesado en La Paz? Un preacuerdo con el Gobierno podría cambiar el rumbo del conflicto, pero hay tres demandas que... ¿Qué pasó con el paro del transporte pesado en La Paz? Un preacuerdo con el Gobierno podría cambiar el rumbo del conflicto, pero hay tres demandas que todavía están sobre la mesa. ¿Qué se negoció? Entérate en nuestra web. #NoticiasBolivisión ¿Qué pasó con el paro del transporte pesado en La Paz? Un preacuerdo con el Gobierno podría cambiar el rumbo del conflicto, pero hay tres demandas que todavía están sobre la mesa. ¿Qué se negoció? Entérate en nuestra web. #NoticiasBolivisión SI ELLOS NO ESTAS EN PARO Las seis empresas estatales que entran en proceso de cierre: conoce sus funciones y años de creación. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía Las seis empresas estatales que entran en proceso de cierre: conoce sus funciones y años de creación. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía ¡Más de un mes desaparecido! La familia de Gheovany Choque Aguilar continúa buscándolo. Si tienes información sobre Gheovany, puedes comunicarte al 77721531. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía ¡Más de un mes desaparecido! La familia de Gheovany Choque Aguilar continúa buscándolo. Si tienes información sobre Gheovany, puedes comunicarte al 77721531. COMO ESTA VESTIDO? TIENEN QUE DAR ESE DATO Que Dios lo proteja ¡La Navidad se vive con el Grinch en Bolivisión! No te pierdas sus novelas cada martes y jueves en Al Día Tu Día . #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía ¡La Navidad se vive con el Grinch en Bolivisión! No te pierdas sus novelas cada martes y jueves en Al Día Tu Día . Que capos Estupides CASO RADARES: LA FISCALÍA INVESTIGA Y EL GOBIERNO HABLA DE UN DAÑO MILLONARIO EL EXMINISTRO JAVIER ZAVALETA ASEGURA QUE EL CASO ES POLÍTICO. ¿ERROR, NEGLIGENCIA O ALGO MÁS? ¿QUÉ VIENE AHORA EN ESTE CASO? CONVERSAMOS CON SU DEFENSA. NO TE LO PIERDAS ESTA NOCHE A LAS 22:00, AQUÍ EN VIVO. CASO RADARES: LA FISCALÍA INVESTIGA Y EL GOBIERNO HABLA DE UN DAÑO MILLONARIO EL EXMINISTRO JAVIER ZAVALETA ASEGURA QUE EL CASO ES POLÍTICO. ¿ERROR, NEGLIGENCIA O ALGO MÁS? ¿QUÉ VIENE AHORA EN ESTE CASO? CONVERSAMOS CON SU DEFENSA. NO TE LO PIERDAS ESTA NOCHE A LAS 22:00, AQUÍ EN VIVO. Potosí mantiene el paro indefinido del transporte: Choferes anuncian marcha para este jueves. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía Potosí mantiene el paro indefinido del transporte: Choferes anuncian marcha para este jueves. La terminal de buses de Cochabamba está paralizada y el transporte interdepartamental asegura que no retrocederá en sus demandas. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía La terminal de buses de Cochabamba está paralizada y el transporte interdepartamental asegura que no retrocederá en sus demandas. Aún no hay salidas? Camioneros y cooperativistas salen en caravana en Cochabamba: Rechazan el Decreto Supremo 5716. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía Camioneros y cooperativistas salen en caravana en Cochabamba: Rechazan el Decreto Supremo 5716. ¡Choferes aceptan dialogar con el Gobierno! Asistirán a la reunión en Santa Cruz, pero mantienen el paro. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía ¡Choferes aceptan dialogar con el Gobierno! Asistirán a la reunión en Santa Cruz, pero mantienen el paro. ¡Policías y militares resguardan la carretera La Paz-Oruro! Patrullan para evitar bloqueos. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía ¡Policías y militares resguardan la carretera La Paz-Oruro! Patrullan para evitar bloqueos. La pandilla \"LOS CERIMEDOS DE LA VENTANILLA ÚNICA\" ... ya se van .... Bien bien Bloqueos dejan más de $us 30 millones en exportaciones varadas El paro del transporte y los bloqueos de carreteras comienzan a generar fuertes perjuicios al comercio exterior boliviano. #Economía #RedBolivisión #NoticiasBolivisiónAlDía Bloqueos dejan más de $us 30 millones en exportaciones varadas El paro del transporte y los bloqueos de carreteras comienzan a generar fuertes perjuicios al comercio exterior boliviano. #Economía",
-      "original_text": "¿Qué pasó con el paro del transporte pesado en La Paz? Un preacuerdo con el Gobierno podría cambiar el rumbo del conflicto, pero hay tres demandas que todavía están sobre la mesa. ¿Qué se negoció?... ¿Qué pasó con el paro del transporte pesado en La Paz? Un preacuerdo con el Gobierno podría cambiar el rumbo del conflicto, pero hay tres demandas que... ¿Qué pasó con el paro del transporte pesado en La Paz? Un preacuerdo con el Gobierno podría cambiar el rumbo del conflicto, pero hay tres demandas que todavía están sobre la mesa. ¿Qué se negoció? Entérate en nuestra web. #NoticiasBolivisión ¿Qué pasó con el paro del transporte pesado en La Paz? Un preacuerdo con el Gobierno podría cambiar el rumbo del conflicto, pero hay tres demandas que todavía están sobre la mesa. ¿Qué se negoció? Entérate en nuestra web. #NoticiasBolivisión SI ELLOS NO ESTAS EN PARO Las seis empresas estatales que entran en proceso de cierre: conoce sus funciones y años de creación. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía Las seis empresas estatales que entran en proceso de cierre: conoce sus funciones y años de creación. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía ¡Más de un mes desaparecido! La familia de Gheovany Choque Aguilar continúa buscándolo. Si tienes información sobre Gheovany, puedes comunicarte al 77721531. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía ¡Más de un mes desaparecido! La familia de Gheovany Choque Aguilar continúa buscándolo. Si tienes información sobre Gheovany, puedes comunicarte al 77721531. COMO ESTA VESTIDO? TIENEN QUE DAR ESE DATO Que Dios lo proteja ¡La Navidad se vive con el Grinch en Bolivisión! No te pierdas sus novelas cada martes y jueves en Al Día Tu Día . #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía ¡La Navidad se vive con el Grinch en Bolivisión! No te pierdas sus novelas cada martes y jueves en Al Día Tu Día . Que capos Estupides CASO RADARES: LA FISCALÍA INVESTIGA Y EL GOBIERNO HABLA DE UN DAÑO MILLONARIO EL EXMINISTRO JAVIER ZAVALETA ASEGURA QUE EL CASO ES POLÍTICO. ¿ERROR, NEGLIGENCIA O ALGO MÁS? ¿QUÉ VIENE AHORA EN ESTE CASO? CONVERSAMOS CON SU DEFENSA. NO TE LO PIERDAS ESTA NOCHE A LAS 22:00, AQUÍ EN VIVO. CASO RADARES: LA FISCALÍA INVESTIGA Y EL GOBIERNO HABLA DE UN DAÑO MILLONARIO EL EXMINISTRO JAVIER ZAVALETA ASEGURA QUE EL CASO ES POLÍTICO. ¿ERROR, NEGLIGENCIA O ALGO MÁS? ¿QUÉ VIENE AHORA EN ESTE CASO? CONVERSAMOS CON SU DEFENSA. NO TE LO PIERDAS ESTA NOCHE A LAS 22:00, AQUÍ EN VIVO. Potosí mantiene el paro indefinido del transporte: Choferes anuncian marcha para este jueves. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía Potosí mantiene el paro indefinido del transporte: Choferes anuncian marcha para este jueves. La terminal de buses de Cochabamba está paralizada y el transporte interdepartamental asegura que no retrocederá en sus demandas. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía La terminal de buses de Cochabamba está paralizada y el transporte interdepartamental asegura que no retrocederá en sus demandas. Aún no hay salidas? Camioneros y cooperativistas salen en caravana en Cochabamba: Rechazan el Decreto Supremo 5716. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía Camioneros y cooperativistas salen en caravana en Cochabamba: Rechazan el Decreto Supremo 5716. ¡Choferes aceptan dialogar con el Gobierno! Asistirán a la reunión en Santa Cruz, pero mantienen el paro. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía ¡Choferes aceptan dialogar con el Gobierno! Asistirán a la reunión en Santa Cruz, pero mantienen el paro. ¡Policías y militares resguardan la carretera La Paz-Oruro! Patrullan para evitar bloqueos. #Actualidad #RedBolivisión #NoticiasBolivisiónAlDía ¡Policías y militares resguardan la carretera La Paz-Oruro! Patrullan para evitar bloqueos. La pandilla \"LOS CERIMEDOS DE LA VENTANILLA ÚNICA\" ... ya se van .... Bien bien Bloqueos dejan más de $us 30 millones en exportaciones varadas El paro del transporte y los bloqueos de carreteras comienzan a generar fuertes perjuicios al comercio exterior boliviano. #Economía #RedBolivisión #NoticiasBolivisiónAlDía Bloqueos dejan más de $us 30 millones en exportaciones varadas El paro del transporte y los bloqueos de carreteras comienzan a generar fuertes perjuicios al comercio exterior boliviano. #Economía",
-      "roads": [
-        "carretera La Paz-Oruro! Patrullan para evitar bloqueos"
-      ],
-      "places": [],
-      "kilometer_mentions": [],
-      "directions": [
-        "Qué pasó con el paro del transporte pes -> do en La Paz",
-        "Un preacuerdo con el Gobierno podría c -> mbiar el rumbo del conflicto",
-        "pero hay tres demandas que todaví -> están sobre la mesa",
-        "pero hay tres demand -> s que",
-        "Entérate en nuestr -> web",
-        "Notici -> sBolivisión",
-        "NoticiasBolivisión SI ELLOS NO ESTAS EN P -> RO Las seis empresas estatales que entran",
-        "conoce sus funciones y años de cre -> ción"
-      ],
-      "alternative_routes": [],
-      "affected_vehicles": [
-        "transporte_pesado",
-        "buses"
-      ],
-      "time_mentions": [
-        "22:00"
-      ],
-      "keywords": [
-        "bloqueo",
-        "bloqueos",
-        "marcha",
-        "paro",
-        "cierre",
-        "choque",
-        "carretera",
-        "salida",
-        "terminal de buses",
-        "transporte interdepartamental",
-        "buses"
-      ],
-      "latitude": null,
-      "longitude": null,
-      "location_query": "carretera La Paz-Oruro! Patrullan para evitar bloqueos, Cochabamba, La Paz, Bolivia",
-      "image_urls": [
-        "https://external-sjc6-1.xx.fbcdn.net/emg1/v/t13/11128830773707087798?url=https%3A%2F%2Fcms.redbolivision.tv.bo%2Fuploads%2Fpreacuerdo_con_choferes_b4d906446b.webp&fb_obo=1&utld=tv.bo&dfr=1&_nc_sid=867500&_nc_ht=external-sjc6-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=lbjoqlx4FyYzKr2M0mDmaA&_nc_zt=3&_nc_enc=U3ltPkh2prGer98VgPx_K1IsSQeGkY1zM0ppAxkjIfUShFXMHa1E4UaRXZW8P3mPSItLwCwf7lIzMa7Z&oh=06_Q3_FAebJR73PmojyC-iz4vxVqcw6DE93yLn6p2dI9y1LMz3O&oe=6B1353E2",
-        "https://external-sjc6-1.xx.fbcdn.net/emg1/v/t13/11128830773707087798?url=https%3A%2F%2Fcms.redbolivision.tv.bo%2Fuploads%2Fpreacuerdo_con_choferes_b4d906446b.webp&fb_obo=1&utld=tv.bo&_nc_sid=e17101&_nc_ht=external-sjc6-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-jpg_flffffff_p500x261_q75_tt6&ccb=18-1&_nc_gid=qDdu2HWM4gZ3fuCQbqREjQ&_nc_zt=3&_nc_enc=U1-yvhTUljukx84r4nRPcGtO15SJ7RFMYA1FEQB_rFgdCpHcLGpk9YnTKMV6iVvXB8S93EndoLwQp4jB&oh=06_Q3_FAQxIBLWz1Xi10A837iAgNTVtJDGcXk15MX3vhNqGTqRZ&oe=6B1353E2",
-        "https://external-sjc6-1.xx.fbcdn.net/emg1/v/t13/11128830773707087798?url=https%3A%2F%2Fcms.redbolivision.tv.bo%2Fuploads%2Fpreacuerdo_con_choferes_b4d906446b.webp&fb_obo=1&utld=tv.bo&dfr=1&_nc_sid=867500&_nc_ht=external-sjc6-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=7ZySpYqdXDqIreYLFJOqaA&_nc_zt=3&_nc_enc=UxuUI871by_Z8_nrvW1aDap9Cone3jbNxZ6tfj-qYw1z3lmpPawad9ysBTfGvcbB4620c-q2LQdzA4yN&oh=06_Q3_FAfw41WHey3OOKOfsipKrt_UPP9_X0M9zCn8Vn0qi66xE&oe=6B1353E2"
-      ],
-      "video_url": null,
-      "video_thumbnail_url": null,
-      "video_type": null,
-      "is_official": false,
-      "image_url": "https://external-sjc6-1.xx.fbcdn.net/emg1/v/t13/11128830773707087798?url=https%3A%2F%2Fcms.redbolivision.tv.bo%2Fuploads%2Fpreacuerdo_con_choferes_b4d906446b.webp&fb_obo=1&utld=tv.bo&dfr=1&_nc_sid=867500&_nc_ht=external-sjc6-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=lbjoqlx4FyYzKr2M0mDmaA&_nc_zt=3&_nc_enc=U3ltPkh2prGer98VgPx_K1IsSQeGkY1zM0ppAxkjIfUShFXMHa1E4UaRXZW8P3mPSItLwCwf7lIzMa7Z&oh=06_Q3_FAebJR73PmojyC-iz4vxVqcw6DE93yLn6p2dI9y1LMz3O&oe=6B1353E2",
-      "has_image": true,
-      "has_video": false,
-      "media": {
-        "images": [
-          "https://external-sjc6-1.xx.fbcdn.net/emg1/v/t13/11128830773707087798?url=https%3A%2F%2Fcms.redbolivision.tv.bo%2Fuploads%2Fpreacuerdo_con_choferes_b4d906446b.webp&fb_obo=1&utld=tv.bo&dfr=1&_nc_sid=867500&_nc_ht=external-sjc6-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=lbjoqlx4FyYzKr2M0mDmaA&_nc_zt=3&_nc_enc=U3ltPkh2prGer98VgPx_K1IsSQeGkY1zM0ppAxkjIfUShFXMHa1E4UaRXZW8P3mPSItLwCwf7lIzMa7Z&oh=06_Q3_FAebJR73PmojyC-iz4vxVqcw6DE93yLn6p2dI9y1LMz3O&oe=6B1353E2",
-          "https://external-sjc6-1.xx.fbcdn.net/emg1/v/t13/11128830773707087798?url=https%3A%2F%2Fcms.redbolivision.tv.bo%2Fuploads%2Fpreacuerdo_con_choferes_b4d906446b.webp&fb_obo=1&utld=tv.bo&_nc_sid=e17101&_nc_ht=external-sjc6-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-jpg_flffffff_p500x261_q75_tt6&ccb=18-1&_nc_gid=qDdu2HWM4gZ3fuCQbqREjQ&_nc_zt=3&_nc_enc=U1-yvhTUljukx84r4nRPcGtO15SJ7RFMYA1FEQB_rFgdCpHcLGpk9YnTKMV6iVvXB8S93EndoLwQp4jB&oh=06_Q3_FAQxIBLWz1Xi10A837iAgNTVtJDGcXk15MX3vhNqGTqRZ&oe=6B1353E2",
-          "https://external-sjc6-1.xx.fbcdn.net/emg1/v/t13/11128830773707087798?url=https%3A%2F%2Fcms.redbolivision.tv.bo%2Fuploads%2Fpreacuerdo_con_choferes_b4d906446b.webp&fb_obo=1&utld=tv.bo&dfr=1&_nc_sid=867500&_nc_ht=external-sjc6-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=7ZySpYqdXDqIreYLFJOqaA&_nc_zt=3&_nc_enc=UxuUI871by_Z8_nrvW1aDap9Cone3jbNxZ6tfj-qYw1z3lmpPawad9ysBTfGvcbB4620c-q2LQdzA4yN&oh=06_Q3_FAfw41WHey3OOKOfsipKrt_UPP9_X0M9zCn8Vn0qi66xE&oe=6B1353E2"
-        ],
-        "main_image_url": "https://external-sjc6-1.xx.fbcdn.net/emg1/v/t13/11128830773707087798?url=https%3A%2F%2Fcms.redbolivision.tv.bo%2Fuploads%2Fpreacuerdo_con_choferes_b4d906446b.webp&fb_obo=1&utld=tv.bo&dfr=1&_nc_sid=867500&_nc_ht=external-sjc6-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=lbjoqlx4FyYzKr2M0mDmaA&_nc_zt=3&_nc_enc=U3ltPkh2prGer98VgPx_K1IsSQeGkY1zM0ppAxkjIfUShFXMHa1E4UaRXZW8P3mPSItLwCwf7lIzMa7Z&oh=06_Q3_FAebJR73PmojyC-iz4vxVqcw6DE93yLn6p2dI9y1LMz3O&oe=6B1353E2",
-        "videos": []
-      },
-      "status_conflict": false,
-      "status_evidence": [
-        {
-          "status": "restringido",
-          "published_at": null,
-          "source_id": "fb_bolivision",
-          "source_name": "Noticias Bolivisión",
-          "tier": 3,
-          "url": "https://www.facebook.com/NoticiasBolivision/posts/pfbid0cLE5WQxYzFgyVhgwgbTqX7KhGhSSEKaACEZaNzEgQpPkd6TNuzs5aPGcpF9YwurWl?__cft__[0]=AZhqA8J3mOcld45yT0S2_9VBAuyDadP1hO8dHt0FtfuDK7tq65gKSnIVOpAV69D_wcVIz8jzruAoDnxBI2IFrZB2yVapD63DqZvfnOCl3F6QcgeeGnTihKY5Wm0vJ2cEerT0Q1HVIrPxJNeAAcIyFYDG5RWIlir4IwV57Xk9h024M8_WsT8ZygY7r9g&__tn__=%2CO%2CP-R"
-        },
-        {
-          "status": "restringido",
-          "published_at": null,
-          "source_id": "fb_bolivision",
-          "source_name": "Noticias Bolivisión",
-          "tier": 3,
-          "url": "https://www.facebook.com/NoticiasBolivision/posts/pfbid0cLE5WQxYzFgyVhgwgbTqX7KhGhSSEKaACEZaNzEgQpPkd6TNuzs5aPGcpF9YwurWl?comment_id=2446215012578420&__cft__[0]=AZhqA8J3mOcld45yT0S2_9VBAuyDadP1hO8dHt0FtfuDK7tq65gKSnIVOpAV69D_wcVIz8jzruAoDnxBI2IFrZB2yVapD63DqZvfnOCl3F6QcgeeGnTihKY5Wm0vJ2cEerT0Q1HVIrPxJNeAAcIyFYDG5RWIlir4IwV57Xk9h024M8_WsT8ZygY7r9g&__tn__=R-R"
-        }
-      ],
-      "latest_update_at": null,
-      "videos": [],
-      "sources": [
-        {
-          "id": "fb_bolivision",
-          "name": "Noticias Bolivisión",
-          "class": "media",
-          "tier": 3,
-          "page_url": "https://www.facebook.com/NoticiasBolivision/",
-          "post_url": "https://www.facebook.com/NoticiasBolivision/posts/pfbid0cLE5WQxYzFgyVhgwgbTqX7KhGhSSEKaACEZaNzEgQpPkd6TNuzs5aPGcpF9YwurWl?__cft__[0]=AZhqA8J3mOcld45yT0S2_9VBAuyDadP1hO8dHt0FtfuDK7tq65gKSnIVOpAV69D_wcVIz8jzruAoDnxBI2IFrZB2yVapD63DqZvfnOCl3F6QcgeeGnTihKY5Wm0vJ2cEerT0Q1HVIrPxJNeAAcIyFYDG5RWIlir4IwV57Xk9h024M8_WsT8ZygY7r9g&__tn__=%2CO%2CP-R",
-          "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/445368692_847415944090863_7823262783277165368_n.jpg?stp=dst-jpg_tt6&cstp=mx800x792&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=cGACjIsfY2UQ7kNvwF5n-wB&_nc_oc=AdovyDyQdyRcZRsf5aRKSz4Pl31UqfUONSgajNWWLqX1uyARGGWfPicLDy9Y8oZpwZk&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=xbIIrd_KrW0qzVof_qE0DA&_nc_ss=7f389&oh=00_AQXZuDNUIAL1fb-h0PjmB2SdWW5xXSRce9TchraF7_w-lQ&oe=6B17564C",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "verification": "una_fuente",
-      "corroborated": false,
-      "all_urls": [
-        "https://www.facebook.com/NoticiasBolivision/posts/pfbid0cLE5WQxYzFgyVhgwgbTqX7KhGhSSEKaACEZaNzEgQpPkd6TNuzs5aPGcpF9YwurWl?__cft__[0]=AZhqA8J3mOcld45yT0S2_9VBAuyDadP1hO8dHt0FtfuDK7tq65gKSnIVOpAV69D_wcVIz8jzruAoDnxBI2IFrZB2yVapD63DqZvfnOCl3F6QcgeeGnTihKY5Wm0vJ2cEerT0Q1HVIrPxJNeAAcIyFYDG5RWIlir4IwV57Xk9h024M8_WsT8ZygY7r9g&__tn__=%2CO%2CP-R",
-        "https://www.facebook.com/NoticiasBolivision/posts/pfbid0cLE5WQxYzFgyVhgwgbTqX7KhGhSSEKaACEZaNzEgQpPkd6TNuzs5aPGcpF9YwurWl?comment_id=2446215012578420&__cft__[0]=AZhqA8J3mOcld45yT0S2_9VBAuyDadP1hO8dHt0FtfuDK7tq65gKSnIVOpAV69D_wcVIz8jzruAoDnxBI2IFrZB2yVapD63DqZvfnOCl3F6QcgeeGnTihKY5Wm0vJ2cEerT0Q1HVIrPxJNeAAcIyFYDG5RWIlir4IwV57Xk9h024M8_WsT8ZygY7r9g&__tn__=R-R"
-      ],
-      "merged_items": 2,
-      "incident_id": "inc_c20cb8e775245b",
-      "first_seen_at": "2026-12-03T09:20:47-04:00",
-      "history": [
-        {
-          "at": "2026-12-03T09:20:47-04:00",
-          "detected_at": "2026-12-03T09:20:47-04:00",
-          "reason": "primera_deteccion",
-          "status": "restringido",
-          "lifecycle_status": "activo",
-          "severity": "media",
-          "closure_scope": null,
-          "source_count": 1,
-          "sources": [
-            "Noticias Bolivisión"
-          ],
-          "url": "https://www.facebook.com/NoticiasBolivision/posts/pfbid0cLE5WQxYzFgyVhgwgbTqX7KhGhSSEKaACEZaNzEgQpPkd6TNuzs5aPGcpF9YwurWl?__cft__[0]=AZhqA8J3mOcld45yT0S2_9VBAuyDadP1hO8dHt0FtfuDK7tq65gKSnIVOpAV69D_wcVIz8jzruAoDnxBI2IFrZB2yVapD63DqZvfnOCl3F6QcgeeGnTihKY5Wm0vJ2cEerT0Q1HVIrPxJNeAAcIyFYDG5RWIlir4IwV57Xk9h024M8_WsT8ZygY7r9g&__tn__=%2CO%2CP-R"
-        }
-      ],
-      "lifecycle_status": "activo",
-      "is_active": true,
-      "last_seen_at": "2026-12-03T09:20:47-04:00",
-      "seen_this_run": true,
-      "history_count": 1
-    },
-    {
-      "id": "5783ce15ccebdee3",
-      "source_id": "fb_opinion",
-      "source_name": "Diario Opinión",
-      "source_url": "https://www.facebook.com/DiarioOpinion/",
-      "source_class": "media",
-      "source_tier": 3,
-      "source_icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=PfH-OApgXPoQ7kNvwE1aiW_&_nc_oc=Ado_FCqJyYHloLIqNk5uWCqsd57ChXeZPLRx3FC47NfBd5nxHkD07_u32OQWe0icA6Y&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=1QYBXPm2VkKZersmyUPxPw&_nc_ss=7f389&oh=00_AQUAo0xC3fI9zgyePnPjA9HgG9jcVhYs2UJVtRMrro1c_Q&oe=6B1749E6",
-      "url": "https://www.facebook.com/DiarioOpinion/posts/pfbid02qEkXnH1gby4WSkbbRLQ17TucXCCuHjNZCPkSiQtV9iK2X3St1Khjj3K2u5N8W7eNl?comment_id=2421524765323856&__cft__[0]=AZhhADdXs_zlb3QF9lfOCsZNcg47om8ht5KCKTXZK6URoABJRnrq2Is1iqTnFab5bU8v_wUPtTIxdFJ_4u08HFBgCrQ6blBHt9V8a-eZfkXnvf13Jt8P_nsgvjVJxooWY4SFmg7s5wOXVDphAjZnceZKo-gE8hHN0wbegeOinHtznaH6y1qG-Urqnyo&__tn__=R-R",
-      "published_at": null,
-      "scraped_at": "2026-12-03T09:20:47-04:00",
-      "department": "La Paz",
-      "municipality": "El Alto",
-      "city": "La Paz",
-      "event_type": "bloqueo",
-      "cause": "protesta_bloqueo",
-      "status": "habilitado",
-      "closure_scope": "sin_cierre",
-      "severity": "media",
-      "confidence": 0.69,
-      "relevance_score": 74,
-      "filter_reasons": [
-        "frase_vial_directa:1",
-        "contexto_vial:2",
-        "evento:bloqueo",
+        "evento:control_transito",
+        "via_detectada:2",
+        "kilometro_detectado",
         "terminos_viales:4",
-        "accion_social:1"
+        "fuente_oficial_facebook"
       ],
-      "title": "Oscar Blanco comentó: No pasa nada",
-      "description": "Este jueves se cumple el cuarto día del paro indefinido anunciado por la Confederación de Choferes de Bolivia. Sin embargo, en las ciudades de La Paz y... Este jueves se cumple el cuarto día del paro indefinido anunciado por la Confederación de Choferes de Bolivia. Sin embargo, en las ciudades de La Paz y El Alto el transporte público comenzó a circular casi con normalidad, mientras que en las carreteras de Santa Cruz y Potosí persisten cinco puntos de bloqueo. No pasa nada",
-      "original_text": "Este jueves se cumple el cuarto día del paro indefinido anunciado por la Confederación de Choferes de Bolivia. Sin embargo, en las ciudades de La Paz y... Este jueves se cumple el cuarto día del paro indefinido anunciado por la Confederación de Choferes de Bolivia. Sin embargo, en las ciudades de La Paz y El Alto el transporte público comenzó a circular casi con normalidad, mientras que en las carreteras de Santa Cruz y Potosí persisten cinco puntos de bloqueo. No pasa nada",
-      "roads": [],
+      "title": "Comando Departamental De Policía Cochabamba",
+      "description": "#Cochabamba | 👮‍♂️ACTO DE CLAUSURA DE LAS BRIGADAS DE SEGURIDAD CIUDADANA DEL MERCADO CENTRAL DE QUILLACOLLO. 🇧🇴 Hoy se llevó a cabo el acto de clausura de las Brigadas de Seguridad Ciudadana,... #Cochabamba | 👮‍♂️ACTO DE CLAUSURA DE LAS BRIGADAS DE SEGURIDAD CIUDADANA DEL MERCADO CENTRAL DE QUILLACOLLO. 🇧🇴 Hoy se llevó a cabo el acto de clausura... #Cochabamba | ACTO DE CLAUSURA DE LAS BRIGADAS DE SEGURIDAD CIUDADANA DEL MERCADO CENTRAL DE QUILLACOLLO. Hoy se llevó a cabo el acto de clausura de las Brigadas de Seguridad Ciudadana, conformadas por 19 personas del Mercado Central de Quillacollo, quienes culminaron con éxito su proceso de formación. Durante su capacitación, fueron formados en temas de prevención, seguridad ciudadana adquiriendo los conocimientos necesarios para coadyuvar y apoyar activamente en la seguridad de su entorno. Estas brigadas se convierten en un pilar fundamental para fortalecer la prevención, la convivencia pacífica y la coordinación con la Policía Boliviana en beneficio de comerciantes, compradores y toda la población de Quillacollo. TRABAJO, INTEGRIDAD Y RESULTADOS. #PolicíaBoliviana #Cochabamba #Quillacollo #BrigadasDeSeguridad #SeguridadCiudadana #Cochabamba | ACTO DE CLAUSURA DE LAS BRIGADAS DE SEGURIDAD CIUDADANA DEL MERCADO CENTRAL DE QUILLACOLLO. Hoy se llevó a cabo el acto de clausura de las Brigadas de Seguridad Ciudadana, conformadas por 19 personas del Mercado Central de Quillacollo, quienes culminaron con éxito su proceso de formación. Durante su capacitación, fueron formados en temas de prevención, seguridad ciudadana adquiriendo los conocimientos necesarios para coadyuvar y apoyar activamente en la seguridad de su entorno. Estas brigadas se convierten en un pilar fundamental para fortalecer la prevención, la convivencia pacífica y la coordinación con la Policía Boliviana en beneficio de comerciantes, compradores y toda la población de Quillacollo. TRABAJO, INTEGRIDAD Y RESULTADOS. #PolicíaBoliviana #Cochabamba #Quillacollo #BrigadasDeSeguridad #SeguridadCiudadana #Cochabamba | COMANDO DEPARTAMENTAL DE POLICÍA COCHABAMBA FELICITA A RADIO FIDES EN SUS 30 AÑOS DE ANIVERSARIO. El Comando Departamental de Policía Cochabamba, a través del Sr. Comandante Departamental Cnl. Msc. CAD Henry Ramiro Ontiveros Gambarte, se hizo presente en las instalaciones de Radio Fides para expresar un cordial saludo y felicitación por sus 30 años de aniversario. Tres décadas de trabajo periodístico, compromiso con la verdad, cercanía con la población y aporte invaluable a la comunicación y al desarrollo de nuestra sociedad cochabambina. La Policía Boliviana reconoce y valora el importante rol que cumple en la difusión de información veraz, oportuna y al servicio de la ciudadanía. TRABAJO, INTEGRIDAD Y RESULTADOS. #PolicíaBoliviana #Cochabamba #RadioFides #30Años #Aniversario #Cochabamba | COMANDO DEPARTAMENTAL DE POLICÍA COCHABAMBA FELICITA A RADIO FIDES EN SUS 30 AÑOS DE ANIVERSARIO. El Comando Departamental de Policía Cochabamba, a través del Sr. Comandante Departamental Cnl. Msc. CAD Henry Ramiro Ontiveros Gambarte, se hizo presente en las instalaciones de Radio Fides para expresar un cordial saludo y felicitación por sus 30 años de aniversario. Tres décadas de trabajo periodístico, compromiso con la verdad, cercanía con la población y aporte invaluable a la comunicación y al desarrollo de nuestra sociedad cochabambina. La Policía Boliviana reconoce y valora el importante rol que cumple en la difusión de información veraz, oportuna y al servicio de la ciudadanía. #PolicíaBoliviana #Cochabamba #RadioFides #30Años #Aniversario #Cochabamba | DOS CASOS RELEVANTES ESCLARECIDOS POR DIPROVE EN COCHABAMBA ​Nuestro Sr. Comandante Departamental de Policía Cochabamba, Cnl. MSc. CAD. Henry Ramiro Ontiveros Gambarte, dio a conocer los resultados de dos exitosas intervenciones ejecutadas por DIPROVE Cochabamba en las últimas 24 horas: ​ Primer caso (Sacaba y Cercado): Se recuperó un vehículo robado tras presuntamente dopar a la víctima y se aprehendió a tres personas vinculadas a una organización criminal con antecedentes por homicidio y falsificación de moneda, secuestrándose presuntos somníferos, billetes presumiblemente falsos y documentación. Segundo caso (Valle Hermoso – Av. Petrolera Km 10): Tras un robo agravado de motocicleta, se interceptó y secuestró una vagoneta Toyota Corolla que transportaba en su interior el motorizado de dos ruedas sustraído. ​ Cero impunidad: Ambos casos se encuentran en etapa de investigación en coordinación con el Ministerio Público, reafirmando nuestro compromiso de resguardar el patrimonio y la tranquilidad de las familias cochabambinas. ​ POLICÍA BOLIVIANA: TRABAJO, INTEGRIDAD Y RESULTADOS. #PolicíaBoliviana #ComandoDepartamentalDePolicíaCochabamba #DIPROVE #SeguridadCiudadana #LuchaContraElDelito #TrabajoIntegridadYResultados #Cochabamba | DOS CASOS RELEVANTES ESCLARECIDOS POR DIPROVE EN COCHABAMBA ​Nuestro Sr. Comandante Departamental de Policía Cochabamba, Cnl. ",
+      "original_text": "#Cochabamba | 👮‍♂️ACTO DE CLAUSURA DE LAS BRIGADAS DE SEGURIDAD CIUDADANA DEL MERCADO CENTRAL DE QUILLACOLLO. 🇧🇴 Hoy se llevó a cabo el acto de clausura de las Brigadas de Seguridad Ciudadana,... #Cochabamba | 👮‍♂️ACTO DE CLAUSURA DE LAS BRIGADAS DE SEGURIDAD CIUDADANA DEL MERCADO CENTRAL DE QUILLACOLLO. 🇧🇴 Hoy se llevó a cabo el acto de clausura... #Cochabamba | ACTO DE CLAUSURA DE LAS BRIGADAS DE SEGURIDAD CIUDADANA DEL MERCADO CENTRAL DE QUILLACOLLO. Hoy se llevó a cabo el acto de clausura de las Brigadas de Seguridad Ciudadana, conformadas por 19 personas del Mercado Central de Quillacollo, quienes culminaron con éxito su proceso de formación. Durante su capacitación, fueron formados en temas de prevención, seguridad ciudadana adquiriendo los conocimientos necesarios para coadyuvar y apoyar activamente en la seguridad de su entorno. Estas brigadas se convierten en un pilar fundamental para fortalecer la prevención, la convivencia pacífica y la coordinación con la Policía Boliviana en beneficio de comerciantes, compradores y toda la población de Quillacollo. TRABAJO, INTEGRIDAD Y RESULTADOS. #PolicíaBoliviana #Cochabamba #Quillacollo #BrigadasDeSeguridad #SeguridadCiudadana #Cochabamba | ACTO DE CLAUSURA DE LAS BRIGADAS DE SEGURIDAD CIUDADANA DEL MERCADO CENTRAL DE QUILLACOLLO. Hoy se llevó a cabo el acto de clausura de las Brigadas de Seguridad Ciudadana, conformadas por 19 personas del Mercado Central de Quillacollo, quienes culminaron con éxito su proceso de formación. Durante su capacitación, fueron formados en temas de prevención, seguridad ciudadana adquiriendo los conocimientos necesarios para coadyuvar y apoyar activamente en la seguridad de su entorno. Estas brigadas se convierten en un pilar fundamental para fortalecer la prevención, la convivencia pacífica y la coordinación con la Policía Boliviana en beneficio de comerciantes, compradores y toda la población de Quillacollo. TRABAJO, INTEGRIDAD Y RESULTADOS. #PolicíaBoliviana #Cochabamba #Quillacollo #BrigadasDeSeguridad #SeguridadCiudadana #Cochabamba | COMANDO DEPARTAMENTAL DE POLICÍA COCHABAMBA FELICITA A RADIO FIDES EN SUS 30 AÑOS DE ANIVERSARIO. El Comando Departamental de Policía Cochabamba, a través del Sr. Comandante Departamental Cnl. Msc. CAD Henry Ramiro Ontiveros Gambarte, se hizo presente en las instalaciones de Radio Fides para expresar un cordial saludo y felicitación por sus 30 años de aniversario. Tres décadas de trabajo periodístico, compromiso con la verdad, cercanía con la población y aporte invaluable a la comunicación y al desarrollo de nuestra sociedad cochabambina. La Policía Boliviana reconoce y valora el importante rol que cumple en la difusión de información veraz, oportuna y al servicio de la ciudadanía. TRABAJO, INTEGRIDAD Y RESULTADOS. #PolicíaBoliviana #Cochabamba #RadioFides #30Años #Aniversario #Cochabamba | COMANDO DEPARTAMENTAL DE POLICÍA COCHABAMBA FELICITA A RADIO FIDES EN SUS 30 AÑOS DE ANIVERSARIO. El Comando Departamental de Policía Cochabamba, a través del Sr. Comandante Departamental Cnl. Msc. CAD Henry Ramiro Ontiveros Gambarte, se hizo presente en las instalaciones de Radio Fides para expresar un cordial saludo y felicitación por sus 30 años de aniversario. Tres décadas de trabajo periodístico, compromiso con la verdad, cercanía con la población y aporte invaluable a la comunicación y al desarrollo de nuestra sociedad cochabambina. La Policía Boliviana reconoce y valora el importante rol que cumple en la difusión de información veraz, oportuna y al servicio de la ciudadanía. #PolicíaBoliviana #Cochabamba #RadioFides #30Años #Aniversario #Cochabamba | DOS CASOS RELEVANTES ESCLARECIDOS POR DIPROVE EN COCHABAMBA ​Nuestro Sr. Comandante Departamental de Policía Cochabamba, Cnl. MSc. CAD. Henry Ramiro Ontiveros Gambarte, dio a conocer los resultados de dos exitosas intervenciones ejecutadas por DIPROVE Cochabamba en las últimas 24 horas: ​ Primer caso (Sacaba y Cercado): Se recuperó un vehículo robado tras presuntamente dopar a la víctima y se aprehendió a tres personas vinculadas a una organización criminal con antecedentes por homicidio y falsificación de moneda, secuestrándose presuntos somníferos, billetes presumiblemente falsos y documentación. Segundo caso (Valle Hermoso – Av. Petrolera Km 10): Tras un robo agravado de motocicleta, se interceptó y secuestró una vagoneta Toyota Corolla que transportaba en su interior el motorizado de dos ruedas sustraído. ​ Cero impunidad: Ambos casos se encuentran en etapa de investigación en coordinación con el Ministerio Público, reafirmando nuestro compromiso de resguardar el patrimonio y la tranquilidad de las familias cochabambinas. ​ POLICÍA BOLIVIANA: TRABAJO, INTEGRIDAD Y RESULTADOS. #PolicíaBoliviana #ComandoDepartamentalDePolicíaCochabamba #DIPROVE #SeguridadCiudadana #LuchaContraElDelito #TrabajoIntegridadYResultados #Cochabamba | DOS CASOS RELEVANTES ESCLARECIDOS POR DIPROVE EN COCHABAMBA ​Nuestro Sr. Comandante Departamental de Policía Cochabamba, Cnl. MSc. CAD. Henry Ramiro Ontiveros Gambarte, dio a conocer los resultados de dos exitosas intervenciones ejecutadas por DIPROVE Cochabamba en las últimas 24 horas: ​ Primer caso (Sacaba y Cercado): Se recuperó un vehículo robado tras presuntamente dopar a la víctima y se aprehendió a tres personas vinculadas a una organización criminal con antecedentes por homicidio y falsificación de moneda, secuestrándose presuntos somníferos, billetes presumiblemente falsos y documentación. Segundo caso (Valle Hermoso – Av. Petrolera Km 10): Tras un robo agravado de motocicleta, se interceptó y secuestró una vagoneta Toyota Corolla que transportaba en su interior el motorizado de dos ruedas sustraído. ​ Cero impunidad: Ambos casos se encuentran en etapa de investigación en coordinación con el Ministerio Público, reafirmando nuestro compromiso de resguardar el patrimonio y la tranquilidad de las familias cochabambinas. ​ POLICÍA BOLIVIANA: TRABAJO, INTEGRIDAD Y RESULTADOS. #PolicíaBoliviana #ComandoDepartamentalDePolicíaCochabamba #DIPROVE #SeguridadCiudadana #LuchaContraElDelito #TrabajoIntegridadYResultados Mm. El comandante de la corupcion q ayuda cuando le pagas ¿EN QUÉ ESTÁN PENSANDO REALMENTE QUIENES PROPONEN ESTAS NORMAS? ¿Se ha analizado siquiera su viabilidad antes de pretender imponerlas? ¿Y quienes tenemos dos o más motocicletas? ¿Tendremos que comprar un casco certificado para cada una, con su respect... Ver más EN VIVO | CONFERENCIA DE PRENSA Felicidades mi cnl Ontiveros siga adelante existos en sus funciones #Cochabamba | VEHÍCULOS RECUPERADOS Y SECUESTRADOS EN COCHABAMBA ​En conferencia de prensa encabezada por nuestro Sr. Comandante General de la Policía Boliviana, Gral. 1ro. Adrián Javier Álvarez Arismendi, junto a nuestro Sr. Comandante Departamental de Policía Cochabamba, Cnl. MSc. CAD. Henry Ramiro Ontiveros Gambarte, se presentaron los resultados operativos de DIPROVE Cochabamba correspondientes al periodo del 16 al 30 de noviembre de 2026. ​ El informe abarca exitosas intervenciones sobre motorizados reportados por robo, destacando: Recuperación de vehículos con reporte de robo internacional en Chile. Esclarecimiento de hechos vinculados a robo agravado. Operativos estratégicos mediante patrullaje cibernético. Controles preventivos en carretera junto a la Policía Caminera y secuestros por requerimiento fiscal. ​ Cero impunidad: Mediante investigación, inteligencia y coordinación directa con el Ministerio Público, la Policía Boliviana fortalece la lucha frontal contra el robo de vehículos, protegiendo el patrimonio de las familias para evitar que motorizados de procedencia ilícita circulen o sean comercializados. ​ POLICÍA BOLIVIANA: TRABAJO, INTEGRIDAD Y RESULTADOS. ​#PolicíaBoliviana #ComandoDepartamentalDePolicíaCochabamba #DIPROVE #SeguridadCiudadana #LuchaContraElDelito #TrabajoIntegridadYResultados #Cochabamba | VEHÍCULOS RECUPERADOS Y SECUESTRADOS EN COCHABAMBA ​En conferencia de prensa encabezada por nuestro Sr. Comandante General de la Policía Boliviana, Gral. 1ro. Adrián Javier Álvarez Arismendi, junto a nuestro Sr. Comandante Departamental de Policía Cochabamba, Cnl. MSc. CAD. Henry Ramiro Ontiveros Gambarte, se presentaron los resultados operativos de DIPROVE Cochabamba correspondientes al periodo del 16 al 30 de noviembre de 2026. ​ El informe abarca exitosas intervenciones sobre motorizados reportados por robo, destacando: Recuperación de vehículos con reporte de robo internacional en Chile. Esclarecimiento de hechos vinculados a robo agravado. Operativos estratégicos mediante patrullaje cibernético. Controles preventivos en carretera junto a la Policía Caminera y secuestros por requerimiento fiscal. ​ Cero impunidad: Mediante investigación, inteligencia y coordinación directa con el Ministerio Público, la Policía Boliviana fortalece la lucha frontal contra el robo de vehículos, protegiendo el patrimonio de las familias para evitar que motorizados de procedencia ilícita circulen o sean comercializados. ​#PolicíaBoliviana No creo . #Cochabamba | SEGURIDAD CIUDADANA Y PREVENCIÓN EN COCHABAMBA: NUEVAS NORMAS DE CONTROL VEHICULAR Y DELIVERY ​Con la presencia de nuestro Sr. Comandante General de la Policía Boliviana, Gral. 1ro. Adrián Javier Álvarez Arismendi, y del Sr. Comandante Departamental de Policía de Cochabamba, Cnl. MSc. CAD. Henry Ramiro Ontiveros Gambarte y en estrecha coordinación interinstitucional con el Gobierno Autónomo Municipal de Cochabamba, encabezado por el Sr. Cap. Manfred Reyes Villa Bacigalupi, respaldamos la promulgación de dos leyes municipales orientadas a reforzar la seguridad ciudadana y frenar el accionar de organizaciones delictivas, como los denominados \"motochorros\": ​ Identificación en cascos: Establece que quienes conducen motocicletas deben portar el número de placa de su vehículo en el casco, facilitando su plena identificación durante los controles preventivos y disuadiendo hechos delictivos. Registro de repartidores (delivery): Crea un padrón oficial de repartidores y operadores de servicios de entrega a domicilio, permitiendo que las familias identifiquen con total claridad y confianza a quienes llevan sus pedidos. ​ Continuaremos trabajando de manera conjunta y permanente para hacer cumplir ambas normativas, protegiendo la integridad y tranquilidad de las familias cochabambinas. ​ POLICÍA BOLIVIANA: TRABAJO, INTEGRIDAD Y RESULTADOS. ​#PolicíaBoliviana #ComandoDepartamentalDePolicíaCochabamba #SeguridadCiudadana #PrevenciónDelDelito #Cochabamba #TrabajoIntegridadYResultados #Cochabamba | SEGURIDAD CIUDADANA Y PREVENCIÓN EN COCHABAMBA: NUEVAS NORMAS DE CONTROL VEHICULAR Y DELIVERY ​Con la presencia de nuestro Sr. Comandante General de la Policía Boliviana, Gral. 1ro. Adrián Javier Álvarez Arismendi, y del Sr. Comandante Departamental de Policía de Cochabamba, Cnl. MSc. CAD. Henry Ramiro Ontiveros Gambarte y en estrecha coordinación interinstitucional con el Gobierno Autónomo Municipal de Cochabamba, encabezado por el Sr. Cap. Manfred Reyes Villa Bacigalupi, respaldamos la promulgación de dos leyes municipales orientadas a reforzar la seguridad ciudadana y frenar el accionar de organizaciones delictivas, como los denominados \"motochorros\": ​ Identificación en cascos: Establece que quienes conducen motocicletas deben portar el número de placa de su vehículo en el casco, facilitando su plena identificación durante los controles preventivos y disuadiendo hechos delictivos. Registro de repartidores (delivery): Crea un padrón oficial de repartidores y operadores de servicios de entrega a domicilio, permitiendo que las familias identifiquen con total claridad y confianza a quienes llevan sus pedidos. ​ Continuaremos trabajando de manera conjunta y permanente para hacer cumplir ambas normativas, protegiendo la integridad y tranquilidad de las familias cochabambinas. #PrevenciónDelDelito #Cochabamba ahora los ladrones empezaran a ROTULAR sus cascos con los numeros de PLACA de los vecinos o de cualquier ciudadano para salir a ",
+      "roads": [
+        "Av. Petrolera",
+        "carretera junto a la Policía Caminera y secuestros"
+      ],
       "places": [],
-      "kilometer_mentions": [],
+      "kilometer_mentions": [
+        "Km 10"
+      ],
       "directions": [
-        "Este jueves se cumple el cuarto día del p -> ro indefinido anunciado por la Confederac",
-        "de Choferes de Bolivia. Sin emb -> rgo",
-        "en las ciudades de La P -> z y... Este jueves se cumple el cuarto dí",
-        "del paro indefinido anunciado por l -> Confederación de Choferes de Bolivia. Sin",
-        "emb -> rgo",
-        "en las ciudades de La Paz y El Alto el tr -> nsporte público comenzó a circular casi c",
-        "norm -> lidad",
-        "mientras que en las carreteras de Sant -> Cruz y Potosí persisten cinco puntos de b"
+        "Cochab -> mba",
+        "ACTO DE CLAUSURA DE LAS BRIGAD -> S DE SEGURIDAD CIUDADANA DEL MERCADO CENT",
+        "DE QUILL -> COLLO",
+        "Hoy se llevó a cabo el acto de clausur -> de las Brigadas de Seguridad Ciudadana",
+        "Hoy se llevó a cabo el acto de cl -> usura",
+        "DE QUILLACOLLO. Hoy se llevó a cabo el -> cto de clausura de las Brigadas de Seguri",
+        "Ciud -> dana",
+        "conformadas por 19 personas del Merc -> do Central de Quillacollo"
       ],
       "alternative_routes": [],
       "affected_vehicles": [
-        "transporte_publico"
+        "motocicletas"
       ],
       "time_mentions": [],
       "keywords": [
-        "bloqueo",
-        "puntos de bloqueo",
-        "paro",
-        "carretera"
+        "carretera",
+        "calle",
+        "km",
+        "control vehicular"
       ],
       "latitude": null,
       "longitude": null,
-      "location_query": "El Alto, La Paz, Bolivia",
+      "location_query": "Av. Petrolera, Cochabamba, Bolivia",
       "image_urls": [
-        "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/15977203306902196525?url=https%3A%2F%2Fwww.opinion.com.bo%2Fmedia%2Fopinion%2Fimages%2F2026%2F12%2F03%2F2026120308454486605.jpg&fb_obo=1&utld=opinion.com.bo&dfr=1&_nc_sid=867500&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=jWDSPXqHYeUUPnyEAfNZ8g&_nc_zt=3&_nc_enc=UzCRwi87bs06p-1hc6I9QDJBbhy_MYkrZvmnjZAU0lKHcm3P6QkYLknYkU1_uVpuvFDZ20F5XROhlBoU&oh=06_Q3_FATvJYK1if0jmdGGE1SUEZ-2ZQq4M9bqd1LRJD8XsugIV&oe=6B134360"
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/933741259_1675942101244021_3034701610540185432_n.png?stp=dst-jpg_tt6&cstp=mx2048x1425&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=YdGxNNRu3xAQ7kNvwEJ0koK&_nc_oc=Adr1DlHkHPOlkQtoPV-Btn3qCBn-4LblGjRmE0rub0v27m1rvjTVLhiuMbtJi4qBZCY&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=QESnrRqqbs9bm_mH2Xz13g&_nc_ss=7f389&oh=00_AQVUHpjEOMbWIvPXAx47Zpx2RbSkT2ZNsBUecmLMYNbJDA&oe=6B18483F",
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/933741259_1675942101244021_3034701610540185432_n.png?stp=dst-jpg_tt6&cstp=mx2048x1425&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=YdGxNNRu3xAQ7kNvwEJ0koK&_nc_oc=Adr1DlHkHPOlkQtoPV-Btn3qCBn-4LblGjRmE0rub0v27m1rvjTVLhiuMbtJi4qBZCY&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=JfXlXMO8Tfyk9hD842sErg&_nc_ss=7f389&oh=00_AQWV_f5_dfuSWGnU4Bo_ia-3nRHe_7joRxFIvzLsHjpE7w&oe=6B18483F",
+        "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/933741004_1685795813035748_8715438940797586828_n.png?stp=dst-jpg_tt6&cstp=mx2048x1279&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=gzF8s-KomPEQ7kNvwFeE4nE&_nc_oc=Adr0B02DCxB7TE5Dd8lJSLoRzt-H4BLzt_ofvfPCXycTxBGhWbdEcWemesMgACzP80w&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=JfXlXMO8Tfyk9hD842sErg&_nc_ss=7f389&oh=00_AQU_4Ck3yRxCycA-Kp_i_Fui0EMtFWJcSDgxtzm8mD_HCg&oe=6B184E95",
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/931938171_1187131643669197_2431892368005063657_n.png?stp=dst-jpg_tt6&cstp=mx2048x1289&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_yTAIiy14bIQ7kNvwG3p56H&_nc_oc=Adp2mui4-ZIqd3kicaZKQ2RmSxBJtOd1_uaseh6X9gqVeUqMNxKujSqSokjhhe0tLek&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=JfXlXMO8Tfyk9hD842sErg&_nc_ss=7f389&oh=00_AQUgIbvBGPkXAMpPuxZoEKf4co71MJSADY5UwgtMX5EkQg&oe=6B184B67",
+        "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/938150106_1692196765764452_8527890404798788542_n.png?stp=dst-jpg_tt6&cstp=mx2048x1317&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=yFmey_UjH1oQ7kNvwHJ5PQ8&_nc_oc=Adq5U1ITxNmy-rc-7iyZNe-lqC7X__v_vmAXVMOdligNV0ixuZyMc4a76bNguU7Z_Ww&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=JfXlXMO8Tfyk9hD842sErg&_nc_ss=7f389&oh=00_AQUmcA5HMfj5SbxPfK2LMC44OE1KO0CMhJinCh8f0GfM_g&oe=6B184021",
+        "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/936902121_2139085930047318_3006837420814323387_n.png?stp=dst-jpg_tt6&cstp=mx2048x1464&ctp=p417x417&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=d20e93vUavoQ7kNvwFVtARW&_nc_oc=Adr0SY58y9-JIz8GU4wED8HOleZxUIMsJQ4ZAzrtdJEzAxV25soKmGgM-fgoz67aYpc&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=JfXlXMO8Tfyk9hD842sErg&_nc_ss=7f389&oh=00_AQVetOA5MRVf-1F7Na5YEbHL-zARGVzKqXGz98PkEA8n0A&oe=6B185DE7"
       ],
       "video_url": null,
       "video_thumbnail_url": null,
       "video_type": null,
-      "is_official": false,
-      "image_url": "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/15977203306902196525?url=https%3A%2F%2Fwww.opinion.com.bo%2Fmedia%2Fopinion%2Fimages%2F2026%2F12%2F03%2F2026120308454486605.jpg&fb_obo=1&utld=opinion.com.bo&dfr=1&_nc_sid=867500&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=jWDSPXqHYeUUPnyEAfNZ8g&_nc_zt=3&_nc_enc=UzCRwi87bs06p-1hc6I9QDJBbhy_MYkrZvmnjZAU0lKHcm3P6QkYLknYkU1_uVpuvFDZ20F5XROhlBoU&oh=06_Q3_FATvJYK1if0jmdGGE1SUEZ-2ZQq4M9bqd1LRJD8XsugIV&oe=6B134360",
+      "is_official": true,
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/933741259_1675942101244021_3034701610540185432_n.png?stp=dst-jpg_tt6&cstp=mx2048x1425&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=YdGxNNRu3xAQ7kNvwEJ0koK&_nc_oc=Adr1DlHkHPOlkQtoPV-Btn3qCBn-4LblGjRmE0rub0v27m1rvjTVLhiuMbtJi4qBZCY&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=QESnrRqqbs9bm_mH2Xz13g&_nc_ss=7f389&oh=00_AQVUHpjEOMbWIvPXAx47Zpx2RbSkT2ZNsBUecmLMYNbJDA&oe=6B18483F",
       "has_image": true,
       "has_video": false,
       "media": {
         "images": [
-          "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/15977203306902196525?url=https%3A%2F%2Fwww.opinion.com.bo%2Fmedia%2Fopinion%2Fimages%2F2026%2F12%2F03%2F2026120308454486605.jpg&fb_obo=1&utld=opinion.com.bo&dfr=1&_nc_sid=867500&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=jWDSPXqHYeUUPnyEAfNZ8g&_nc_zt=3&_nc_enc=UzCRwi87bs06p-1hc6I9QDJBbhy_MYkrZvmnjZAU0lKHcm3P6QkYLknYkU1_uVpuvFDZ20F5XROhlBoU&oh=06_Q3_FATvJYK1if0jmdGGE1SUEZ-2ZQq4M9bqd1LRJD8XsugIV&oe=6B134360"
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/933741259_1675942101244021_3034701610540185432_n.png?stp=dst-jpg_tt6&cstp=mx2048x1425&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=YdGxNNRu3xAQ7kNvwEJ0koK&_nc_oc=Adr1DlHkHPOlkQtoPV-Btn3qCBn-4LblGjRmE0rub0v27m1rvjTVLhiuMbtJi4qBZCY&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=QESnrRqqbs9bm_mH2Xz13g&_nc_ss=7f389&oh=00_AQVUHpjEOMbWIvPXAx47Zpx2RbSkT2ZNsBUecmLMYNbJDA&oe=6B18483F",
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/933741259_1675942101244021_3034701610540185432_n.png?stp=dst-jpg_tt6&cstp=mx2048x1425&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=YdGxNNRu3xAQ7kNvwEJ0koK&_nc_oc=Adr1DlHkHPOlkQtoPV-Btn3qCBn-4LblGjRmE0rub0v27m1rvjTVLhiuMbtJi4qBZCY&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=JfXlXMO8Tfyk9hD842sErg&_nc_ss=7f389&oh=00_AQWV_f5_dfuSWGnU4Bo_ia-3nRHe_7joRxFIvzLsHjpE7w&oe=6B18483F",
+          "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/933741004_1685795813035748_8715438940797586828_n.png?stp=dst-jpg_tt6&cstp=mx2048x1279&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=gzF8s-KomPEQ7kNvwFeE4nE&_nc_oc=Adr0B02DCxB7TE5Dd8lJSLoRzt-H4BLzt_ofvfPCXycTxBGhWbdEcWemesMgACzP80w&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=JfXlXMO8Tfyk9hD842sErg&_nc_ss=7f389&oh=00_AQU_4Ck3yRxCycA-Kp_i_Fui0EMtFWJcSDgxtzm8mD_HCg&oe=6B184E95",
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/931938171_1187131643669197_2431892368005063657_n.png?stp=dst-jpg_tt6&cstp=mx2048x1289&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_yTAIiy14bIQ7kNvwG3p56H&_nc_oc=Adp2mui4-ZIqd3kicaZKQ2RmSxBJtOd1_uaseh6X9gqVeUqMNxKujSqSokjhhe0tLek&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=JfXlXMO8Tfyk9hD842sErg&_nc_ss=7f389&oh=00_AQUgIbvBGPkXAMpPuxZoEKf4co71MJSADY5UwgtMX5EkQg&oe=6B184B67",
+          "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/938150106_1692196765764452_8527890404798788542_n.png?stp=dst-jpg_tt6&cstp=mx2048x1317&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=yFmey_UjH1oQ7kNvwHJ5PQ8&_nc_oc=Adq5U1ITxNmy-rc-7iyZNe-lqC7X__v_vmAXVMOdligNV0ixuZyMc4a76bNguU7Z_Ww&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=JfXlXMO8Tfyk9hD842sErg&_nc_ss=7f389&oh=00_AQUmcA5HMfj5SbxPfK2LMC44OE1KO0CMhJinCh8f0GfM_g&oe=6B184021",
+          "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/936902121_2139085930047318_3006837420814323387_n.png?stp=dst-jpg_tt6&cstp=mx2048x1464&ctp=p417x417&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=d20e93vUavoQ7kNvwFVtARW&_nc_oc=Adr0SY58y9-JIz8GU4wED8HOleZxUIMsJQ4ZAzrtdJEzAxV25soKmGgM-fgoz67aYpc&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=JfXlXMO8Tfyk9hD842sErg&_nc_ss=7f389&oh=00_AQVetOA5MRVf-1F7Na5YEbHL-zARGVzKqXGz98PkEA8n0A&oe=6B185DE7"
         ],
-        "main_image_url": "https://external-iad6-1.xx.fbcdn.net/emg1/v/t13/15977203306902196525?url=https%3A%2F%2Fwww.opinion.com.bo%2Fmedia%2Fopinion%2Fimages%2F2026%2F12%2F03%2F2026120308454486605.jpg&fb_obo=1&utld=opinion.com.bo&dfr=1&_nc_sid=867500&_nc_ht=external-iad6-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=jWDSPXqHYeUUPnyEAfNZ8g&_nc_zt=3&_nc_enc=UzCRwi87bs06p-1hc6I9QDJBbhy_MYkrZvmnjZAU0lKHcm3P6QkYLknYkU1_uVpuvFDZ20F5XROhlBoU&oh=06_Q3_FATvJYK1if0jmdGGE1SUEZ-2ZQq4M9bqd1LRJD8XsugIV&oe=6B134360",
+        "main_image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/933741259_1675942101244021_3034701610540185432_n.png?stp=dst-jpg_tt6&cstp=mx2048x1425&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=YdGxNNRu3xAQ7kNvwEJ0koK&_nc_oc=Adr1DlHkHPOlkQtoPV-Btn3qCBn-4LblGjRmE0rub0v27m1rvjTVLhiuMbtJi4qBZCY&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=QESnrRqqbs9bm_mH2Xz13g&_nc_ss=7f389&oh=00_AQVUHpjEOMbWIvPXAx47Zpx2RbSkT2ZNsBUecmLMYNbJDA&oe=6B18483F",
         "videos": []
       },
       "status_conflict": false,
       "status_evidence": [
         {
-          "status": "habilitado",
+          "status": "desconocido",
           "published_at": null,
-          "source_id": "fb_opinion",
-          "source_name": "Diario Opinión",
-          "tier": 3,
-          "url": "https://www.facebook.com/DiarioOpinion/posts/pfbid02qEkXnH1gby4WSkbbRLQ17TucXCCuHjNZCPkSiQtV9iK2X3St1Khjj3K2u5N8W7eNl?comment_id=2421524765323856&__cft__[0]=AZhhADdXs_zlb3QF9lfOCsZNcg47om8ht5KCKTXZK6URoABJRnrq2Is1iqTnFab5bU8v_wUPtTIxdFJ_4u08HFBgCrQ6blBHt9V8a-eZfkXnvf13Jt8P_nsgvjVJxooWY4SFmg7s5wOXVDphAjZnceZKo-gE8hHN0wbegeOinHtznaH6y1qG-Urqnyo&__tn__=R-R"
+          "source_id": "fb_policia_cbba",
+          "source_name": "Comando Departamental de Policía Cochabamba",
+          "tier": 1,
+          "url": "https://www.facebook.com/PoliciaBolivianaCochabamba/posts/pfbid02cNQj8UnyxoN9BGoWSXqEHqCZWvr4hHhvMFj2L232JBUedVJS9ohuSwQweW3MWkftl?__cft__[0]=AZjC2L7QEygDt4ck1CAAOOr0yLXAzABluJ8I7Q2ob5niEVo_ajhXWhAzFPv2hpayVCjJYqnwUahk-T3SuP_nbU6QvUixJL90EnGus-T14ovXzzY8ch34x0hpNmvaI0mRs60qj2IgAQ9RlUJ2lhGmLt34nk6FcnZCrRb3bhruDcC1Hjh0-hFDkDxpyqA&__tn__=%2CO%2CP-R"
         }
       ],
       "latest_update_at": null,
       "videos": [],
       "sources": [
         {
-          "id": "fb_opinion",
-          "name": "Diario Opinión",
-          "class": "media",
-          "tier": 3,
-          "page_url": "https://www.facebook.com/DiarioOpinion/",
-          "post_url": "https://www.facebook.com/DiarioOpinion/posts/pfbid02qEkXnH1gby4WSkbbRLQ17TucXCCuHjNZCPkSiQtV9iK2X3St1Khjj3K2u5N8W7eNl?comment_id=2421524765323856&__cft__[0]=AZhhADdXs_zlb3QF9lfOCsZNcg47om8ht5KCKTXZK6URoABJRnrq2Is1iqTnFab5bU8v_wUPtTIxdFJ_4u08HFBgCrQ6blBHt9V8a-eZfkXnvf13Jt8P_nsgvjVJxooWY4SFmg7s5wOXVDphAjZnceZKo-gE8hHN0wbegeOinHtznaH6y1qG-Urqnyo&__tn__=R-R",
-          "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=PfH-OApgXPoQ7kNvwE1aiW_&_nc_oc=Ado_FCqJyYHloLIqNk5uWCqsd57ChXeZPLRx3FC47NfBd5nxHkD07_u32OQWe0icA6Y&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=1QYBXPm2VkKZersmyUPxPw&_nc_ss=7f389&oh=00_AQUAo0xC3fI9zgyePnPjA9HgG9jcVhYs2UJVtRMrro1c_Q&oe=6B1749E6",
+          "id": "fb_policia_cbba",
+          "name": "Comando Departamental de Policía Cochabamba",
+          "class": "facebook_official",
+          "tier": 1,
+          "page_url": "https://www.facebook.com/PoliciaBolivianaCochabamba/",
+          "post_url": "https://www.facebook.com/PoliciaBolivianaCochabamba/posts/pfbid02cNQj8UnyxoN9BGoWSXqEHqCZWvr4hHhvMFj2L232JBUedVJS9ohuSwQweW3MWkftl?__cft__[0]=AZjC2L7QEygDt4ck1CAAOOr0yLXAzABluJ8I7Q2ob5niEVo_ajhXWhAzFPv2hpayVCjJYqnwUahk-T3SuP_nbU6QvUixJL90EnGus-T14ovXzzY8ch34x0hpNmvaI0mRs60qj2IgAQ9RlUJ2lhGmLt34nk6FcnZCrRb3bhruDcC1Hjh0-hFDkDxpyqA&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/634249713_1481918636648424_7729020261847016394_n.jpg?stp=dst-jpg_tt6&cstp=mx1264x1264&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j2jmdmE-9SMQ7kNvwGiCYoL&_nc_oc=AdoGIvJC0UwQNF0ckCN3pxFnmnqfPC77FKY6QV6o4ix2N_xOHJqTDgJuQiuuy9d_hxY&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=R_1oiozfAAPIvzZwq1-6uw&_nc_ss=7f389&oh=00_AQV2Y1hNdF3qYP_3sswqt2SLcqdpoMnjjn2qzrx6D1jwMw&oe=6B183B05",
           "published_at": null
         }
       ],
@@ -868,30 +1152,30 @@
       "verification": "una_fuente",
       "corroborated": false,
       "all_urls": [
-        "https://www.facebook.com/DiarioOpinion/posts/pfbid02qEkXnH1gby4WSkbbRLQ17TucXCCuHjNZCPkSiQtV9iK2X3St1Khjj3K2u5N8W7eNl?comment_id=2421524765323856&__cft__[0]=AZhhADdXs_zlb3QF9lfOCsZNcg47om8ht5KCKTXZK6URoABJRnrq2Is1iqTnFab5bU8v_wUPtTIxdFJ_4u08HFBgCrQ6blBHt9V8a-eZfkXnvf13Jt8P_nsgvjVJxooWY4SFmg7s5wOXVDphAjZnceZKo-gE8hHN0wbegeOinHtznaH6y1qG-Urqnyo&__tn__=R-R"
+        "https://www.facebook.com/PoliciaBolivianaCochabamba/posts/pfbid02cNQj8UnyxoN9BGoWSXqEHqCZWvr4hHhvMFj2L232JBUedVJS9ohuSwQweW3MWkftl?__cft__[0]=AZjC2L7QEygDt4ck1CAAOOr0yLXAzABluJ8I7Q2ob5niEVo_ajhXWhAzFPv2hpayVCjJYqnwUahk-T3SuP_nbU6QvUixJL90EnGus-T14ovXzzY8ch34x0hpNmvaI0mRs60qj2IgAQ9RlUJ2lhGmLt34nk6FcnZCrRb3bhruDcC1Hjh0-hFDkDxpyqA&__tn__=%2CO%2CP-R"
       ],
       "merged_items": 1,
-      "incident_id": "inc_01d865e0ff189b",
-      "first_seen_at": "2026-12-03T09:20:47-04:00",
+      "incident_id": "inc_e4ca98ee534827",
+      "first_seen_at": "2026-12-04T04:24:56-04:00",
       "history": [
         {
-          "at": "2026-12-03T09:20:47-04:00",
-          "detected_at": "2026-12-03T09:20:47-04:00",
+          "at": "2026-12-04T04:24:56-04:00",
+          "detected_at": "2026-12-04T04:24:56-04:00",
           "reason": "primera_deteccion",
-          "status": "habilitado",
-          "lifecycle_status": "finalizado",
-          "severity": "media",
-          "closure_scope": "sin_cierre",
+          "status": "desconocido",
+          "lifecycle_status": "desconocido",
+          "severity": "baja",
+          "closure_scope": null,
           "source_count": 1,
           "sources": [
-            "Diario Opinión"
+            "Comando Departamental de Policía Cochabamba"
           ],
-          "url": "https://www.facebook.com/DiarioOpinion/posts/pfbid02qEkXnH1gby4WSkbbRLQ17TucXCCuHjNZCPkSiQtV9iK2X3St1Khjj3K2u5N8W7eNl?comment_id=2421524765323856&__cft__[0]=AZhhADdXs_zlb3QF9lfOCsZNcg47om8ht5KCKTXZK6URoABJRnrq2Is1iqTnFab5bU8v_wUPtTIxdFJ_4u08HFBgCrQ6blBHt9V8a-eZfkXnvf13Jt8P_nsgvjVJxooWY4SFmg7s5wOXVDphAjZnceZKo-gE8hHN0wbegeOinHtznaH6y1qG-Urqnyo&__tn__=R-R"
+          "url": "https://www.facebook.com/PoliciaBolivianaCochabamba/posts/pfbid02cNQj8UnyxoN9BGoWSXqEHqCZWvr4hHhvMFj2L232JBUedVJS9ohuSwQweW3MWkftl?__cft__[0]=AZjC2L7QEygDt4ck1CAAOOr0yLXAzABluJ8I7Q2ob5niEVo_ajhXWhAzFPv2hpayVCjJYqnwUahk-T3SuP_nbU6QvUixJL90EnGus-T14ovXzzY8ch34x0hpNmvaI0mRs60qj2IgAQ9RlUJ2lhGmLt34nk6FcnZCrRb3bhruDcC1Hjh0-hFDkDxpyqA&__tn__=%2CO%2CP-R"
         }
       ],
-      "lifecycle_status": "finalizado",
-      "is_active": false,
-      "last_seen_at": "2026-12-03T09:20:47-04:00",
+      "lifecycle_status": "desconocido",
+      "is_active": null,
+      "last_seen_at": "2026-12-04T04:24:56-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
@@ -905,7 +1189,7 @@
       "source_icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "url": "https://www.abc.gob.bo/nota_prensa/la-abc-junto-al-transporte-pesado-inspeccionan-el-tramo-quillacollo-bombeo-en-la-carretera-cochabamba-oruro/",
       "published_at": null,
-      "scraped_at": "2026-12-03T09:20:47-04:00",
+      "scraped_at": "2026-12-04T04:24:56-04:00",
       "department": "Cochabamba",
       "municipality": "Quillacollo",
       "city": "Cochabamba",
@@ -1023,7 +1307,7 @@
       ],
       "lifecycle_status": "desconocido",
       "is_active": null,
-      "last_seen_at": "2026-12-03T09:20:47-04:00",
+      "last_seen_at": "2026-12-04T04:24:56-04:00",
       "seen_this_run": true,
       "history_count": 1
     }
@@ -1038,7 +1322,7 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j3l89bJ6PJcQ7kNvwFhfpN4&_nc_oc=AdoQsOGJ1X3fr0_EJG79IeCKM9x50lJzuwPuDZ3WiqcmifSmHQJ53gFM0WF0a7T2e_U&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=avHkICY7ajjT0nxNMOAcRQ&_nc_ss=7f389&oh=00_AQWq-_7GhYpuKWnoNuPergEnDUyuKKRaLYoguYZmTDCOLA&oe=6B17315B",
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j3l89bJ6PJcQ7kNvwEG2K5w&_nc_oc=AdqVGZKVpdRSG3sVtiSsHwHszzQ9orxBEQBy7iwsY7JM4UpPFmAdAPDDrGTxhU6TBZs&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=Qr9U5cheDuG14pVG57WGhA&_nc_ss=7f389&oh=00_AQWO33n2RyeAxdH1iX0f9r3EL0t3xPM9pykN6kbyBIz3LA&oe=6B184A9B",
       "status": "ok"
     },
     {
@@ -1050,7 +1334,7 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=UtiADEWjuT0Q7kNvwEnVrgI&_nc_oc=AdrOnELQpDG3q9JcwowLBpb7RR7HwnI5mIhMiBc4JlqQ068QNiWV8f4SHtvsfwYQGEE&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&_nc_gid=evu5wOeKsG8JQJ345kfyGg&_nc_ss=7f389&oh=00_AQVmxOXGJHm53vQQK4rdyvqRjvHogY1_-VaAarvP1dhW-Q&oe=6B173A2B",
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=UtiADEWjuT0Q7kNvwGVOLqj&_nc_oc=AdrVcAC_BRX2v5MHHKf7eNJpPL5MY8kGcG_NOM585cQ8INRBpEcEcMmKCwxFq3bBJsc&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=t7jIo2xtVvG8Uk5LVRX-DQ&_nc_ss=7f389&oh=00_AQUYmxor9eyagSHpHv02Z_oSzCeq3vTlooaEri93BMOMoA&oe=6B18536B",
       "status": "ok"
     },
     {
@@ -1086,8 +1370,8 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/845506952_1548647057282865_4991712260108151286_n.jpg?stp=dst-jpg_tt6&cstp=mx2001x2048&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=4tYdRY9RhyIQ7kNvwGxeYxw&_nc_oc=AdpEjrh6-xhLZ1shwgCtnuMen8jC3_Au_7h8-r0SHpLrYUIRtjJjnhGfjrvbPTaxBSY&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=TqR0emOnWMS61BJ9hs5mag&_nc_ss=7f389&oh=00_AQVDfH5MyQWHF2cnx5FWfO9BsYDGZxfxQkqKJm9yoT4ILw&oe=6B1745C0",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_gobernacion_lapaz",
@@ -1098,7 +1382,7 @@
       "tier": 1,
       "region": "La Paz",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/768347805_1502232895265442_2186557397682008895_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=RfZLAT8LpLMQ7kNvwHYnE15&_nc_oc=AdqXF6LJQzzt2YuGbtDRXEBIAZYJeiQ3hNW_DrO0NTd35UEU_otbrde549Kqnk4-qJo&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=8VT-83LAWv0nUC3QT7izQw&_nc_ss=7f389&oh=00_AQWrSmr6IFwf4_L9Jrgt-_LJadmewrPI_1OvNvNlwrdgVg&oe=6B173EB8",
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/768347805_1502232895265442_2186557397682008895_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=RfZLAT8LpLMQ7kNvwGN6Oi6&_nc_oc=AdpPrlNNpBe72NtvL124CQPZ_4gCWWsltGYyelEiYWcuHfW0KTjVC3ZmtBeHNZsy_go&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=auR92ssVZho9tpebj36-jg&_nc_ss=7f389&oh=00_AQX1QK54K1y5n4qgJvrzJeWP6g2zpe_HMu1l8m7Hx_qLbA&oe=6B1857F8",
       "status": "ok"
     },
     {
@@ -1110,7 +1394,7 @@
       "tier": 1,
       "region": "La Paz",
       "city": "El Alto",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=KlYe5s1LoDoQ7kNvwE_-Qxv&_nc_oc=AdqGkZIHRsKQjMmSyC9mxRjPSd-kk0S5F98on1YhBaPFuyXGrRQCnBW36Fe-XL49HuU&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=tTm7-zQrsDIgQxbn90HE0w&_nc_ss=7f389&oh=00_AQUdoY8qs8C6AhHcpLJzeJxBpQPZxApwM3QbsTf62KhqEw&oe=6B175240",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=0Qx_FmCnoXQQ7kNvwGNtyDM&_nc_oc=Adq6wM84bwwDB8YklDU3nhGTL3K8AnYMCxTLsC4K6yauhDVfA42p0okiOOe3QPvQkSg&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=BntxdGJMXfnk-NNHn0sluA&_nc_ss=7f389&oh=00_AQUmpvSzGlQtlSFobdmQcvoNZmsnYdj16PuFkhPqyaG0lA&oe=6B183340",
       "status": "ok"
     },
     {
@@ -1134,7 +1418,7 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": null,
-      "icon_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-1/279669759_364273245744401_480300021015194641_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=PvUFH95SfsUQ7kNvwHiINeq&_nc_oc=Adq8CUE0FBy6qNz80CL9XtLCi4eM9tfSRnX8_GoGlkLOqij2a4WwH55EJZWtdQQI21s&_nc_zt=24&_nc_ht=scontent-lga3-1.xx&_nc_gid=g533RdE-CyMracZpDP3I5A&_nc_ss=7f389&oh=00_AQVi6Zb0kU3F_opexV0biOcBebGOhV_NnwV0ncNQmk2G3Q&oe=6B1738D7",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/279669759_364273245744401_480300021015194641_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=fZpyW-VnFIIQ7kNvwEgx2JC&_nc_oc=AdpzH9v2frg_r7hrD8GMnIA6iGkKDciULxnTnne2fttMeQIqJd8ia1S-p50N-8g0XFw&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=QEq8FMg-athF2OMZr7bFrw&_nc_ss=7f389&oh=00_AQWRIHMpXE6SzaCgMcCvYMz8HzKLMU5sZKqne_YClwRHMw&oe=6B185217",
       "status": "ok"
     },
     {
@@ -1158,8 +1442,8 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "error"
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/634249713_1481918636648424_7729020261847016394_n.jpg?stp=dst-jpg_tt6&cstp=mx1264x1264&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=j2jmdmE-9SMQ7kNvwGiCYoL&_nc_oc=AdoGIvJC0UwQNF0ckCN3pxFnmnqfPC77FKY6QV6o4ix2N_xOHJqTDgJuQiuuy9d_hxY&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=R_1oiozfAAPIvzZwq1-6uw&_nc_ss=7f389&oh=00_AQV2Y1hNdF3qYP_3sswqt2SLcqdpoMnjjn2qzrx6D1jwMw&oe=6B183B05",
+      "status": "ok"
     },
     {
       "id": "fb_terminal_cbba",
@@ -1182,7 +1466,7 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=kywvu0khWE8Q7kNvwEPkY6u&_nc_oc=AdoIuAMPHr2teoucXG3w18doJv7I8P0B2fhdlDSvhAH3kQlQm-4827RkU4dYcN83pK0&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=S98bTQr6rHzKGpMNXbfp-Q&_nc_ss=7f389&oh=00_AQU85L1uznPenUBbZboWDBxiS5iBvQ9KpnKDVbzPmtihIw&oe=6B173097",
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=kywvu0khWE8Q7kNvwEXaFVB&_nc_oc=AdpQXkRFPYl6gIRsEaEBVQqmHmg-cZR4L3xHMtoU0bivbJ3euLl2zJAWCaIlzif_0d0&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=kH_FSM4rLT2Fmr0ozh2AHg&_nc_ss=7f389&oh=00_AQVseyNJa0a7iRlLFu003SRvYdFZq5796j7lo5E5a6MOLA&oe=6B1849D7",
       "status": "ok"
     },
     {
@@ -1206,8 +1490,8 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": null,
-      "icon_url": null,
-      "status": "error"
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=t23CYHPg6J4Q7kNvwH-W9iC&_nc_oc=AdqIzicKzFzofEMnFDECxYPLosN1P_u3LAOJzF9B5a4G-BiopRem_3i0x0b1SZxo9LI&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=SKO0QkX9vaRIAbq8jD7WsQ&_nc_ss=7f389&oh=00_AQW0CC40kA-gMi8BD2rGUF8WapmMiqLuGfygPDnGm9WrJg&oe=6B185F3E",
+      "status": "ok"
     },
     {
       "id": "web_abc",
@@ -1302,7 +1586,7 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=mLEMiSdhXP0Q7kNvwFuhU6b&_nc_oc=AdptgIYZC1FOgewKJnBN222GdFU28H6Y9f8xXBh4TABOhO5jpsxkagD8BO0k8pBbROc&_nc_zt=24&_nc_ht=scontent-dfw6-1.xx&_nc_ss=7f389&oh=00_AQUw5mgyzGnGXaU_OIrXf4m-Q8nTEyQUYkWvGi9z1nvy6A&oe=6B38F37A",
+      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=mLEMiSdhXP0Q7kNvwGEkPl9&_nc_oc=AdrJiwFVUyoB5mAchtHarw4kkyncIUM3nTqc9AlkFDTcJQ5x7Y_ubA9IjvCC-skaJwI&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_ss=7f389&oh=00_AQVbxuKrvN6yMSz67ZmN2M9CNexj4K4C4mdH4DuJvl3vww&oe=6B39D47A",
       "status": "ok"
     },
     {
@@ -1314,7 +1598,7 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=-ahsmiAJGJcQ7kNvwGpCQA4&_nc_oc=AdpIsEZ3dBfFp--6e6JBkQn-niCzhaEyrLn14XzcpRjOxpNoPdSoneEbPRU9ylX5loM&_nc_zt=24&_nc_ht=scontent-lga3-2.xx&_nc_gid=opg8bzoec8ARS0AvInZinA&_nc_ss=7f389&oh=00_AQUcK8LDjF3G1kl-v1c3H7oUSrBKkWPs7EdN4mqhu4rp8g&oe=6B17444D",
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=O1FzLnUl31kQ7kNvwEClAuZ&_nc_oc=AdodGnVnmqsUD3NRO_9JHRP-OHKcjjcF-32_VaKzPq2-SScljrl6aJsCdXtL8MkrKAc&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=mHn4O_73KkAMjr9XI0G9RA&_nc_ss=7f389&oh=00_AQX2wO992619uZHmvuAkTwTXFtZjmp9O3VZwzPL7BEw6Dw&oe=6B185D8D",
       "status": "ok"
     },
     {
@@ -1326,8 +1610,8 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/445368692_847415944090863_7823262783277165368_n.jpg?stp=dst-jpg_tt6&cstp=mx800x792&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=cGACjIsfY2UQ7kNvwF5n-wB&_nc_oc=AdovyDyQdyRcZRsf5aRKSz4Pl31UqfUONSgajNWWLqX1uyARGGWfPicLDy9Y8oZpwZk&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=xbIIrd_KrW0qzVof_qE0DA&_nc_ss=7f389&oh=00_AQXZuDNUIAL1fb-h0PjmB2SdWW5xXSRce9TchraF7_w-lQ&oe=6B17564C",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_rtp",
@@ -1338,7 +1622,7 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=npVMoKrTjYYQ7kNvwFv_0Fp&_nc_oc=AdoouwK1_0sIt7LK-FSKJTjpwdf4A1zTOD8RfSEtJIafIP2CzD2-fQ_NRN_rkbA7r2Y&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=2loVf9y8queB2Bct4sQL-A&_nc_ss=7f389&oh=00_AQUAoP5JLddSMfkVSCDSjAmr6vu_Vk2qCL-ItA3oobzc5g&oe=6B173885",
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=npVMoKrTjYYQ7kNvwG9fyPI&_nc_oc=Ado3zzYb7nzRPm3hCUcn1ed68GTlCr9p4Ceqtn80FAvY0ilAuHaikuMUda4c4k0C6MA&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=zN7RQmBoa1lH0V0VkJOKQQ&_nc_ss=7f389&oh=00_AQX8S_CuIM-LDQKdndKEbc8ma8kaahmu2yy97KAOkpSsXw&oe=6B1851C5",
       "status": "ok"
     },
     {
@@ -1350,8 +1634,8 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/382593160_702270788601842_957792633703830521_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Vjm31wof29MQ7kNvwHifdl6&_nc_oc=AdqtCUTjQK3iq_zthfJorxZWXRbFN4J2W4sybR7FpUnQwxe4qK88l74K_RM6K5uZzZ0&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=1tws68xgoXVncpX2vfw6Og&_nc_ss=7f389&oh=00_AQVL5fJysqGwynPDPIAMQ9fFaGHKCmeSKCbjFwzjH0quVw&oe=6B1726FA",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_opinion",
@@ -1362,8 +1646,8 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=PfH-OApgXPoQ7kNvwE1aiW_&_nc_oc=Ado_FCqJyYHloLIqNk5uWCqsd57ChXeZPLRx3FC47NfBd5nxHkD07_u32OQWe0icA6Y&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=1QYBXPm2VkKZersmyUPxPw&_nc_ss=7f389&oh=00_AQUAo0xC3fI9zgyePnPjA9HgG9jcVhYs2UJVtRMrro1c_Q&oe=6B1749E6",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_eldeber",
@@ -1374,7 +1658,7 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=9g_X6q_j4_kQ7kNvwHYRuAB&_nc_oc=AdrTiqTEhf9YA73vnsFhy7J82rjQ6xFa1TcxPfXsFAnIQHGA3MkIhCKMqncrUtfldhM&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=7PKIsHYT3EMrUyux59OWQw&_nc_ss=7f389&oh=00_AQVQCeXZ69drNQlnQMzcAwd6HZR8GEEcgzEPLDW6AvBspg&oe=6B1757EF",
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=9g_X6q_j4_kQ7kNvwEoxDKu&_nc_oc=AdqpccSpfKcodGmFB1cE1rtiwhAxMCLgaUJIqAY2fZUevFopJ1ItOKqjj0UrUeW19ZA&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=bL-rRo4kvfw0mQuYek2B-g&_nc_ss=7f389&oh=00_AQWxLsastgW96fxIXhmO8Ctrt6jGGVjXUSK-6KTQQldaYA&oe=6B1838EF",
       "status": "ok"
     },
     {
@@ -1386,8 +1670,8 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/671497781_122231114474544446_2152142393396283238_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=AQr29BQtNP0Q7kNvwE8kt16&_nc_oc=AdrBTQx9ycQV8HX2B98fGpBsLVYifW4bZk68Dk5WeVr8vIy7fNw1AJUROXPmf3-H3iQ&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=tTKUsTO-utVYt4igyGSGww&_nc_ss=7f389&oh=00_AQV8S0nnsZQ2ernwBDkHRQOTG4Bk0QdbiIU7N2GGaLXVTg&oe=6B172341",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_erbol",
@@ -1398,8 +1682,8 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/455193141_907027488130978_7154724612594296265_n.jpg?stp=dst-jpg_tt6&cstp=mx593x593&ctp=s593x593&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=bhMJ06R5EYUQ7kNvwHZ-yI9&_nc_oc=Adq9z-oL7jhJ-DBc0lcji2impEuamtVQJ2LNXz1b40NlQJZmf-JA-oKWuA8H6vZ53s0&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=XRnBn39D1Nrb5_ttTs_Uqw&_nc_ss=7f389&oh=00_AQXSJYiEh1Nf2UOE4jEnKOB-VxbwXiruyy9uGE67rQv46g&oe=6B172C68",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_radio_fides",
@@ -1410,7 +1694,7 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/462177243_947080740783807_138883739190192321_n.jpg?stp=dst-jpg_tt6&cstp=mx851x851&ctp=s720x720&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=2gjRu4rEKToQ7kNvwHsy8OD&_nc_oc=Adq9IqM-yXbwILBC3oWTj1r8mrYBFw3GECUjib-aatZz18texLlvNZ-1emHADqKx0eU&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=S-QIvsO6PyFXP76T4qUdBA&_nc_ss=7f389&oh=00_AQXNadN6CPGxFgtAzYlMeeRJNlJeUDay5BA9NrKNI6xUgA&oe=6B1750C8",
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/462177243_947080740783807_138883739190192321_n.jpg?stp=dst-jpg_tt6&cstp=mx851x851&ctp=s720x720&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=2gjRu4rEKToQ7kNvwEnVC8w&_nc_oc=AdqydvSPHqG9jzQMjmS7HcLLuL8phY6ztu5u8w45yHP6bML-J2psNqXl1lRNPsQ_IDY&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=jY3PDYtY6UULg4cO5KUWPw&_nc_ss=7f389&oh=00_AQUpSMU06j6W0mztJoLNp1wi-gb_kffsg8TI9hOG4u58tg&oe=6B1831C8",
       "status": "ok"
     },
     {
@@ -1422,7 +1706,7 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/902755443_1180396121052196_5761275687725298277_n.avif?stp=dst-jpg_tt6&cstp=mx753x753&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=P8L73rjNW_gQ7kNvwF8BQqw&_nc_oc=Adpzu0HDuX1gK1EZC6xnxeiq5N3_8aCqbe86cQTV3XfxqwZhXYseMkfAHCTpd3W9raQ&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=fpYdvdVPMmIxq74VDmVFzw&_nc_ss=7f389&oh=00_AQWGct3nzmbIbYXg0Qg3_d5oPwNWcZjXSMTajpCXXyyQcA&oe=6B174A7F",
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/902755443_1180396121052196_5761275687725298277_n.avif?stp=dst-jpg_tt6&cstp=mx753x753&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=P8L73rjNW_gQ7kNvwFmHCfA&_nc_oc=AdqifOA4BpMcLhS2OcGS9_D2-ydCPc9m1Du7vPxNETpykjwW-W_rhOen6RYOLe_-8f8&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=IhePTZaYzN9qPTFZZMPPEw&_nc_ss=7f389&oh=00_AQV7YgwO3_KxOK_xzYhM_BJu52M6euAEKhDCP3S7sxpzeA&oe=6B1863BF",
       "status": "ok"
     },
     {
@@ -1434,7 +1718,7 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/608954805_1753269002592699_8721920969112624285_n.jpg?stp=dst-jpg_tt6&cstp=mx891x779&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ZpBhuWhMLoIQ7kNvwHmmE6I&_nc_oc=Adp2iLZAzddaZoKh9xqjakZetPRke56RIe2frR1Rgz4WBL7d2vnmqWxIPGzie6fXces&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=CzR2Ls0bJdezRKdkN4xCLA&_nc_ss=7f389&oh=00_AQUCi_7EYrHIIwqDQbu7kPN7ZdKsPBf1m8UhtMvTWCopFw&oe=6B175337",
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/608954805_1753269002592699_8721920969112624285_n.jpg?stp=dst-jpg_tt6&cstp=mx891x779&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ZpBhuWhMLoIQ7kNvwHwnamA&_nc_oc=AdoYFxqfjvD9znMxQ6WU2jWWa5_N3PY-1jVjTH_-4V_FIs5oJkjjNpr62bmba7WQebQ&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=Wx7hU0Pgia-P0BNwntk1Ag&_nc_ss=7f389&oh=00_AQVSomPlgd0T_dKJgyI7ew-rxRoF86U6jm1hnNL3je9VPQ&oe=6B183437",
       "status": "ok"
     },
     {
@@ -1446,7 +1730,7 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/275106952_7178915782179260_4458913939073249228_n.jpg?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=PY1jhx6VqIQQ7kNvwHbgfTX&_nc_oc=AdoJCP_a9JS12CKhI3y8zr7YnuE70nlTM1Xl6H0uqnt6R2R5cgkDYJ5fBDhbctG_gsk&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=-F8htDq25ZQxkKaDAUi6oA&_nc_ss=7f389&oh=00_AQWmfKuZcvcNGyQM1cjKUYjNj3WPtqEbJZKWqh6c2guf3A&oe=6B1755FD",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/275106952_7178915782179260_4458913939073249228_n.jpg?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=SYTUE7ZjOIMQ7kNvwHMhW7i&_nc_oc=AdrJgP3rzAitOTvddm_zdIwVJ8MZEe2Q2ZG21XX2NuPFPo3uXC6DphARyJrSNnfhraU&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=MN7k9oMBHDtRweml5fqjRQ&_nc_ss=7f389&oh=00_AQW1mDQJnEryMrVEixs00AfCZxaeWsyZlyrY0QSkbqlviw&oe=6B1836FD",
       "status": "ok"
     },
     {
@@ -1458,8 +1742,8 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/339919125_1058763662177679_7324750540752210608_n.jpg?stp=dst-jpg_tt6&cstp=mx839x839&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=-1fQl5XBwZwQ7kNvwHXySqx&_nc_oc=AdqzU1NyrmPpjVXIyGp230kZBzveUWueHGG9Umzh-20FHTHO4tfyVrUQdptTwzAUlMQ&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=HPokvEEDnmxn-bKW59Kg_w&_nc_ss=7f389&oh=00_AQUP1vCur0LC_a1ZgRZ2vJv0LTbISj94009HhfIwh-B_Tg&oe=6B172461",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_abya_yala",
@@ -1470,8 +1754,8 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/871000228_1760278452768967_5369085719919323129_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=p720x720&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=3aP-J3AFhgwQ7kNvwFWBkvS&_nc_oc=Ado9QvmnJzAS5fRFufBlbqvQ8jQNfI_wL0m73TnXhxuiLtMldsK0V02k4fU12aoaiss&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=81SwscH1nMZA5xOwycm04g&_nc_ss=7f389&oh=00_AQX1ht5cXOW9B5B0Mtbs5vlu5DACBWPuebHph9gBcsXTZg&oe=6B172970",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     }
   ]
 }
