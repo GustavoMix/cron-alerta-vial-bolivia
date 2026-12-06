@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:52:17-04:00",
+  "generated_at": "2026-12-05T23:55:52-04:00",
   "sources": [
     {
       "id": "fb_abc",
@@ -10,15 +10,33 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
-      "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
+      "icon_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=WYTKqy21RAwQ7kNvwFlCxj8&_nc_oc=Ado1dcBNKosrqBD886hqhEuQmaquhrifue7OHO56poxduKW8-OW5EPMP6sCvlyyQ6kM&_nc_zt=24&_nc_ht=scontent-atl3-1.xx&_nc_gid=yGS_pey27T7ylytlsniCRw&_nc_ss=7f389&oh=00_AQUzlfqgBtiAwvIl5TS1gNAQEY4jZlN1B_u364THj6WIdg&oe=6B1AB55B",
+      "status": "ok",
+      "raw_items": 2,
+      "alerts": 1,
+      "rejected": 1,
+      "images_detected": 3,
       "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FCarreterasBo%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. VKD-LAF-DHMZ Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
+      "rejected_samples": [
+        {
+          "reason": "relevancia_vial_insuficiente",
+          "relevance_score": 41,
+          "filter_reasons": [
+            "contexto_vial:1",
+            "evento:obras",
+            "via_detectada:1",
+            "terminos_viales:2",
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "obras",
+          "url": "https://www.facebook.com/CarreterasBo/posts/pfbid03kEizkSA9BX7F8CAuzfvJpa7WHohXkjcoHLpPdKhXsFe6QXd7sfkEg9ENgSHW1vpl?__cft__[0]=AZgTX4l7MulwZRoGUXAbkfBWfJMpF1H4edMtA9BR-kH6NY1GUCRMAl2a-cqTU5FiPfrQ6VDHT-M9VRf9KX_CEsQCA4hk3dbykFoYwU827YGxdSk6e5k3o8HPKQE4mj5vCwKDKUe-lFjRniBIdNF_BvWav1mCa5d2IZ01uwb8AHp9dftO6CYoDIWtc-Q&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": false,
+          "has_image": true,
+          "text_preview": "CON MAQUINARIA PESADA Y EQUIPO TÉCNICO, LA ABC ATIENDE EMERGENCIA POR LLUVIAS EN LA CARRETERA SUCRE – RAVELO… Ver más Ricardo Daniel Saravia Gareca"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_transito_nacional",
@@ -29,28 +47,14 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=dS7layXp4dcQ7kNvwEaaBnV&_nc_oc=Adqg-xUmpCgA5untVn_PRoiV4KBeVqFrKgHWfEAv68riikxNIYKks5omgU-IZe7g3Y0&_nc_zt=24&_nc_ht=scontent-lga3-3.xx&_nc_gid=UGEPOm7_ihoWsBZyV2lZ_Q&_nc_ss=7f389&oh=00_AQWmwUtcN3X_LNI41L2yiruT6vVruah-6xvpGDC-c77tsw&oe=6B1A4DAB",
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=dS7layXp4dcQ7kNvwGR9VZ-&_nc_oc=AdqlVdmqaCiEzlYA-qD5ypFqx2XoOMpj95u0atsX8bFUoH-Dkunx3hxTpTg2rmTP0T0&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=A0QwWiZszhHb06W7XAYwGA&_nc_ss=7f389&oh=00_AQUe0WZ_NiJQdEzf45dqk_do38WppVJbTNBmt8XQz-nJlQ&oe=6B1ABE2B",
       "status": "ok",
       "raw_items": 1,
-      "alerts": 0,
-      "rejected": 1,
-      "images_detected": 5,
+      "alerts": 1,
+      "rejected": 0,
+      "images_detected": 6,
       "videos_detected": 0,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 5,
-          "filter_reasons": [
-            "fuente_oficial_facebook"
-          ],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/bolivia.transito/posts/pfbid0ugvhwYfU4Fi8niwHd21VqH8K4vko8t2EjUDWDkorKJwYhbz1s3xjTXbfTVfTw4S8l?__cft__[0]=AZj1u2YXQtCE3HGeNYJ8jZe57zCR8VSQcNxMoZ0md--u0ReIo2Qs1KVLZEM-FwTuqXYwhU4tVztrx7B0L9Cwo_TDIszaiKO1mFhYi5EieyFe3Wzhm1LVMV9qDvYS6oD4qxS82K6G-m4Z7w2esLzhscZvROENADrKKBIYQ7cLp0lS9v7vpYHfPqcsvaY&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": false,
-          "has_image": true,
-          "text_preview": "PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 ​Es… Ver más PLAN INTEGRAL DE SEGURIDAD INTERNA \"POTOSÍ SEGURO\" — FERIA INTERINSTITUCIONAL 2026 ​Es… Ver más"
-        }
-      ],
+      "rejected_samples": [],
       "error": null
     },
     {
@@ -70,7 +74,7 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F100064953363078%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. RRZ-RLD-SILZ Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
+      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F100064953363078%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. PBD-NQU-PEAZ Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
     },
     {
       "id": "fb_municipio_lapaz",
@@ -89,7 +93,7 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FMunicipioLaPaz%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. YRP-DWJ-KVCV Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
+      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FMunicipioLaPaz%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. RIZ-OAE-QHCW Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
     },
     {
       "id": "fb_amun_lapaz",
@@ -100,14 +104,28 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/845506952_1548647057282865_4991712260108151286_n.jpg?stp=dst-jpg_tt6&cstp=mx2001x2048&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=4tYdRY9RhyIQ7kNvwHrIsJh&_nc_oc=Adq_fITSuEgO-uLevWivAGZcN2FldSK2vN9GmZ41pMTrAioC3jSt-hUFEgHgNmZSC_Q&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=8ojT9IwDAeIkBBc52cs9Ng&_nc_ss=7f389&oh=00_AQVr5blVdl9TX_U0eX9dxiPOaDDOwHgfVKFDMtYGpQYrlg&oe=6B1A5940",
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/845506952_1548647057282865_4991712260108151286_n.jpg?stp=dst-jpg_tt6&cstp=mx2001x2048&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ZxlUMY6CrewQ7kNvwH-z5Ww&_nc_oc=AdpAZAcNxMKoLgd8VuyHxh1PcHVLVII0ANLrAnFWZNm_DCDxuUxHODiRl7I1QJ6sHdI&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=Toa91Utc8Ch9gguYi8ZF4w&_nc_ss=7f389&oh=00_AQXBvYa-s-A4OdA52PNrHaIKGMLAv7NEzD8FrLIL58oxDA&oe=6B1AC9C0",
       "status": "ok",
       "raw_items": 1,
-      "alerts": 1,
-      "rejected": 0,
+      "alerts": 0,
+      "rejected": 1,
       "images_detected": 2,
       "videos_detected": 0,
-      "rejected_samples": [],
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 5,
+          "filter_reasons": [
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/AMUNLaPaz/posts/pfbid02Jp8rAWZfN6Zsx2NmNqdHLKniLpeHNUkDqs4arR7JjLamW3Q3YcDXMoAFApisAVsrl?__cft__[0]=AZiRcbhNYUmGjsWXYAbF9yQjlJiwc89U72o8mnCkJXYVfIFwrKCfWE5tofLW9DHeuKQv8WfX5KYAqLOnJf4qrlZQOftGJ6e3TCyO39oe0K3OW-B7LRnN4geTdvdjL8MYCvqxNkavwUGvNW1MrUar3wyjx4k8XyX8rAKo0oyhu5-0TpbaQr1xFBv6ZZQ&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": false,
+          "has_image": true,
+          "text_preview": "📰 #NotaDePrensa | Más de 140 participantes corrieron en Villa Fátima durante la carrera pedestre “Corre Periférica 2K” El Gobierno Autónomo Municipal de La Paz, en coordinación con la Subalcaldía... 📰 #NotaDePrensa | Más de 140 participantes corrieron en Villa Fátima durante la carrera pedestre “Corre Periférica 2K” El Gobierno Autónomo Municipal de... #NotaDePrensa | Más de 140 participantes corrieron en Villa Fátima durante la carrera pedestre “Corre Periférica 2K” El Gobierno Autónomo Municipal de La Paz, en coo"
+        }
+      ],
       "error": null
     },
     {
@@ -119,15 +137,15 @@
       "tier": 1,
       "region": "La Paz",
       "city": null,
-      "icon_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-1/768347805_1502232895265442_2186557397682008895_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=5FDwh_efoywQ7kNvwG1mtMS&_nc_oc=AdoBA3UmWAtqrBUjmWRC3NMB_naW7iHyNNq9nLAMZR09OicEOsMVac44uBl54XL8dBo&_nc_zt=24&_nc_ht=scontent-dfw6-2.xx&_nc_gid=0ba3YxzPA8QQHZUtcpE6vQ&_nc_ss=7f389&oh=00_AQVVLPEulBq1-lp08cMHqqLYbXbqUJlQSUtiTMsvKxknxA&oe=6B1A5238",
-      "status": "ok",
-      "raw_items": 1,
-      "alerts": 1,
+      "icon_url": null,
+      "status": "error",
+      "raw_items": 0,
+      "alerts": 0,
       "rejected": 0,
-      "images_detected": 6,
+      "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": null
+      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
     },
     {
       "id": "fb_alcaldia_el_alto",
@@ -138,7 +156,7 @@
       "tier": 1,
       "region": "La Paz",
       "city": "El Alto",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=0Qx_FmCnoXQQ7kNvwF3npxL&_nc_oc=AdqqZUaci7HZXhBpOOFS7Xus_QJcQffPRPZiIqDIoH6_azJhkAKePNcriEOq4bqVJLY&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=gJw9ckGo7DwupOLXBv4R9g&_nc_ss=7f389&oh=00_AQUClEGlopqll0-Xtl_lIsj3yX_scHDO65Nwt5BVfDXbdg&oe=6B1A65C0",
+      "icon_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=0Qx_FmCnoXQQ7kNvwEV3MAs&_nc_oc=AdpXTkUoXTtzAacCaEC3MmIeJViPALkg-7zLD4xuD4U9GZmutzqafUVASTS7ynpNzGs&_nc_zt=24&_nc_ht=scontent-lga3-3.xx&_nc_gid=t-5a9YMrBXzfLUyLIKrgPA&_nc_ss=7f389&oh=00_AQVhSpLyHDvbOD7YSoHv21xZ7joVAsJ1tW2_nlPl7xNQgQ&oe=6B1A9E00",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
@@ -153,11 +171,11 @@
             "fuente_oficial_facebook"
           ],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/reel/3582598975236524/?__cft__[0]=AZgpOvyOE9PSmDnaX7wnZSdoQCUH7klLFOMY9j0iXhoZm3R-iCHh7gb21wLwx4jSi_TLuUpdYiaTHeqmFjF6nYJXD-0tGFQK4Le00xe2Qol68-sZxwZ1hLwmQEP_gIeHxEQnq80uJ7dONbf1jlemc9FRCkLhOKdKPj7HJ6yXH2QsYI5kYs32os3LIzaucKIlzC4D&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/reel/2130237377865300/?__cft__[0]=AZj1ulk6j0z9YMdsG9dqLI-yaziKy4ecacVePG6fqWeY9yhLjA69-g7XE2U6_501pgs7xWgkmnpz5w8hkJk5HoAJq7_33mkqd9gBYZFF9GGVjIuftrpRXxORK1hVof2UwIDDtvk6JWAAC8oQ52-NWaZlT1C2cKnOjE6mDLIFexHPHxoqXTiYGWw_Ggzb_A-Z3AIL&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": true,
           "has_image": true,
-          "text_preview": "💚🧹 ¡14 distritos unidos por un mismo propósito: un El Alto limpio y hermoso! Gracias a nuestras subalcaldías, autoridades, servidores públicos y vecinos que se sumaron a esta gran jornada de... 💚🧹 ¡14 distritos unidos por un mismo propósito: un El Alto limpio y hermoso! Gracias a nuestras subalcaldías, autoridades, servidores públicos y vecinos..."
+          "text_preview": "🎭✨ ¡La alegría y la solidaridad continúan! Hoy se vivió la última jornada de funciones de HUTA TERAPIA CHOW, un espectáculo lleno de talento, humor y diversión que nos invita a compartir sonrisas.... 🎭✨ ¡La alegría y la solidaridad continúan! Hoy se vivió la última jornada de funciones de HUTA TERAPIA CHOW, un espectáculo lleno de talento, humor y..."
         }
       ],
       "error": null
@@ -179,7 +197,7 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgamcochabamba%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. OSA-AMV-HKHT Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
+      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgamcochabamba%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. DWD-RGT-DDHC Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
     },
     {
       "id": "fb_gob_cbba",
@@ -190,15 +208,52 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": null,
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/279669759_364273245744401_480300021015194641_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=fZpyW-VnFIIQ7kNvwF6ZXCf&_nc_oc=AdphqpSu1kDHmoSrqMpBV1q8VFkxosWBsp2IMubapE01iIqZsxa_A0KImdGdqw_KgZk&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=TBYq_2ZjpmM-MxtOYFfddw&_nc_ss=7f389&oh=00_AQWLoIcRHM11F8RZTp1-gnpRRTx7zbPJeFeK2bq-yTsEPg&oe=6B1ABCD7",
+      "status": "ok",
+      "raw_items": 2,
       "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
+      "rejected": 2,
+      "images_detected": 7,
       "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FGobernacionDeCochabamba%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. BIJ-WBU-LSXH Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
+      "rejected_samples": [
+        {
+          "reason": "posible_falso_positivo_no_vial",
+          "relevance_score": 15,
+          "filter_reasons": [
+            "anti_falso_positivo:1",
+            "contexto_vial:5",
+            "via_detectada:2",
+            "sector_detectado:4",
+            "terminos_viales:6",
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/GobernacionDeCochabamba/posts/pfbid0gX13neerGi1TSsyo5DXWrERV5B1pg4nYePbwNa5eqPaHiUTZECx23EBAwD3GPon4l?__cft__[0]=AZh2J_rHLAwTyZTL0TemnkktxhDhsFRcSzxeW1tQtZnk1TedVtA9hYE2-gUeA0Gow1GlrcuvMs2wvuWfKfMolQBnHc_C33JL8Xvx4K-1tQ6l2HUd4zNRWGKMR4AnHfAUZ8UR_HKCSXYFq1P5oF5XzhevHienXMASsJnUSY8iAwzRQ7wtDuBIIISgax0&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": false,
+          "has_image": true,
+          "text_preview": "El gobernador Leonardo Loza en su visita a la comunidad Sequerrancho, en el municipio de Cocapata, inauguró la construcción de un tanque de agua, que garantiza el acceso permanente al líquido... El gobernador Leonardo Loza en su visita a la comunidad Sequerrancho, en el municipio de Cocapata, inauguró la construcción de un tanque de agua, que... El gobernador Leonardo Loza en su visita a la comunidad Sequerrancho, en el municipio de Cocapata, inauguró la construcción de un tanque de agua, que garantiza el acceso pe"
+        },
+        {
+          "reason": "posible_falso_positivo_no_vial",
+          "relevance_score": 15,
+          "filter_reasons": [
+            "anti_falso_positivo:1",
+            "contexto_vial:5",
+            "via_detectada:2",
+            "sector_detectado:4",
+            "terminos_viales:6",
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/GobernacionDeCochabamba/posts/pfbid0gX13neerGi1TSsyo5DXWrERV5B1pg4nYePbwNa5eqPaHiUTZECx23EBAwD3GPon4l?comment_id=1154523350557454&__cft__[0]=AZh2J_rHLAwTyZTL0TemnkktxhDhsFRcSzxeW1tQtZnk1TedVtA9hYE2-gUeA0Gow1GlrcuvMs2wvuWfKfMolQBnHc_C33JL8Xvx4K-1tQ6l2HUd4zNRWGKMR4AnHfAUZ8UR_HKCSXYFq1P5oF5XzhevHienXMASsJnUSY8iAwzRQ7wtDuBIIISgax0&__tn__=R-R",
+          "published_at": null,
+          "has_video": false,
+          "has_image": true,
+          "text_preview": "El gobernador Leonardo Loza en su visita a la comunidad Sequerrancho, en el municipio de Cocapata, inauguró la construcción de un tanque de agua, que... El gobernador Leonardo Loza en su visita a la comunidad Sequerrancho, en el municipio de Cocapata, inauguró la construcción de un tanque de agua, que garantiza el acceso permanente al líquido elemento para consumo y riego mejorando las condiciones de vida en el lugar. La primera autoridad del departamento, llegó hasta la comunidad para conocer y escuchar los requer"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_transito_cbba",
@@ -217,7 +272,7 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F100081290618129%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. QOJ-SXP-KQME Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
+      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F100081290618129%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. OLC-RJZ-BRKY Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
     },
     {
       "id": "fb_policia_cbba",
@@ -228,15 +283,15 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
-      "alerts": 0,
+      "icon_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-1/634249713_1481918636648424_7729020261847016394_n.jpg?stp=dst-jpg_tt6&cstp=mx1264x1264&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ZWCunNbb4LEQ7kNvwHTgalS&_nc_oc=AdpBm3iYSUOBpAz_jvms_ge7A_yCB31pRFniUU4_AJ209B0bhHF_tFJLf-I4mcde7nU&_nc_zt=24&_nc_ht=scontent-dfw6-2.xx&_nc_gid=-4S0AVXnahkfaNztM-pi_Q&_nc_ss=7f389&oh=00_AQWxAqvyN8u3RL_E4JZHmJjBhBT5bb5mxuuD9nXan1d-Vw&oe=6B1AA5C5",
+      "status": "ok",
+      "raw_items": 1,
+      "alerts": 1,
       "rejected": 0,
-      "images_detected": 0,
+      "images_detected": 6,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
+      "error": null
     },
     {
       "id": "fb_terminal_cbba",
@@ -255,46 +310,12 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F61550249115565%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. MWB-PZM-XCDS Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
+      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F61550249115565%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. RJP-CIE-WXWZ Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
     },
     {
       "id": "fb_gamscs",
       "name": "Gobierno Autónomo Municipal de Santa Cruz de la Sierra",
       "url": "https://www.facebook.com/gamscs/",
-      "type": "facebook_public",
-      "source_class": "facebook_official",
-      "tier": 1,
-      "region": "Santa Cruz",
-      "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=r3SjU251SXQQ7kNvwGRE1dp&_nc_oc=AdoHy7KyrF2DZ8OT-oHSnnuatIXIKmTJXDhcvBcQMcGKUMMhIJ34oUPl_xqVbup-v1U&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=Qc66uX17fZhBM8DOvabQmQ&_nc_ss=7f389&oh=00_AQVTuX3H5JtvFYK_xyPW6sOuDkg7WZw6meWg7P1164rtEg&oe=6B1A7C57",
-      "status": "ok",
-      "raw_items": 1,
-      "alerts": 0,
-      "rejected": 1,
-      "images_detected": 1,
-      "videos_detected": 1,
-      "rejected_samples": [
-        {
-          "reason": "relevancia_vial_insuficiente",
-          "relevance_score": 17,
-          "filter_reasons": [
-            "evento:semaforo",
-            "fuente_oficial_facebook"
-          ],
-          "detected_event": "semaforo",
-          "url": "https://www.facebook.com/reel/1192456116628234/?__cft__[0]=AZgo8AVMNw6UqdQcUqYGXiDj84TFODXkdIDT1BNTxXm51ks7RWzFwmPLt4LMA31k3uf_FwO3gsbTCu-XRVVTFrGA4ae6qsrN0GC1AUp8oYF-5Rxv9CQEW7Z02rVFom6DJN6NAqtjdX9sGNbjptOl4x9vX3AaMKSVYM2kSckoxjCMTYiKtSQYV4yFDfDpFKynoKvv&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": true,
-          "has_image": true,
-          "text_preview": "¡La ciudad no puede quedarse a oscuras por culpa de unos cuantos! El robo de cables del alumbrado público y semáforos afecta a todos los vecinos. Cuidemos lo que es de todos y denunciemos estos... ¡La ciudad no puede quedarse a oscuras por culpa de unos cuantos! El robo de cables del alumbrado público y semáforos afecta a todos los vecinos...."
-        }
-      ],
-      "error": null
-    },
-    {
-      "id": "fb_transito_scz",
-      "name": "Secretaría Municipal de Tránsito y Transporte",
-      "url": "https://www.facebook.com/SecretariaMunicipalDeTransitoyTransporte/",
       "type": "facebook_public",
       "source_class": "facebook_official",
       "tier": 1,
@@ -311,6 +332,40 @@
       "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
     },
     {
+      "id": "fb_transito_scz",
+      "name": "Secretaría Municipal de Tránsito y Transporte",
+      "url": "https://www.facebook.com/SecretariaMunicipalDeTransitoyTransporte/",
+      "type": "facebook_public",
+      "source_class": "facebook_official",
+      "tier": 1,
+      "region": "Santa Cruz",
+      "city": "Santa Cruz de la Sierra",
+      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/696497519_1292090033039124_5001391766428296422_n.jpg?stp=dst-jpg_tt6&cstp=mx1313x1313&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=QoDafyWANi8Q7kNvwEB7JRA&_nc_oc=Adom1R8csvAkKQRr6Eeh6AtWb3zxSDfG1JUko7Qd4IR7ixxp8Ofm8mkyi2l6ejznKW8&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=5fq8_8w4EsbghMoexUxEOQ&_nc_ss=7f389&oh=00_AQVD02ypHHTM8kJeJ1JI92KwRC1pMPplgy1Eg1Wmg1owyQ&oe=6B1AA811",
+      "status": "ok",
+      "raw_items": 1,
+      "alerts": 0,
+      "rejected": 1,
+      "images_detected": 1,
+      "videos_detected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 10,
+          "filter_reasons": [
+            "contexto_vial:1",
+            "fuente_oficial_facebook"
+          ],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/reel/1143242151677138/?__cft__[0]=AZi_0uFoXGSUBuEsOG7IZgFACKRwXMpZyixGcNObuC0O8t7xtuIAJWD_GHDti48pRrDFl2HZ2gVP3SYepnp0JTPepieHH2FuyhwxXFyf-FyXiISMa-2nEm69o5euGA8BCOLxZa7iUafCxgOyHCB7tH_snUTsrvoYS0qcKM-3VwSj1qP3DrT1EcE9aDoneqOcDjEr&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "¡Unidos por una Santa Cruz más ordenada! Junto a la DGDDUC, la Policía Boliviana y la Subalcaldía del DM-3, realizamos trabajos de control y liberación de vías.… Ver más ¡Unidos por una Santa Cruz más ordenada! Junto a la DGDDUC, la Policía Boliviana y la Subalcaldía del DM-3, realizamos trabajos de control y liberación de vías.… Ver más Tenemos problemas para reproducir este video. Más información"
+        }
+      ],
+      "error": null
+    },
+    {
       "id": "fb_gob_scz",
       "name": "Gobernación de Santa Cruz",
       "url": "https://www.facebook.com/GobSantaCruz/",
@@ -319,29 +374,15 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": null,
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=4JhoFhYOlIIQ7kNvwHMFvU1&_nc_oc=Ado-E4b_VaBPXgLQMeat6y7beV18sOyLDCFxzqz_xJbaEZrybY1D_Oi4XrHHyd12l9M&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=G58KGBTOh2W02eE1x3Umhg&_nc_ss=7f389&oh=00_AQWX8LKRaDka6f6cD4aTiJAeEO64wpaYTxPzujtd608TRw&oe=6B1A597E",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "error",
+      "raw_items": 0,
       "alerts": 0,
-      "rejected": 1,
-      "images_detected": 5,
+      "rejected": 0,
+      "images_detected": 0,
       "videos_detected": 0,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 5,
-          "filter_reasons": [
-            "fuente_oficial_facebook"
-          ],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/DespachoPrimeraDamaSCZ/posts/pfbid0QgYZqSyLXPQ57TnU2knN6Gitz1rfvAWJVw4oCDWKLnh5B413Sxj2uh2Mx3ycJMPxl?__cft__[0]=AZg4iuqeMH1371RabfP7rq2QTHp2t4I_W06_KYBuT3YjiM87hb_zeTB70SmIgWZEg0yU2dgXwfBwGcc4YSyECNIo84N5fO9cWTBbSlyXDXDKA_uQkoduAsFNTifkV8Qc9dBf8s-tiKlOYEaSa5c9LjPgcdKrfO5FZlk-91-y7orjOPjuE2c-7l_YZD4&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": false,
-          "has_image": true,
-          "text_preview": "Inicia sesión en Facebook para empezar a compartir y conectarte con tus amigos, tus familiares y las personas que conoces."
-        }
-      ],
-      "error": null
+      "rejected_samples": [],
+      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
     },
     {
       "id": "web_abc",
@@ -446,7 +487,7 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "sin respuesta tras 2 intentos (54s en total, timeouts de 18s y 36s) — no parece ser lentitud puntual, el sitio no contesta dentro de ese margen"
+      "error": "sin respuesta tras 2 intentos (55s en total, timeouts de 18s y 36s) — no parece ser lentitud puntual, el sitio no contesta dentro de ese margen"
     },
     {
       "id": "web_amun",
@@ -551,15 +592,27 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
-      "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=dfllps3ahGkQ7kNvwFiUdUi&_nc_oc=AdoIDAjgi0rZmF14vdczXyuoF6FnsZfmCB1eIWBgvxeT9nbONpo0vmVaipm_9mJ8H8s&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_ss=7f389&oh=00_AQUKsrpR4JSob-tf_9d5U9C9va-xm49Ss1chyU_zvtKUDg&oe=6B3C3F3A",
+      "status": "ok",
+      "raw_items": 3,
+      "alerts": 2,
+      "rejected": 1,
+      "images_detected": 3,
       "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 0,
+          "filter_reasons": [],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/RedUnotv/posts/pfbid02bSu3rstiaiGxDYBUPhUM6iy4iHk96Kvs6YHw3p5TFnPuzXcowcPYKwRGsPcJHtBsl?comment_id=1483757047200759&reply_comment_id=1708201190983985&__cft__[0]=AZjUJjlJhk4smST0oKbeohOOe8tWMc7lgJ9J8ly3ScEX9-cJBDJIU82DUQXypXavJ4MCf7MLTLbfMhDSL38WbaNz4SH2xqfhPSsPHFBN0ikuFFPeqsxYWczdkxTVHLoRcKnNZWnpCz2ZiKso0gSlDKxYOBkowqIo9bd4dgmLPnoWondi089i3DZe8gU&__tn__=R-R",
+          "published_at": null,
+          "has_video": false,
+          "has_image": false,
+          "text_preview": "Agustin Ro ojalá algún no te pase y estés en esa circunstancias Gonsalo Centeno Galves"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_unitel",
@@ -570,30 +623,28 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=O1FzLnUl31kQ7kNvwGfZfQr&_nc_oc=Adpf5vVU7vkYnQudSnXMxNtPswJvtq_WSCQ49iIVcQuSFbY1ZKjOkZzdN-VpZWzxM_c&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&_nc_gid=cVSL6vSJ0lwu6ti7Ia0rCg&_nc_ss=7f389&oh=00_AQXbjpf2BVHL00kuYAaqvq_KQHHTIeQ34tqtZPh6CnpD6g&oe=6B1A57CD",
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=O1FzLnUl31kQ7kNvwFn9nyF&_nc_oc=AdqxyouxocsTwGa1RFon6AGDSpVyf9_gpuiv3BIndGgiTDGVE1lgXomhQAlUSXsi3rk&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=wc3a1m9FiYZqgfGfrahlIw&_nc_ss=7f389&oh=00_AQV9cQIPMUQd45ByC8TN897BrtgBPyclb7AdBi00BRa92A&oe=6B1AC84D",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
       "rejected": 1,
-      "images_detected": 2,
+      "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [
         {
           "reason": "relevancia_vial_insuficiente",
-          "relevance_score": 50,
+          "relevance_score": 40,
           "filter_reasons": [
-            "contexto_vial:1",
             "evento:bloqueo",
-            "via_detectada:1",
-            "terminos_viales:4",
-            "accion_social:1"
+            "sector_detectado:1",
+            "terminos_viales:3"
           ],
           "detected_event": "bloqueo",
-          "url": "https://www.facebook.com/unitelbolivia/posts/pfbid02tRD3eHgL8pEhcCkoDZ1MJxG76cimouaQ4B2ec9E2vUcvbkyxZp9PwwE8ttwLLDiMl?__cft__[0]=AZjZWx63pLM3Ta747xe9mcEpvL39ZDsVihOlduqOe7oTZvZBuweUptDopy1tqbomT8mUWl28WmltHcXTlKxQ4dqY15R0PVHcQiNuU3lATXdfO-fk3vmlMadCYzPOhWxoIG6pA_n28j-f8OiZ6GtlIXsD-_i9BetFerG42n2-dUeksMUEdts05EpbZrc&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/unitelbolivia/posts/pfbid02pNBsr9VLHUXLgTTeZpwpSXK9rhoMXCH2rJPRxfa7o5w6dK8HfMs8EzvKxECCiNu4l?__cft__[0]=AZjcfIHgVJ3xNLciKzWEAkVOCiItes4okI7JDig4x8wMZ8G0vVWjrhl8jXh3FQWN8xE__XQcwciMGayWQ8L0BBFneokw1nqbD7UVjRK9XXXvPgtanhluUK46vxzyysRYuebspVm4EzLxV1kZzcpS3edElb7ij2NwtPnruA7yuWzhc2eBD5uS&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": false,
-          "has_image": true,
-          "text_preview": "📲 Info completa en los comentarios ⬇️ Info completa en los comentarios https://unitel.bo/.../evistas-piden-que-se-respete-el... Que devuelva el dinero Ajá de la misma manera que ellos respetaron cuando andaban creyéndose eternos Claro que puede defenderse, pero no hay domiciliara para semejante ficha. Y que devuelva todo lo robado CLARO PUES SE LO LLEVAN AL CECOT Q se respete así como ellos respetaban Piden respeto Cuando a ellos les queda grande esa palabra Que pague por todo el daño que ISO Debido proceso de una "
+          "has_image": false,
+          "text_preview": "🚨 Explosión en la zona norte de Santa Cruz: Mujer tiene quemaduras en el 90% de su cuerpo, según reporte⬇ Explosión en la zona norte de Santa Cruz: Mujer tiene quemaduras en el 90% de su cuerpo, según reporte https://unitel.bo/.../explosion-en-la-zona-norte-de-santa... Andre Rafful Marita Rene Escalante Terceros Marita Rene Escalante Terceros amogaaaa estamos destrozadas en casa de no creer Bloqueos y diésel inestable elevan costos de producción y reducen la capacidad de siembra, alertan productores https://unitel."
         }
       ],
       "error": null
@@ -607,15 +658,38 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/445368692_847415944090863_7823262783277165368_n.jpg?stp=dst-jpg_tt6&cstp=mx800x792&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=b4laNc_McIwQ7kNvwGgHYRs&_nc_oc=AdqtGDaPjnWt6YGHDsM80OPjjWuxFXjo_EFm161V068Q_RrgKe46hppCDq3fSrLxJGg&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=bczdK61qPtoG_a24zHvJsw&_nc_ss=7f389&oh=00_AQX1WGp5PeTUVwvirJPAmMqwqnEotJMj8REr4hm0VrEmmg&oe=6B1AA20C",
+      "status": "ok",
+      "raw_items": 3,
       "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
-      "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
+      "rejected": 3,
+      "images_detected": 2,
+      "videos_detected": 3,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 0,
+          "filter_reasons": [],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/reel/1190255796860761/?__cft__[0]=AZi_ZZ42Ng4Fq1j0UmRUHYieMCZ1CBoFxyur9wcVLxlEvmMqF18d2ComyQeQUyUbsmQzrblTe8pLixRp3bAH6eEbsRolrtGeUd8sHyNDKKYeElR81rXKsbiSqUBO7nQbJjo4JTEnPMcf7RxNze9gKhdMjp0ViMGApIDbiYkofyj835MixU_4ZZVIEb5wm9iBXhwI&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "💚 ¡Oruro florece! Así luce uno de sus atractivos naturales tras las lluvias Las recientes lluvias en algunas regiones del departamento de #Oruro devolvieron vida y color a sus paisajes naturales.... 💚 ¡Oruro florece! Así luce uno de sus atractivos naturales tras las lluvias Las recientes lluvias en algunas regiones del departamento de #Oruro..."
+        },
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 0,
+          "filter_reasons": [],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/reel/1190255796860761/?comment_id=1510777444279834&__cft__[0]=AZi_ZZ42Ng4Fq1j0UmRUHYieMCZ1CBoFxyur9wcVLxlEvmMqF18d2ComyQeQUyUbsmQzrblTe8pLixRp3bAH6eEbsRolrtGeUd8sHyNDKKYeElR81rXKsbiSqUBO7nQbJjo4JTEnPMcf7RxNze9gKhdMjp0ViMGApIDbiYkofyj835MixU_4ZZVIEb5wm9iBXhwI&__tn__=R-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "💚 ¡Oruro florece! Así luce uno de sus atractivos naturales tras las lluvias Las recientes lluvias en algunas regiones del departamento de #Oruro devolvieron vida y color a sus paisajes naturales.... 💚 ¡Oruro florece! Así luce uno de sus atractivos naturales tras las lluvias Las recientes lluvias en algunas regiones del departamento de #Oruro..."
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_rtp",
@@ -626,24 +700,35 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=npVMoKrTjYYQ7kNvwF_bol2&_nc_oc=AdoS4tTrN8xkrJjVXN2A9VgcURhGLqG-a4yPbQuEI2EYlirCQDM33INuVL3IiQfV8Bk&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=RT_meFYj8AOasfzAaeJ62Q&_nc_ss=7f389&oh=00_AQWWsEIqrmyB56twH9Z05CkSURRVQPQ3jh27gFznR75QiA&oe=6B1A4C05",
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=k3KuLGE1hzoQ7kNvwGswzkX&_nc_oc=Adq2O_xL1aDUczLV0F_vM9k_OXYDCNwg7D-DvzAvkxH50D8zMaHyjvJbiz0Z0Vl264o&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=vxgJtfZRc02gzSaEcHuhuw&_nc_ss=7f389&oh=00_AQUMaKGHiY6n4sX_8HiXnY_flYB9lDAUVtJcFIPrPzbrGg&oe=6B1ABC85",
       "status": "ok",
-      "raw_items": 1,
+      "raw_items": 2,
       "alerts": 0,
-      "rejected": 1,
-      "images_detected": 1,
-      "videos_detected": 0,
+      "rejected": 2,
+      "images_detected": 2,
+      "videos_detected": 2,
       "rejected_samples": [
         {
           "reason": "sin_senal_vial_en_el_texto",
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/rtpbolivia/posts/pfbid0rMWrzd2bv7nq2rKFuCWEKruaH3NH2YWykf9fVM8GidvtrWPik6GoLPam39Cx44Jil?__cft__[0]=AZjdC8UBhk03VsuRnzvIc0cZAALKHm710YAyePA2LBjIzWDMsNuBIrwRhV6qkhIitddJ518tpkoDZuZHV5j0hca_OPP6V8wQsdKzw6AgmR1wjS8DyaM0N3mMzIpL7uUinHj6XAjMdgQ67V-an4hjiJQvEjfCoHA97df_7aAqH3DRx2zDYY9SQLQxwGI&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/rtpbolivia/videos/1505308961518099/?__cft__[0]=AZiI5risXw8Cl935fDd5IsSD5oXbc5Km35KtgcA42I-wN4O3TcP7cYFM83v5thqzGb9YQ659eO46-wHGtTO2EG8lwxu0VH2E5WHdsAY4y11YrsPohnpVyASyo3xP8lVIhMlIGh0B0ABH74OUlNLJJ6SWl-kwtsxgZaEizTuofr-mDz8j3_pBeXfVchuW_dRO2k4&__tn__=%2CO%2CP-R",
           "published_at": null,
-          "has_video": false,
+          "has_video": true,
           "has_image": true,
-          "text_preview": "#RTPInforma Lula confirma asistencia de Paz a su posesión … Ver más #RTPInforma Lula confirma asistencia de Paz a su posesión … Ver más"
+          "text_preview": "🟣🎶 Los Hijos de Cecilia: talento boliviano que se escucha y se siente Un espacio donde nuestras voces brillan 🇧🇴✨ Cada semana celebramos a los artistas que hacen vibrar Bolivia con su música y su... 🟣🎶 Los Hijos de Cecilia: talento boliviano que se escucha y se siente Un espacio donde nuestras voces brillan 🇧🇴✨ Cada semana celebramos a los artistas... Los Hijos de Cecilia: talento boliviano que se escucha y se siente U… Datos por favor Jefazos, pongan los datos por favor: Xavier Pino de Los Tuberculosos en Los Hijo"
+        },
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 0,
+          "filter_reasons": [],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/rtpbolivia/videos/1505308961518099/?comment_id=1553063229986793&__cft__[0]=AZiI5risXw8Cl935fDd5IsSD5oXbc5Km35KtgcA42I-wN4O3TcP7cYFM83v5thqzGb9YQ659eO46-wHGtTO2EG8lwxu0VH2E5WHdsAY4y11YrsPohnpVyASyo3xP8lVIhMlIGh0B0ABH74OUlNLJJ6SWl-kwtsxgZaEizTuofr-mDz8j3_pBeXfVchuW_dRO2k4&__tn__=R-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "🟣🎶 Los Hijos de Cecilia: talento boliviano que se escucha y se siente Un espacio donde nuestras voces brillan 🇧🇴✨ Cada semana celebramos a los artistas que hacen vibrar Bolivia con su música y su... 🟣🎶 Los Hijos de Cecilia: talento boliviano que se escucha y se siente Un espacio donde nuestras voces brillan 🇧🇴✨ Cada semana celebramos a los artistas... Los Hijos de Cecilia: talento boliviano que se escucha y se siente U… Datos por favor Jefazos, pongan los datos por favor: Xavier Pino de Los Tuberculosos en Los Hijo"
         }
       ],
       "error": null
@@ -657,14 +742,26 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/382593160_702270788601842_957792633703830521_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ThsQgMXxNWoQ7kNvwE1CjTx&_nc_oc=Adq80hNmCPI1qYcejonbpE-hC_Cn_gL6KD5XvKEVLm51nYLpZ5XNwmdXPRJtZm9hceM&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=K4OMVdsJpMVYzwRu8MBThw&_nc_ss=7f389&oh=00_AQViIM80kh4kgPWJQOlOArH2Hg7RLPuO1OvDni7qUu8Okg&oe=6B1A72BA",
+      "icon_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-1/382593160_702270788601842_957792633703830521_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ThsQgMXxNWoQ7kNvwErjq3D&_nc_oc=Ado0HTqim-eUXhnMT_u51-n440EJ0XQqc1wpsR3JSt289UebB0aJqnK07NSuxg8lSiU&_nc_zt=24&_nc_ht=scontent-atl3-2.xx&_nc_gid=PyDPO2EmjACxPtgnyrWhHA&_nc_ss=7f389&oh=00_AQUq7V7eDDS5Y7IXVzc7SJFA8RG3vgOon3G67-QpQlcVFA&oe=6B1AAAFA",
       "status": "ok",
       "raw_items": 1,
-      "alerts": 1,
-      "rejected": 0,
-      "images_detected": 2,
-      "videos_detected": 0,
-      "rejected_samples": [],
+      "alerts": 0,
+      "rejected": 1,
+      "images_detected": 1,
+      "videos_detected": 1,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 0,
+          "filter_reasons": [],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/reel/1171071048792212/?__cft__[0]=AZiPW8oOVWBQWxtVFwGK4WqC7QC5-nv-hgh2qi_qA4uv4fu5YyqbbbLshLG4QPt35GB77ZDj7Wub9zWBOjM3MuxzSXZZQg-vgnNEsbAYB1B__jy0ViNmLPk9mP7wUxgvMiJJC0sjBrGEKqQv-eHgq9dpGNve6Wfm-Mdjv32aEWZzzfw7auH_KCvi0aMJ_PspoELG&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "🔵#GrupoFides | #ANF #Seguridad El excomandante del Ejército, Juan José Zúñiga, reapareció tras ser condenado a 15 años de cárcel por la asonada militar de junio de 2024. Dijo que intereses políticos... 🔵#GrupoFides | #ANF #Seguridad El excomandante del Ejército, Juan José Zúñiga, reapareció tras ser condenado a 15 años de cárcel por la asonada militar..."
+        }
+      ],
       "error": null
     },
     {
@@ -676,26 +773,14 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=DUmDdIa2_bEQ7kNvwEcf-1j&_nc_oc=Adq-WF7ZyXUbhcWfspRxQ45CMnpEUcQSqzy4udO27UYWSlfuSMC7Rv92OLjU-ciawEA&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=sUtNw2rCbTAMInsGtunnag&_nc_ss=7f389&oh=00_AQWy0rfeq0AGCeSftxr84Jeoj5qCviP0tSm3y_WRoehDJw&oe=6B1A5D66",
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=DUmDdIa2_bEQ7kNvwG8Vjg0&_nc_oc=AdqnBp3RHoscZe83JjC3a52scJCRhvdp9XEKqV4ra_N5_PDG0hP67LqN310W5zXtFG0&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=8N_SUYlmjgl9WmK-D5gJVQ&_nc_ss=7f389&oh=00_AQXj3hhYX2i23AunZPbeQp-qvxML0eWoQJ3nQ3sBlUfsNw&oe=6B1A95A6",
       "status": "ok",
       "raw_items": 1,
-      "alerts": 0,
-      "rejected": 1,
+      "alerts": 1,
+      "rejected": 0,
       "images_detected": 2,
       "videos_detected": 0,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 0,
-          "filter_reasons": [],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/DiarioOpinion/posts/pfbid02zttfvhc9Zqry2PoZ15wDarZgsoD3NqLhqvGgShiDkZkzxdVUe3v4zNyFn57KTCnBl?__cft__[0]=AZi2VryJEtuXl9eqdQUtdhi86v1ZVGJ1lvsTYa6rqtABM9akRqPcFXcS1Kl_yDoxIGrTDWhHFxaYwiphPb-gvSLbTQ_1gpOLnOHPG76e2EsdK2b_3-molJCRQwTPs9VEuNyhpF4aGRlUmxliQoGfaTtVYaVsbx_FwPs-XXKKwEGqz4QDDkTFe2rR-Vs&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": false,
-          "has_image": true,
-          "text_preview": "El fútbol cruceño suma un nuevo representante en la máxima categoría. Integración del Norte San Juan FC se consagró campeón de la Copa Simón Bolívar tras golear 3-0 a CD Mineros de Potosí en la final... El fútbol cruceño suma un nuevo representante en la máxima categoría. Integración del Norte San Juan FC se consagró campeón de la Copa Simón Bolívar tras... El fútbol cruceño suma un nuevo representante en la máxima categoría. Integración del Norte San Juan FC se consagró campeón de la Copa Simón Bolívar tras golear"
-        }
-      ],
+      "rejected_samples": [],
       "error": null
     },
     {
@@ -715,7 +800,7 @@
       "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [],
-      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FGrupoELDEBER%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. AAD-AGG-BGWL Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
+      "error": "Facebook bloqueó/ocultó el contenido público para esta ejecución. Título de página: 'Iniciar sesión en Facebook' | URL final: 'https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FGrupoELDEBER%2F' | Vista previa de la página: '¿Iniciaste sesión en tu teléfono? Escanea el código QR con la cámara del teléfono e ingresa este código. LYR-IWQ-EBHS Iniciar sesión en Facebook Correo electrónico o número de celular Contraseña Iniciar sesión ¿Olvidaste'"
     },
     {
       "id": "fb_atb",
@@ -726,15 +811,38 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
+      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/671497781_122231114474544446_2152142393396283238_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=NW6wp0LKwaIQ7kNvwH0ay7H&_nc_oc=Adpb1dM_fHhBsrFBBOC3gY-Y5VtRhm879qqcq8KxSprvvBA9Pc2_gdwM8a1wHC9zu7E&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=DgWoM3ZTpH6JdoyrLTcwwQ&_nc_ss=7f389&oh=00_AQWdbzCRiFcHXhQky0nJwqCqzXWD2kEJiQpFzhx5TVTzUg&oe=6B1AA741",
+      "status": "ok",
+      "raw_items": 2,
       "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
-      "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
+      "rejected": 2,
+      "images_detected": 2,
+      "videos_detected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 0,
+          "filter_reasons": [],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/ATBDigital/videos/1583184957176986/?__cft__[0]=AZiIeEgifccr20r6QkqPzCOs1hiJ-Itb32CaJVBiBN70F-JLa87HPaT_sV-0iRPLtmIdEk89juWlvuyL1O3jR-FTiVvgtAIA4DK6Aj99BZHfL5w9DmzARCZtyn_WKIurFe-aXTZPsAUL9rgLtf_dJdY1ewtA_gATNZDOMobrrvjumET5BT5mLzH_hgBztEdfefI&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "EN VIVO Bolívar Llega a La Paz y ya Piensa en el Partido Contra Aurora … Ver más EN VIVO Bolívar Llega a La Paz y ya Piensa en el Partido Contra Aurora … Ver más También a caceres lo deben.a saucedo igual Tenemos problemas para reproducir este video. Más información Ver más comentarios Elvio Gomez"
+        },
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 0,
+          "filter_reasons": [],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/ATBDigital/videos/1583184957176986/?comment_id=2466014913932352&__cft__[0]=AZiIeEgifccr20r6QkqPzCOs1hiJ-Itb32CaJVBiBN70F-JLa87HPaT_sV-0iRPLtmIdEk89juWlvuyL1O3jR-FTiVvgtAIA4DK6Aj99BZHfL5w9DmzARCZtyn_WKIurFe-aXTZPsAUL9rgLtf_dJdY1ewtA_gATNZDOMobrrvjumET5BT5mLzH_hgBztEdfefI&__tn__=R-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "🔴EN VIVO🔴 ➡Bolívar Llega a La Paz y ya Piensa en el Partido Contra Aurora ➡GV San José El Primer Descendido ➡Aurora Empata Ante Independiente EN VIVO También a caceres lo deben.a saucedo igual Wilsterman poderoso económicamente????? Que se fumo"
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_erbol",
@@ -745,12 +853,12 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/455193141_907027488130978_7154724612594296265_n.jpg?stp=dst-jpg_tt6&cstp=mx593x593&ctp=s593x593&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=bhMJ06R5EYUQ7kNvwFD9GLC&_nc_oc=AdqkBhcUtLSnFB0vzHiWTgQH2njoAv4wkadxaG0rSHjOws3JD_wzpITsoW_Zz8YiQD8&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=VijYtDc--mEWD4rNgkahKw&_nc_ss=7f389&oh=00_AQXkT9--K51iyvaFBnfzMCAr_7FA4J70JGlqut5_f15OGw&oe=6B1A7828",
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/455193141_907027488130978_7154724612594296265_n.jpg?stp=dst-jpg_tt6&cstp=mx593x593&ctp=s593x593&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=bhMJ06R5EYUQ7kNvwFXjA9t&_nc_oc=AdoCStlnGzdLe10CKfmnNHhEhrLBEABiAnLA65Z33LEt0p_7ejmRQ07gDdfaNTNtmd0&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=n7ePeyq5NsKgo3G8DOUaeQ&_nc_ss=7f389&oh=00_AQVzGbYkJqQ6dHoIAH97gERjzPslco3CdkxJhVZsqQTkqA&oe=6B1AB068",
       "status": "ok",
-      "raw_items": 2,
+      "raw_items": 1,
       "alerts": 0,
-      "rejected": 2,
-      "images_detected": 3,
+      "rejected": 1,
+      "images_detected": 0,
       "videos_detected": 0,
       "rejected_samples": [
         {
@@ -758,22 +866,11 @@
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/ErbolDigital/posts/pfbid02F1K88iVNCdcveeVatRU5y2KgWe9M3Vec2GXSN8K2WHmKyT3vRakfvVVtsC6nVDcXl?__cft__[0]=AZiRjoi7MKTMUpjFUvtEGuHRtPDMih6IU_UavZuMUzvZzdJpNvhAaBUApdGh-LfKimwBZ9MvQwkcZfJfuMS-HRARvfr4egsWbJVxtx5j6MJDsAgqILE1jSh1H-30p19bhM6BcYVYDoIl4-KguRFyGG00XDenZFBL385Ut3JLpq3sTaprU7z2C70GQUI&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/ErbolDigital/posts/pfbid0zoyfjZuMPGFAAC98coDAM1pyjaRky3PA38uv15PycLR7cR7zkLTUF8m5ESqwLC2hl?__cft__[0]=AZhmIpuq0NWMItExJvJC_vZMeLt44EhjzLo0hZlPGoS2eKynEOBxobgVuyft_NSCXgdflvreAt0BmNEF4QxP6VgB63IgPaYlYzazHR-DltwX0_QvsJbyLKNDdiTyCJJZheQNkrucqfjxQ_FvOZ3n3gXCRH6301_srneCtJ4txE9Lj1Sx_Mx9dn0diRTy_Eex7X9aNvdgvA&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": false,
-          "has_image": true,
-          "text_preview": "“Roger Mariaca también cumple todas las condiciones para poder ser extraditado a los Estados Unidos. Ahora bien, eso es una tarea también de la justicia del país del norte. (...) Tengo entendido que... “Roger Mariaca también cumple todas las condiciones para poder ser extraditado a los Estados Unidos. Ahora bien, eso es una tarea también de la justicia... “Roger Mariaca también cumple todas las condiciones para poder ser extraditado a los Estados Unidos. Ahora bien, eso es una tarea también de la justicia del país "
-        },
-        {
-          "reason": "relevancia_vial_insuficiente",
-          "relevance_score": 0,
-          "filter_reasons": [],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/ErbolDigital/posts/pfbid02F1K88iVNCdcveeVatRU5y2KgWe9M3Vec2GXSN8K2WHmKyT3vRakfvVVtsC6nVDcXl?comment_id=4648969025359725&__cft__[0]=AZiRjoi7MKTMUpjFUvtEGuHRtPDMih6IU_UavZuMUzvZzdJpNvhAaBUApdGh-LfKimwBZ9MvQwkcZfJfuMS-HRARvfr4egsWbJVxtx5j6MJDsAgqILE1jSh1H-30p19bhM6BcYVYDoIl4-KguRFyGG00XDenZFBL385Ut3JLpq3sTaprU7z2C70GQUI&__tn__=R-R",
-          "published_at": null,
-          "has_video": false,
-          "has_image": true,
-          "text_preview": "“Roger Mariaca también cumple todas las condiciones para poder ser extraditado a los Estados Unidos. Ahora bien, eso es una tarea también de la justicia... “Roger Mariaca también cumple todas las condiciones para poder ser extraditado a los Estados Unidos. Ahora bien, eso es una tarea también de la justicia del país del norte. (...) Tengo entendido que no hay ninguna solicitud todavía”, declaró Maldonado en entrevista con ERBOL. Gracias papa Noel por los regalos Eso es lo qué CORRESPONDE Ver para creer. De una vez "
+          "has_image": false,
+          "text_preview": "Según el reporte policial, en el camión viajaban tres personas. También se informó sobre la evacuación de una menor de edad a un centro hospitalario. Según el reporte policial, en el camión viajaban tres personas. También se informó sobre la evacuación de una menor de edad a un centro hospitalario. “Roger Mariaca también cumple todas las condiciones para poder ser extraditado a los Estados Unidos. Ahora bien, eso es una tarea también de la justicia del país del norte. (...) Tengo entendido que no hay ninguna solici"
         }
       ],
       "error": null
@@ -787,27 +884,15 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/462177243_947080740783807_138883739190192321_n.jpg?stp=dst-jpg_tt6&cstp=mx851x851&ctp=s720x720&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=J1r01nHzgVUQ7kNvwHTXsH1&_nc_oc=Adq658v2kIiPIShqndkNkzPpMcKelz26sCJm5sV2FHQJiySWof7uY7AdFBRbf039IEQ&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=u4lnVGE5FOPeHhzk4_eGow&_nc_ss=7f389&oh=00_AQWD822IICrmbVdZy4yI2bH3F5zvFRc2vnO3F1WOzRH0vg&oe=6B1A6448",
-      "status": "ok",
-      "raw_items": 1,
+      "icon_url": null,
+      "status": "error",
+      "raw_items": 0,
       "alerts": 0,
-      "rejected": 1,
-      "images_detected": 1,
-      "videos_detected": 1,
-      "rejected_samples": [
-        {
-          "reason": "sin_senal_vial_en_el_texto",
-          "relevance_score": 0,
-          "filter_reasons": [],
-          "detected_event": "otro",
-          "url": "https://www.facebook.com/reel/981755058090736/?__cft__[0]=AZjiPotiNNFusWfzlLGJd0jqqL003_O7h7UrTouDgtg6mzIE9-v7IySvTwpace1bpV1YPbg4r0vFQ67RVqrbjn2nZho_w2o-gaDcTFdXWOo5Iyt0z3LoEWCha0KoT5tUFFXqlBYyiw6xI89vNytv5-4y3G55YwSt4UGaYC1wCARvP00jqyV8eamFRzWYgW2_ziMO&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": true,
-          "has_image": true,
-          "text_preview": "#GrupoFides | Hay huellas que inspiran, historias que iluminan; hay nombres que trascienden y acciones que sorprenden. ¡ Espéralo este 18 de diciembre por Fides! #GrupoFides | Hay huellas que inspiran, historias que iluminan; hay nombres que trascienden y acciones que sorprenden. ¡ Espéralo este 18 de diciembre por Fides! Tenemos problemas para reproducir este video. Más información"
-        }
-      ],
-      "error": null
+      "rejected": 0,
+      "images_detected": 0,
+      "videos_detected": 0,
+      "rejected_samples": [],
+      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
     },
     {
       "id": "fb_eldeber_radio",
@@ -818,7 +903,7 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/902755443_1180396121052196_5761275687725298277_n.avif?stp=dst-jpg_tt6&cstp=mx753x753&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=-rnbvpOR8oEQ7kNvwEV5rfp&_nc_oc=AdpXZ9ISNQCt3BLg4EhnU-YZUfSuPwY5DUiFV8BaQFcYqC3x_LLA8XskuGrjbWSzxs4&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=7O5HNGfFQVTTIdW9wIRxPw&_nc_ss=7f389&oh=00_AQXM9ZAIVeO7a3TxpwdhCtAiJDrV2DVE661K6d5Eaezevg&oe=6B1A5DFF",
+      "icon_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/902755443_1180396121052196_5761275687725298277_n.avif?stp=dst-jpg_tt6&cstp=mx753x753&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=-rnbvpOR8oEQ7kNvwEUx5ZV&_nc_oc=Ado9kuXfaOKW4s5Cls1mS0wW6dynTpSavqQVpeQOTFvh_0o2BlLsIyKPASXzWFZyvc4&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&_nc_gid=2Ol4xBlvwgz43TXgTNodDg&_nc_ss=7f389&oh=00_AQXJpamjr7CO4IYZs8EBihR57Uepd9Qd-9Twje_pZfBylA&oe=6B1A963F",
       "status": "ok",
       "raw_items": 1,
       "alerts": 0,
@@ -831,7 +916,7 @@
           "relevance_score": 0,
           "filter_reasons": [],
           "detected_event": "otro",
-          "url": "https://www.facebook.com/eldeberradio/videos/2349111715852110/?__cft__[0]=AZjfk7wfQf5JBdf0wFle62oscWn_TxG0zFsyBkBOPtkc296px0EtsrO6njfK3ThSuNWCfa3FZ6pUaezV5dMVj2uu0xboFUOPHv2cb23h-NC7lsfqY6WN41As24GN_ssleTEy77vftTTQ23YKf7vom6I6G8kqNFBSSuo8fW-7fjboP-U-MYzo53KmpoQOXSGbtgU&__tn__=%2CO%2CP-R",
+          "url": "https://www.facebook.com/eldeberradio/videos/2349111715852110/?__cft__[0]=AZgB7YcjIwNsHP6MWyM2lBRw5elFall4qFF9UGT6gene3vy0UtkuhGACliOP_9ggy2qhHKIvtq0myRP3Op-XdAjW2WPskTvMjvelVEXs07o4IZxFnsIr2uo48kWELdn0hsq2TyWwLtqCV22ogk-2_05MYpY7jBdsIdGENKyvkp0tA1nzmJqgvd9UljeIdIlCDZY&__tn__=%2CO%2CP-R",
           "published_at": null,
           "has_video": true,
           "has_image": true,
@@ -849,15 +934,38 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/608954805_1753269002592699_8721920969112624285_n.jpg?stp=dst-jpg_tt6&cstp=mx891x779&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ZpBhuWhMLoIQ7kNvwEWIvKv&_nc_oc=Adp0gm_vUae5k-ioq1xy2RaXszMenhZuia74nIIdNugfXpONr042ODwcO0NCgvRcwbg&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=L33Rj-mIndd-zNhrZ2jlkw&_nc_ss=7f389&oh=00_AQXvCNGGNDxcq-2BHzd6JQHvwUITN13HnSYLstJtHc_QpQ&oe=6B1A9EF7",
+      "status": "ok",
+      "raw_items": 2,
       "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
-      "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
+      "rejected": 2,
+      "images_detected": 2,
+      "videos_detected": 2,
+      "rejected_samples": [
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 0,
+          "filter_reasons": [],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/reel/1944087150294626/?__cft__[0]=AZhyjEzCLVbc21lD-vpSUKPNlhJ631uL8bBtynPeYyaQBxFcqEQoN4bwf2DTrybJkAy3JRDInvMNbmuuvkZRLRdinXse4-6tYDoElLhy5poND4NbYo3NUHgrwzouyEsySZ_33JKGCi4WrvoeM7-Iu9g6WOexD_e7JvLvm9qZgmUk1BD-TTv5Oom7GsYV1moJZsub&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "#GrupoFides | #FidesCochabamba Entre lágrimas, productores del municipio de Arque lamentan la pérdida de sus cultivos de papa y hortalizas, afectados por las intensas … Ver más #GrupoFides | #FidesCochabamba Entre lágrimas, productores del municipio de Arque lamentan la pérdida de sus cultivos de papa y hortalizas, afectados por las intensas … Ver más Dios padre !! Tenemos problemas para reproducir este video. Más información Ver más comentarios Ch Lali"
+        },
+        {
+          "reason": "sin_senal_vial_en_el_texto",
+          "relevance_score": 0,
+          "filter_reasons": [],
+          "detected_event": "otro",
+          "url": "https://www.facebook.com/reel/1944087150294626/?comment_id=1549663350544023&__cft__[0]=AZhyjEzCLVbc21lD-vpSUKPNlhJ631uL8bBtynPeYyaQBxFcqEQoN4bwf2DTrybJkAy3JRDInvMNbmuuvkZRLRdinXse4-6tYDoElLhy5poND4NbYo3NUHgrwzouyEsySZ_33JKGCi4WrvoeM7-Iu9g6WOexD_e7JvLvm9qZgmUk1BD-TTv5Oom7GsYV1moJZsub&__tn__=R-R",
+          "published_at": null,
+          "has_video": true,
+          "has_image": true,
+          "text_preview": "#GrupoFides | #FidesCochabamba Entre lágrimas, productores del municipio de Arque lamentan la pérdida de sus cultivos de papa y hortalizas, afectados por las intensas lluvias y la crecida de los... #GrupoFides | #FidesCochabamba Entre lágrimas, productores del municipio de Arque lamentan la pérdida de sus cultivos de papa y hortalizas, afectados..."
+        }
+      ],
+      "error": null
     },
     {
       "id": "fb_fides_tv",
@@ -868,28 +976,14 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/275106952_7178915782179260_4458913939073249228_n.jpg?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=SYTUE7ZjOIMQ7kNvwG3s9nq&_nc_oc=Adqqdt_qExV6-h7oLZF9RX6T5H-g-z_oxYO0Lix7hwFRhyfBBlCI8zQJ3z0jjIK3xRU&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=ogtQiRCk88dJ1KgFXIGHxg&_nc_ss=7f389&oh=00_AQX3vZ0ZSvbk8PpMkZOZ5I07Awm8R3NzCns9yd7OzJ7dng&oe=6B1A697D",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/275106952_7178915782179260_4458913939073249228_n.jpg?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=SYTUE7ZjOIMQ7kNvwGA_S5D&_nc_oc=Adpf8qC8bP42qC5UFFAD11gRIN13Kp_YG9Kw3pIHj0GB5MfeSmdfTgeam0MZZgzkymE&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=apLwPP-gyUcZWrGTceiGLw&_nc_ss=7f389&oh=00_AQV7aUDC6SHD1wAojiWik93v0fOxwD9LW46BRpX1kkX3cQ&oe=6B1AA1BD",
       "status": "ok",
       "raw_items": 1,
-      "alerts": 0,
-      "rejected": 1,
+      "alerts": 1,
+      "rejected": 0,
       "images_detected": 3,
       "videos_detected": 0,
-      "rejected_samples": [
-        {
-          "reason": "relevancia_vial_insuficiente",
-          "relevance_score": 28,
-          "filter_reasons": [
-            "evento:derrumbe"
-          ],
-          "detected_event": "derrumbe",
-          "url": "https://www.facebook.com/FidesTV/posts/pfbid0Tj8vPvjornaC9ErAFrJfDsyVHcxZDNUauYNMobq4EpgWrYyxRn7mU98NEYjErNQHl?__cft__[0]=AZi0kTic9cbdqdb3Ne89-6gYcEoF2dGxCb2uqO8ZALqSlPSYoGkVcEHK4vMKxkYZ5NkwvUgATquZJRGl2k8c_PPSisi33ZrbJ3_QjtlPyNav9M-AuoYlt7wgz6mhN6cG0Bqw4mvtGy1S7_vSkiVYwGjZdJatxhTa7ETKC5s4BxgdTReQ_C2PTyVQadg&__tn__=%2CO%2CP-R",
-          "published_at": null,
-          "has_video": false,
-          "has_image": true,
-          "text_preview": "🟢 #GrupoFides | #FidesTV Defensa Civil, la Alcaldía de #Sucre y efectivos del Batallón de Ingeniería V \"Ovando\" coordinan la atención a las comunidades afectadas por la mazamorra en el Distrito 8 de... 🟢 #GrupoFides | #FidesTV Defensa Civil, la Alcaldía de #Sucre y efectivos del Batallón de Ingeniería V \"Ovando\" coordinan la atención a las comunidades... #GrupoFides | #FidesTV Defensa Civil, la Alcaldía de #Sucre y efectivos del Batallón de Ingeniería V \"Ovando\" coordinan la atención a las comunidades afectadas por"
-        }
-      ],
+      "rejected_samples": [],
       "error": null
     },
     {
@@ -901,7 +995,7 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/339919125_1058763662177679_7324750540752210608_n.jpg?stp=dst-jpg_tt6&cstp=mx839x839&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=EQtLKuRUDvAQ7kNvwE9yJ1W&_nc_oc=AdqaayMV7rDWoS8EUozbHNq499u767JEgwJTQsI8UHT-muvEPlVtTTuHHuYvszM2q1M&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=2n2W2oUoqJxVNZ6rlBK6hQ&_nc_ss=7f389&oh=00_AQVUNJoTYXmn2EoQF_-h_J4ZgMdhJmeRvaRSOXFHePoGlw&oe=6B1A7021",
+      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/339919125_1058763662177679_7324750540752210608_n.jpg?stp=dst-jpg_tt6&cstp=mx839x839&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=EQtLKuRUDvAQ7kNvwHEFgqL&_nc_oc=Ado0RA9IrM5OUyFuG8Te4w8Riddb-tvke1T1U3JuUtCNRn-V1wsxfq_HZQyoymSJ-sE&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=GW2mUuew9W9QTGLNxpLkNw&_nc_ss=7f389&oh=00_AQWxWV5iM3HxDJc6LXWCeqe4ykl_urkfT-XEDTSeo4QUqg&oe=6B1AA861",
       "status": "ok",
       "raw_items": 2,
       "alerts": 2,
@@ -920,15 +1014,35 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "error",
-      "raw_items": 0,
+      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/871000228_1760278452768967_5369085719919323129_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=p720x720&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=TJ8kdDLmOEsQ7kNvwEOosuP&_nc_oc=AdoorVzoGa9OWqoNHOx_t67Uf_bJy_XFh4pp-riN7Kh-IaFJc-WGK17gN2vdj1iwEaw&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=CCW0KiS6WKLGl-h-qQA5bA&_nc_ss=7f389&oh=00_AQUOCNL5Bon5KB7cq3LmRKPFlK2vvxmf251fYKf5hS1S0g&oe=6B1AAD70",
+      "status": "ok",
+      "raw_items": 1,
       "alerts": 0,
-      "rejected": 0,
-      "images_detected": 0,
+      "rejected": 1,
+      "images_detected": 2,
       "videos_detected": 0,
-      "rejected_samples": [],
-      "error": "Omitida: Facebook bloqueó otra fuente antes en esta misma corrida."
+      "rejected_samples": [
+        {
+          "reason": "posible_falso_positivo_no_vial",
+          "relevance_score": 40,
+          "filter_reasons": [
+            "anti_falso_positivo:2",
+            "contexto_vial:12",
+            "evento:inundacion",
+            "via_detectada:4",
+            "sector_detectado:8",
+            "terminos_viales:16",
+            "accion_social:2"
+          ],
+          "detected_event": "inundacion",
+          "url": "https://www.facebook.com/AbyaYalaTv/posts/pfbid0336n1C2QEgpK5M61mAp5VJXQsWaF7aJ74Axq2iCuGxP4H7Mh6rPGEikv5MtG1qaGvl?__cft__[0]=AZh1jiPcG-1HLbnbznbf5JStUUOukIpGOxiOqdkxovbHa7u8AlvNMnMOG6h7H6ApNQmBaZ9TU9LW8vgH1PymoMHFrPhVDnuQNU2jNSiM2dajIX7FVzuzrEjTFoC-pHSWMtgbwBMcPVmHhlQNtsTqhGexf3NWZaUmoorSHu8EQcFoHqQXeRKQLuE_hm8&__tn__=%2CO%2CP-R",
+          "published_at": null,
+          "has_video": false,
+          "has_image": true,
+          "text_preview": "#Sucre 🚨 Camión distribuidor de garrafas de gas vuelca en la Circunvalación de Sucre y deja cuatro heridos Sábado, 5 de diciembre 2026.- Un camión distribuidor de garrafas de gas volcó este sábado... #Sucre 🚨 Camión distribuidor de garrafas de gas vuelca en la Circunvalación de Sucre y deja cuatro heridos Sábado, 5 de diciembre 2026.- Un camión... #Sucre Camión distribuidor de garrafas de gas vuelca en la Circunvalación de Sucre y deja cuatro heridos Sábado, 5 de diciembre 2026.- Un camión distribuidor de garrafas "
+        }
+      ],
+      "error": null
     }
   ]
 }
