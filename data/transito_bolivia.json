@@ -1,171 +1,143 @@
 {
   "schema_version": "3.2-fast",
-  "generated_at": "2026-12-19T21:53:37-04:00",
+  "generated_at": "2026-12-20T04:01:12-04:00",
   "timezone": "America/La_Paz",
   "summary": {
     "facebook_sources": 30,
     "web_sources": 7,
-    "sources_ok": 27,
-    "sources_error": 10,
-    "raw_publications": 40,
-    "vial_publications": 8,
-    "incidents": 7
+    "sources_ok": 18,
+    "sources_error": 19,
+    "raw_publications": 30,
+    "vial_publications": 10,
+    "incidents": 8
   },
   "incidents": [
     {
-      "id": "024e142d4da5a1ff",
-      "source_id": "fb_abc",
-      "source_name": "ABC Carreteras Bolivia",
-      "source_url": "https://www.facebook.com/CarreterasBo/",
+      "id": "e579d4876c76d7b4",
+      "source_id": "fb_gob_scz",
+      "source_name": "Gobernación de Santa Cruz",
+      "source_url": "https://www.facebook.com/GobSantaCruz/",
       "source_class": "facebook_official",
       "source_tier": 1,
-      "source_icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=5mhVAZPKs60Q7kNvwEPW-uk&_nc_oc=AdqOQD8T2NvqeMTyVcxVPrl2Ue44_mV6zj-Q1JrfjV9y-NLvWJ42xZT21pTYImFzRTc&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=tUYFx1-EcqC5pgNqigIORg&_nc_ss=7f389&oh=00_AQXhY50SdRuZkVLM-84wl2vbTET6e_D5c3WOFx-m_y9sXw&oe=6B2CF21B",
-      "url": "https://www.facebook.com/CarreterasBo/posts/pfbid05oW8HXkxsmcmCnPwx4jo3kdyqffS1F49SDwt92DWQwz7CLZB7tu22gK9y6PGRc7Wl?__cft__[0]=AZgQSe7SQ50flYshpnNvIzBu24HqftmAN4EHawSfUjOgtfmDImk5wlZGG8D3jnTbzkxmKbXQO3dJt4UNWT5yhQ2orU7iFlFsAi6sYx2UK2hvGW0SayEkBv10bfp5nOkZiSwPpNGvRHRG1XiXVgjsWbOrNP-0aQ_4Q6YIZGo-ZBwhTXldi8M0a7My22Y&__tn__=%2CO%2CP-R",
-      "published_at": null,
-      "scraped_at": "2026-12-19T21:53:37-04:00",
-      "department": "Cochabamba",
-      "municipality": "Villa Tunari",
-      "city": "Cochabamba",
-      "event_type": "derrumbe",
-      "cause": "conflicto_transporte",
+      "source_icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=28WLu9y88ukQ7kNvwG78v-u&_nc_oc=Adrd28am4DMmfe8xmmRl1HYvSPoo14TqoSmscEJdhovm83_0cjPjr-vYBsgueOjFX-I&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=1QAUbvoGJhoAHJW2ybmYrg&_nc_ss=7f389&oh=00_AQXJz-wT8M_r613e4onSUuu-1LvOXbwgc-QJr4J80A7GXA&oe=6B2D773E",
+      "url": "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid035GbTSy1X7xDvAQNh4GgXoZnpwD9FXm7HCiHT58citDqeCWWCsBSokCPYt8FeRG6Xl?__cft__[0]=AZgFwVLUobgrlX_hUXrEo0rk-6QR0dwjcNCokJSCZdeWNzd2Ju6b-fuY80VzFshQgaCiaKjL5w8TdVN_ay_9-aMmhSzbEE0l9Bsyi6lAnwQD6UK6s1C8RwjWhdsrPrtJ1z3FYxLj0JNIcXrZH7ROrW3g-XhJxmDHLgZ0d8-4pOrEEfOqBRq2Or72IEQ&__tn__=%2CO%2CP-R",
+      "published_at": "3 h, hace 3 horas, ver comentario",
+      "scraped_at": "2026-12-20T04:01:12-04:00",
+      "department": "Santa Cruz",
+      "municipality": "Portachuelo",
+      "city": "La Paz",
+      "event_type": "accidente",
+      "cause": "obras_mantenimiento",
       "status": "precaucion",
       "closure_scope": null,
-      "severity": "alta",
-      "confidence": 0.99,
-      "relevance_score": 100,
+      "severity": "media",
+      "confidence": 0.98,
+      "relevance_score": 58,
       "filter_reasons": [
-        "contexto_vial:14",
-        "evento:derrumbe",
-        "via_detectada:10",
-        "sector_detectado:4",
-        "terminos_viales:15",
+        "contexto_vial:2",
+        "evento:accidente",
+        "via_detectada:1",
+        "terminos_viales:6",
+        "accion_social:1",
         "fuente_oficial_facebook"
       ],
-      "title": "Administradora Boliviana de Carreteras",
-      "description": "En una reunión sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) informó al alcalde Luis Ernesto Arrazola, al presidente del Control Social, Cirilo... En una reunión sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) informó al alcalde Luis Ernesto... En una reunión sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) informó al alcalde Luis Ernesto Arrazola, al presidente del Control Social, Cirilo Salazar Martínez, y al concejal Carmelo Téllez y representantes de la región sobre los avances del Programa Multigestión de Conservación Vial y la atención de emergencias en los más de 129 kilómetros del tramo Santa Cruz – Abapó, de la Red Vial Fundamental (RVF); las autoridades locales agradecieron la respuesta oportuna y la voluntad de coordinación del Gobierno Nacional, el Ministerio de Obras Públicas, Servicios y Vivienda y la estatal carretera, ratificando el trabajo conjunto tras las obras ejecutadas en sectores como Tarumá y quebrada Agua Salada, además de la inversión de Bs 5 millones prevista en licitación. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia En una reunión sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) informó al alcalde Luis Ernesto Arrazola, al presidente del Control Social, Cirilo Salazar Martínez, y al concejal Carmelo Téllez y representantes de la región sobre los avances del Programa Multigestión de Conservación Vial y la atención de emergencias en los más de 129 kilómetros del tramo Santa Cruz – Abapó, de la Red Vial Fundamental (RVF); las autoridades locales agradecieron la respuesta oportuna y la voluntad de coordinación del Gobierno Nacional, el Ministerio de Obras Públicas, Servicios y Vivienda y la estatal carretera, ratificando el trabajo conjunto tras las obras ejecutadas en sectores como Tarumá y quebrada Agua Salada, además de la inversión de Bs 5 millones prevista en licitación. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia EN ATENCIÓN A CHUQUISACA, LA ABC EJECUTA NIVELACIÓN DE PLATAFORMA EN EL TRAMO TOMINA – SERRANO En atención a las solicitudes urgentes de los pobladores del municipio de Villa Serrano, la Administradora Boliviana de Carreteras (ABC) ejecuta trabajos de nivelación de plataforma en el tramo Tomina – Serrano, perteneciente a la Transversal Juana Azurduy de Padilla, en el departamento de Chuquisaca. ​Para estas labores se desplegó maquinaria pesada y personal capacitado, con el propósito de optimizar la superficie vial y asegurar un desplazamiento fluido y seguro para el transporte. ​Con esta intervención la ABC, reafirma su compromiso de mantener carreteras hiperconectadas y seguras en esa región. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia EN ATENCIÓN A CHUQUISACA, LA ABC EJECUTA NIVELACIÓN DE PLATAFORMA EN EL TRAMO TOMINA – SERRANO En atención a las solicitudes urgentes de los pobladores del municipio de Villa Serrano, la Administradora Boliviana de Carreteras (ABC) ejecuta trabajos de nivelación de plataforma en el tramo Tomina – Serrano, perteneciente a la Transversal Juana Azurduy de Padilla, en el departamento de Chuquisaca. ​Para estas labores se desplegó maquinaria pesada y personal capacitado, con el propósito de optimizar la superficie vial y asegurar un desplazamiento fluido y seguro para el transporte. ​Con esta intervención la ABC, reafirma su compromiso de mantener carreteras hiperconectadas y seguras en esa región. ABC COORDINA CON EL MUNICIPIO DE CABEZAS E INFORMA SOBRE OBRAS Y UNA INVERSIÓN DE BS 5 MILLONES PARA SANTA CRUZ – ABAPÓ En una reunión informativa sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) presentó a las autoridades locales los avances de conservación vial y atención de emergencias en el tramo Santa Cruz – Abapó, corredor de más de 129 kilómetros perteneciente a la Red Vial Fundamental (RVF), de Santa Cruz. ​El encuentro contó con la participación del alcalde del Gobierno Autónomo Municipal de Cabezas, Luis Ernesto Arrazola; el presidente del Control Social, Cirilo Salazar Martínez; y el concejal municipal Carmelo Téllez. Los asistentes destacaron el cumplimiento de los compromisos asumidos y la respuesta oportuna de la institución en los puntos críticos, entre ellos los sectores Tarumá y quebrada Agua Salada. Por su parte el concejal Téllez, manifesto que: \"Agradecemos al presidente Farfán por haber delegado una comisión para que esté aquí presente\", afirmando que se revisaron las solicitudes de la región y que la estatal atenderá las solicitudes requeridas. En esa misma línea el alcalde Arrazola ratificó su compromiso con trabajar en conjunto, agradeciendo la atención oportuna y voluntad del Ministerio de Obras Públicas y la ABC. ​Las principales obras ejecutadas incluyen la construcción de muros de gav",
-      "original_text": "En una reunión sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) informó al alcalde Luis Ernesto Arrazola, al presidente del Control Social, Cirilo... En una reunión sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) informó al alcalde Luis Ernesto... En una reunión sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) informó al alcalde Luis Ernesto Arrazola, al presidente del Control Social, Cirilo Salazar Martínez, y al concejal Carmelo Téllez y representantes de la región sobre los avances del Programa Multigestión de Conservación Vial y la atención de emergencias en los más de 129 kilómetros del tramo Santa Cruz – Abapó, de la Red Vial Fundamental (RVF); las autoridades locales agradecieron la respuesta oportuna y la voluntad de coordinación del Gobierno Nacional, el Ministerio de Obras Públicas, Servicios y Vivienda y la estatal carretera, ratificando el trabajo conjunto tras las obras ejecutadas en sectores como Tarumá y quebrada Agua Salada, además de la inversión de Bs 5 millones prevista en licitación. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia En una reunión sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) informó al alcalde Luis Ernesto Arrazola, al presidente del Control Social, Cirilo Salazar Martínez, y al concejal Carmelo Téllez y representantes de la región sobre los avances del Programa Multigestión de Conservación Vial y la atención de emergencias en los más de 129 kilómetros del tramo Santa Cruz – Abapó, de la Red Vial Fundamental (RVF); las autoridades locales agradecieron la respuesta oportuna y la voluntad de coordinación del Gobierno Nacional, el Ministerio de Obras Públicas, Servicios y Vivienda y la estatal carretera, ratificando el trabajo conjunto tras las obras ejecutadas en sectores como Tarumá y quebrada Agua Salada, además de la inversión de Bs 5 millones prevista en licitación. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia EN ATENCIÓN A CHUQUISACA, LA ABC EJECUTA NIVELACIÓN DE PLATAFORMA EN EL TRAMO TOMINA – SERRANO En atención a las solicitudes urgentes de los pobladores del municipio de Villa Serrano, la Administradora Boliviana de Carreteras (ABC) ejecuta trabajos de nivelación de plataforma en el tramo Tomina – Serrano, perteneciente a la Transversal Juana Azurduy de Padilla, en el departamento de Chuquisaca. ​Para estas labores se desplegó maquinaria pesada y personal capacitado, con el propósito de optimizar la superficie vial y asegurar un desplazamiento fluido y seguro para el transporte. ​Con esta intervención la ABC, reafirma su compromiso de mantener carreteras hiperconectadas y seguras en esa región. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia EN ATENCIÓN A CHUQUISACA, LA ABC EJECUTA NIVELACIÓN DE PLATAFORMA EN EL TRAMO TOMINA – SERRANO En atención a las solicitudes urgentes de los pobladores del municipio de Villa Serrano, la Administradora Boliviana de Carreteras (ABC) ejecuta trabajos de nivelación de plataforma en el tramo Tomina – Serrano, perteneciente a la Transversal Juana Azurduy de Padilla, en el departamento de Chuquisaca. ​Para estas labores se desplegó maquinaria pesada y personal capacitado, con el propósito de optimizar la superficie vial y asegurar un desplazamiento fluido y seguro para el transporte. ​Con esta intervención la ABC, reafirma su compromiso de mantener carreteras hiperconectadas y seguras en esa región. ABC COORDINA CON EL MUNICIPIO DE CABEZAS E INFORMA SOBRE OBRAS Y UNA INVERSIÓN DE BS 5 MILLONES PARA SANTA CRUZ – ABAPÓ En una reunión informativa sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) presentó a las autoridades locales los avances de conservación vial y atención de emergencias en el tramo Santa Cruz – Abapó, corredor de más de 129 kilómetros perteneciente a la Red Vial Fundamental (RVF), de Santa Cruz. ​El encuentro contó con la participación del alcalde del Gobierno Autónomo Municipal de Cabezas, Luis Ernesto Arrazola; el presidente del Control Social, Cirilo Salazar Martínez; y el concejal municipal Carmelo Téllez. Los asistentes destacaron el cumplimiento de los compromisos asumidos y la respuesta oportuna de la institución en los puntos críticos, entre ellos los sectores Tarumá y quebrada Agua Salada. Por su parte el concejal Téllez, manifesto que: \"Agradecemos al presidente Farfán por haber delegado una comisión para que esté aquí presente\", afirmando que se revisaron las solicitudes de la región y que la estatal atenderá las solicitudes requeridas. En esa misma línea el alcalde Arrazola ratificó su compromiso con trabajar en conjunto, agradeciendo la atención oportuna y voluntad del Ministerio de Obras Públicas y la ABC. ​Las principales obras ejecutadas incluyen la construcción de muros de gaviones para estabilizar la plataforma, el retiro de mazamorra a lo largo de 350 metros, el encauzamiento de aguas con maquinaria pesada y la limpieza y descolmatación de alcantarillas. De forma puntual, en la quebrada Agua Salada se repuso la capa subbase en 900 metros cuadrados con 270 metros cúbicos de material, recuperando las condiciones estructurales de la vía. ​De cara a la continuidad del mantenimiento en este corredor, el Programa Multigestión de Conservación Vial 2027 – 2028 prevé una inversión de Bs 5 millones, actualmente en proceso de licitación. ​Con este monitoreo y trabajo interinstitucional impulsados por la ABC, se fortalecen las acciones preventivas y la transitabilidad segura para la población y el sector transporte. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia ABC COORDINA CON EL MUNICIPIO DE CABEZAS E INFORMA SOBRE OBRAS Y UNA INVERSIÓN DE BS 5 MILLONES PARA SANTA CRUZ – ABAPÓ En una reunión informativa sostenida este sábado en el municipio de Cabezas, la Administradora Boliviana de Carreteras (ABC) presentó a las autoridades locales los avances de conservación vial y atención de emergencias en el tramo Santa Cruz – Abapó, corredor de más de 129 kilómetros perteneciente a la Red Vial Fundamental (RVF), de Santa Cruz. ​El encuentro contó con la participación del alcalde del Gobierno Autónomo Municipal de Cabezas, Luis Ernesto Arrazola; el presidente del Control Social, Cirilo Salazar Martínez; y el concejal municipal Carmelo Téllez. Los asistentes destacaron el cumplimiento de los compromisos asumidos y la respuesta oportuna de la institución en los puntos críticos, entre ellos los sectores Tarumá y quebrada Agua Salada. Por su parte el concejal Téllez, manifesto que: \"Agradecemos al presidente Farfán por haber delegado una comisión para que esté aquí presente\", afirmando que se revisaron las solicitudes de la región y que la estatal atenderá las solicitudes requeridas. En esa misma línea el alcalde Arrazola ratificó su compromiso con trabajar en conjunto, agradeciendo la atención oportuna y voluntad del Ministerio de Obras Públicas y la ABC. ​Las principales obras ejecutadas incluyen la construcción de muros de gaviones para estabilizar la plataforma, el retiro de mazamorra a lo largo de 350 metros, el encauzamiento de aguas con maquinaria pesada y la limpieza y descolmatación de alcantarillas. De forma puntual, en la quebrada Agua Salada se repuso la capa subbase en 900 metros cuadrados con 270 metros cúbicos de material, recuperando las condiciones estructurales de la vía. ​De cara a la continuidad del mantenimiento en este corredor, el Programa Multigestión de Conservación Vial 2027 – 2028 prevé una inversión de Bs 5 millones, actualmente en proceso de licitación. ​Con este monitoreo y trabajo interinstitucional impulsados por la ABC, se fortalecen las acciones preventivas y la transitabilidad segura para la población y el sector transporte. ANTE LA CRECIDA DEL RÍO MAMORÉ, ABC EJECUTA ACORDONAMIENTO EN EL TRAMO SAN IGNACIO DE MOXOS – PUERTO VARADOR, BENI Ante el repentino incremento del caudal del río Mamoré, en el Beni, la Administradora Boliviana de Carreteras (ABC) ejecuta este sábado trabajos de emergencia en el lado Villa Isora, perteneciente al tramo San Ignacio de Moxos – Puerto Varador, para proteger la plataforma vial y preservar la transitabilidad. ​Las labores de emergencia—llevadas adelante por la empresa contratista y en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda— consisten en el acordonamiento de la plataforma carretera, utilizando maquinaria pesada que incluye excavadora, volquetas y otros equipos de apoyo. ​Debido a las operaciones en curso, la estatal caminera recomienda a los conductores y transportistas circular con precaución por el sector y atender la señalización preventiva. ​Con esta intervención oportuna, la ABC ratifica su compromiso con la seguridad vial y la conectividad de la región amazónica frente a las contingencias climáticas. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia ANTE LA CRECIDA DEL RÍO MAMORÉ, ABC EJECUTA ACORDONAMIENTO EN EL TRAMO SAN IGNACIO DE MOXOS – PUERTO VARADOR, BENI Ante el repentino incremento del caudal del río Mamoré, en el Beni, la Administradora Boliviana de Carreteras (ABC) ejecuta este sábado trabajos de emergencia en el lado Villa Isora, perteneciente al tramo San Ignacio de Moxos – Puerto Varador, para proteger la plataforma vial y preservar la transitabilidad. ​Las labores de emergencia—llevadas adelante por la empresa contratista y en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda— consisten en el acordonamiento de la plataforma carretera, utilizando maquinaria pesada que incluye excavadora, volquetas y otros equipos de apoyo. ​Debido a las operaciones en curso, la estatal caminera recomienda a los conductores y transportistas circular con precaución por el sector y atender la señalización preventiva. ​Con esta intervención oportuna, la ABC ratifica su compromiso con la seguridad vial y la conectividad de la región amazónica frente a las contingencias climáticas. PROGRAMA MULTIGESTIÓN DE CONSERVACIÓN VIAL: LA ABC EJECUTA TRABAJOS NOCTURNOS EN LA DOBLE VÍA SANTA CRUZ – COTOCA La Administradora Boliviana de Carreteras (ABC), en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda, intensifica los trabajos de bacheo asfáltico con mezcla en caliente en la Doble Vía Santa Cruz – Cotoca, en el marco del Programa Multigestión de Conservación Vial, que contempla una inversión de Bs 7 millones. En el lugar se desplazan trabajadores y maquinaria especializada, las intervenciones también se desarrollan en horario nocturno, con el propósito de optimizar los tiempos de ejecución y minimizar las afectaciones al flujo vehicular. La ABC trabaja 24/7 para mejorar las condiciones de transitabilidad y seguridad de los usuarios de la Red Vial Fundamental. #UnaNuevaBolivia #SiempreBolivia #ABCIntegraLaPatria #ElCaminoEsBolivia PROGRAMA MULTIGESTIÓN DE CONSERVACIÓN VIAL: LA ABC EJECUTA TRABAJOS NOCTURNOS EN LA DOBLE VÍA SANTA CRUZ – COTOCA La Administradora Boliviana de Carreteras (ABC), en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda, intensifica los trabajos de bacheo asfáltico con mezcla en caliente en la Doble Vía Santa Cruz – Cotoca, en el marco del Programa Multigestión de Conservación Vial, que contempla una inversión de Bs 7 millones. En el lugar se desplazan trabajadores y maquinaria especializada, las intervenciones también se desarrollan en horario nocturno, con el propósito de optimizar los tiempos de ejecución y minimizar las afectaciones al flujo vehicular. La ABC trabaja 24/7 para mejorar las condiciones de transitabilidad y seguridad de los usuarios de la Red Vial Fundamental. #ABCIntegraLaPatria COCHABAMBA: ABC RECUPERA LA SUPERFICIE VIAL CON BACHEO EN LA PLAZA BOLÍVAR DE QUILLACOLLO En inmediaciones de la plaza Bolívar del municipio de ",
+      "title": "Secretaría de Desarrollo Sostenible y Medio Ambiente",
+      "description": "LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna... LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de... LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna silvestre debe ser protegida. No podemos normalizar su caza ni su consumo. Protegerla es defender nuestra identidad, nuestros ecosistemas y el legado para las futuras generaciones. LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna silvestre debe ser protegida. No podemos normalizar su caza ni su consumo. Protegerla es defender nuestra identidad, nuestros ecosistemas y el legado para las futuras generaciones. Y por qué permitieron que un ejemplar de Panthera onca vaya hasta la paz, cuando en sc había clínicas veterinarias y profesionales capacitados para hacerse cargo del caso??? Cuál es la necesidad de mandar a Nina hasta senda verde, si en sc hay parques ... Ver más Y las ONGs ambientalistas q dicen? En el marco del proceso de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y DICOPAN, llevó adelante una jornada de inspección y monitoreo en el Chorro San Luis. El trabajo permitió realizar el seguimiento de las condiciones del entorno y verificar los valores naturales del área, reafirmando el compromiso institucional con la conservación y protección de nuestras áreas protegidas. En el marco del proceso de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y DICOPAN, llevó adelante una jornada de inspección y monitoreo en el Chorro San Luis. El trabajo permitió realizar el seguimiento de las condiciones del entorno y verificar los valores naturales del área, reafirmando el compromiso institucional con la conservación y protección de nuestras áreas protegidas. Fantástico lugar , fuí en noviembre. Pero haganle un debido mantenimiento, cuando fuí estaba cómo abandonado y además el caminó debería de acomodarse para que las movilidades puedan llegar hasta la entrada. Ante todo un hermoso lugar, para disfrutar. Que recuerdos más buenos tengo de ese lugar en mi pre adolescencia. Hermoso lugar. Belleza nuestra SantaCruz Q lindo lugar prohibido vender el agua felicidades señores.. Hay q cuidar este hermoso lugar. Dónde queda esto Como parte del proceso anual de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y Dicopan, realizó una inspección y monitoreo en Las Pozas de Santiago de Chiquitos El recorrido abarcó aproximadamente 6 kilómetros desde el ingreso, combinando desplazamientos en movilidad y caminata, con el objetivo de verificar las condiciones del área y fortalecer las acciones de conservación y protección de sus valores naturales. Como parte del proceso anual de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y Dicopan, realizó una inspección y monitoreo en Las Pozas de Santiago de Chiquitos El recorrido abarcó aproximadamente 6 kilómetros desde el ingreso, combinando desplazamientos en movilidad y caminata, con el objetivo de verificar las condiciones del área y fortalecer las acciones de conservación y protección de sus valores naturales. Quien la aya descubierto eso no importa , lo que importa es que existen y son muy hermosas y atractivas De los mejores lugares que tiene Santiago de Chiquitos Que belleza Ludwin Jairo Paz Coimbra vamossss!!! Que belleza gracias por compartir estas maravillas de la naturaleza No sé olviden poner señaléticas, y en cada posa su profundidad así no habrá accidentes, las posas se las ven chicas pero son profundas Cómo podemos visitar ese hermoso lugar Hermoso lugar, las pozas de santiago de chiquitos Belleza Fui 2 veces son espectaculares Realizamos el cierre del Taller Vacacional “ECOGUARDAS 2026: Pequeños héroes por una Santa Cruz sostenible”, organizado por el Programa de Fortalecimiento y Gestión para la Educación Ambiental, en las instalaciones del Centro de Educación Ambiental (CEA). Durante la clausura, los niños compartieron sus conocimientos mediante el circuito educativo “Hoy yo te enseño”, abordando temas como el manejo resp",
+      "original_text": "LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna... LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de... LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna silvestre debe ser protegida. No podemos normalizar su caza ni su consumo. Protegerla es defender nuestra identidad, nuestros ecosistemas y el legado para las futuras generaciones. LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna silvestre debe ser protegida. No podemos normalizar su caza ni su consumo. Protegerla es defender nuestra identidad, nuestros ecosistemas y el legado para las futuras generaciones. Y por qué permitieron que un ejemplar de Panthera onca vaya hasta la paz, cuando en sc había clínicas veterinarias y profesionales capacitados para hacerse cargo del caso??? Cuál es la necesidad de mandar a Nina hasta senda verde, si en sc hay parques ... Ver más Y las ONGs ambientalistas q dicen? En el marco del proceso de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y DICOPAN, llevó adelante una jornada de inspección y monitoreo en el Chorro San Luis. El trabajo permitió realizar el seguimiento de las condiciones del entorno y verificar los valores naturales del área, reafirmando el compromiso institucional con la conservación y protección de nuestras áreas protegidas. En el marco del proceso de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y DICOPAN, llevó adelante una jornada de inspección y monitoreo en el Chorro San Luis. El trabajo permitió realizar el seguimiento de las condiciones del entorno y verificar los valores naturales del área, reafirmando el compromiso institucional con la conservación y protección de nuestras áreas protegidas. Fantástico lugar , fuí en noviembre. Pero haganle un debido mantenimiento, cuando fuí estaba cómo abandonado y además el caminó debería de acomodarse para que las movilidades puedan llegar hasta la entrada. Ante todo un hermoso lugar, para disfrutar. Que recuerdos más buenos tengo de ese lugar en mi pre adolescencia. Hermoso lugar. Belleza nuestra SantaCruz Q lindo lugar prohibido vender el agua felicidades señores.. Hay q cuidar este hermoso lugar. Dónde queda esto Como parte del proceso anual de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y Dicopan, realizó una inspección y monitoreo en Las Pozas de Santiago de Chiquitos El recorrido abarcó aproximadamente 6 kilómetros desde el ingreso, combinando desplazamientos en movilidad y caminata, con el objetivo de verificar las condiciones del área y fortalecer las acciones de conservación y protección de sus valores naturales. Como parte del proceso anual de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y Dicopan, realizó una inspección y monitoreo en Las Pozas de Santiago de Chiquitos El recorrido abarcó aproximadamente 6 kilómetros desde el ingreso, combinando desplazamientos en movilidad y caminata, con el objetivo de verificar las condiciones del área y fortalecer las acciones de conservación y protección de sus valores naturales. Quien la aya descubierto eso no importa , lo que importa es que existen y son muy hermosas y atractivas De los mejores lugares que tiene Santiago de Chiquitos Que belleza Ludwin Jairo Paz Coimbra vamossss!!! Que belleza gracias por compartir estas maravillas de la naturaleza No sé olviden poner señaléticas, y en cada posa su profundidad así no habrá accidentes, las posas se las ven chicas pero son profundas Cómo podemos visitar ese hermoso lugar Hermoso lugar, las pozas de santiago de chiquitos Belleza Fui 2 veces son espectaculares Realizamos el cierre del Taller Vacacional “ECOGUARDAS 2026: Pequeños héroes por una Santa Cruz sostenible”, organizado por el Programa de Fortalecimiento y Gestión para la Educación Ambiental, en las instalaciones del Centro de Educación Ambiental (CEA). Durante la clausura, los niños compartieron sus conocimientos mediante el circuito educativo “Hoy yo te enseño”, abordando temas como el manejo responsable de residuos, el cuidado de los bosques y el agua, la protección de la fauna silvestre y la labor de los bomberos forestales. La jornada incluyó la toma de juramento a los nuevos guardianes ambientales, además de la entrega de certificados y pasaportes de Ecoguardas. Realizamos el cierre del Taller Vacacional “ECOGUARDAS 2026: Pequeños héroes por una Santa Cruz sostenible”, organizado por el Programa de Fortalecimiento y Gestión para la Educación Ambiental, en las instalaciones del Centro de Educación Ambiental (CEA). Durante la clausura, los niños compartieron sus conocimientos mediante el circuito educativo “Hoy yo te enseño”, abordando temas como el manejo responsable de residuos, el cuidado de los bosques y el agua, la protección de la fauna silvestre y la labor de los bomberos forestales. La jornada incluyó la toma de juramento a los nuevos guardianes ambientales, además de la entrega de certificados y pasaportes de Ecoguardas. Mis niñas no alcanzaron a agarran cupos Sería bueno una segunda versión MaJo VB es que más entran los hijos de los trabajadores Los cursos son para todos los niños, lo que deben hacer es enviar los datos requeridos lo más pronto posible para asegurar sus cupos, ya que no hay muchos cupos, al menos eso me explicaron y así lo hice y participaron mis 2 hijas , y no soy trabajadora... Ver más Si, yo podía haberlas inscrito pero no alcancé a enviar los datos rápido. Quedaron pocos los cupos abiertos porque estaba muy bueno el contenido del curso La Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y la Dirección de Conservación del Patrimonio Natural (DICOPAN), realizó una inspección y monitoreo en los sitios Motacusito 2 y Paredón San Luis 1, donde se encuentran importantes manifestaciones de arte rupestre con una antigüedad de más de 10.000 años a. C. Este trabajo, desarrollado de manera coordinada como parte del proceso anual de verificación para la certificación internacional FSC, permitió evaluar el estado de conservación de estos espacios y fortalecer las acciones de protección de sus valores culturales y naturales dentro de nuestras áreas protegidas. La Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y la Dirección de Conservación del Patrimonio Natural (DICOPAN), realizó una inspección y monitoreo en los sitios Motacusito 2 y Paredón San Luis 1, donde se encuentran importantes manifestaciones de arte rupestre con una antigüedad de más de 10.000 años a. C. Este trabajo, desarrollado de manera coordinada como parte del proceso anual de verificación para la certificación internacional FSC, permitió evaluar el estado de conservación de estos espacios y fortalecer las acciones de protección de sus valores culturales y naturales dentro de nuestras áreas protegidas. Dindecestan esa autoridades Cuando sabremos los resultados finales de la datación? Vipery Mar se harán dataciones ? A las Autoridades de Puerto Suárez, Vayan compañen, no sean cómodos .... después quieren la foto oficial. Y MI PROFE ME GRITABA POR DIBUJAR MAL. Continuando con los cursos de Ecoguardas a través de Dicopan, se enseñó a nuestros niños la importancia de las áreas protegidas y el papel fundamental de los bosques para el cuidado del agua. Además, recorrimos el sendero ecológico para descubrir cómo funcionan las cámaras trampa en el monitoreo de nuestra fauna silvestre. La jornada continuó junto a Direna en el huerto ecológico, donde los participantes aprendieron a elaborar abono natural y a sembrar sus propias semillas. Agradecemos el compromiso de cada equipo que suma esfuerzos en la formación de estas nuevas generaciones. ¡La aventura continúa y nos esperan nuevas misiones ambientales! Continuando con los cursos de Ecoguardas a través de Dicopan, se enseñó a nuestros niños la importancia de las áreas protegidas y el papel fundamental de los bosques para el cuidado del agua. Además, recorrimos el sendero ecológico para descubrir cómo funcionan las cámaras trampa en el monitoreo de nuestra fauna silvestre. La jornada continuó junto a Direna en el huerto ecológico, donde los participantes aprendieron a elaborar abono natural y a sembrar sus propias semillas. Agradecemos el compromiso de cada equipo que suma esfuerzos en la formación de estas nuevas generaciones. ¡La aventura continúa y nos esperan nuevas misiones ambientales! Es muy buena iniciativa, aprenden mucho los niños Lo malo es que se llena los cupos, por qué mayormente están los hijos de los funcionarios Por eso deberán abilitar más cupos Tania Duran Un espacio de diálogo e intercambio de experiencias que reunió a representantes de instituciones públicas, entidades financieras, organizaciones de conservación y actores vinculados a la gestión ambiental. El encuentro contó con la participación de Helvetas, a través del Proyecto PASOS, Fundación Profin, la Universidad Católica, Fundación FSC, además de representantes de diferentes fundaciones, organizaciones no gubernamentales (ONG), líderes comunitarios y especialistas en financiamiento climático. Durante la jornada se abordaron oportunidades, herramientas y mecanismos de financiamiento climático orientados a fortalecer las iniciativas de conservación, impulsar proyectos sostenibles y generar alternativas que permitan proteger el Bosque Chiquitano y sus recursos naturales. Un espacio de diálogo e intercambio de experiencias que reunió a representantes de instituciones públicas, entidades financieras, organizaciones de conservación y actores vinculados a la gestión ambiental. El encuentro contó con la participación de Helvetas, a través del Proyecto PASOS, Fundación Profin, la Universidad Católica, Fundación FSC, además de representantes de diferentes fundaciones, organizaciones no gubernamentales (ONG), líderes comunitarios y especialistas en financiamiento climático. Durante la jornada se abordaron oportunidades, herramientas y mecanismos de financiamiento climático orientados a fortalecer las iniciativas de conservación, impulsar proyectos sostenibles y generar alternativas que permitan proteger el Bosque Chiquitano y sus recursos naturales. Durante esta jornada, niñas y niños iniciaron su formación como Guardianes del Patrimonio Natural de los Cruceños, participando en actividades educativas sobre gestión integral de residuos sólidos, los cuatro colores normativos para la separación en origen, la Ruta del Residuo y las 7R de la economía circular. A través de dinámicas y aprendizajes prácticos, los pequeños fortalecen sus conocimientos y conciencia ambiental, comprendiendo la importancia de adoptar hábitos responsables para cuidar su salud, mantener limpia nuestra ciudad y contribuir a la protección de los bosques, ríos y fauna silvestre. Esta iniciativa, impulsada por la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente, a través del Programa de Fortalecimiento y Gestión para la Educación Ambiental (PFGEA), busca promover",
       "roads": [
-        "tramo Santa Cruz – Abapó",
-        "TRAMO TOMINA – SERRANO En atención a las solicitudes urgentes de los pobladores del municipio de Villa Serrano",
-        "tramo Tomina – Serrano",
-        "TRAMO SAN IGNACIO DE MOXOS – PUERTO VARADOR",
-        "DOBLE VÍA SANTA CRUZ – COTOCA La Administradora Boliviana de Carreteras (ABC)",
-        "Doble Vía Santa Cruz – Cotoca",
-        "carretera Cochabamba – Oruro",
-        "RUTA LOCOTAL – VILLA TUNARI",
-        "tramo Locotal – Villa Tunari de la carretera nueva Cochabamba – Santa Cruz",
-        "DOBLE VÍA SANTA CRUZ - COTOCA"
+        "Ruta del Residuo y las 7R de la economía circular"
       ],
-      "places": [
-        "sector transporte",
-        "sector y atender la señalización preventiva",
-        "sector de Villa Barrientos",
-        "altura del surtidor Guayacán"
-      ],
+      "places": [],
       "kilometer_mentions": [],
       "directions": [
-        "En una reunión sostenida este sáb -> do en el municipio de Cabezas",
-        "la Administradora Boliviana de C -> rreteras",
-        "informó al alcalde Luis Ernesto Arr -> zola",
-        "Cirilo... En una reunión sostenid -> este sábado en el municipio de Cabezas",
-        "informó al alcalde Luis Ernesto... En un -> reunión sostenida este sábado en el munic",
-        "de C -> bezas",
-        "Cirilo Salazar M -> rtínez",
-        "y al concejal Carmelo Téllez y represent -> ntes de la región sobre los avances del P"
+        "de Conservación del Patrimonio Natural (DICOPAN)",
+        "de Recursos Naturales",
+        "LA FAUNA SILVESTRE ES PATRIMONIO NATUR -> L DE BOLIVIA Desde la Secretaría Departam",
+        "de Desarrollo Sostenible y Medio -> mbiente de la Gobernación de Santa Cruz",
+        "recordamos que nuestra fauna... LA FAUN -> SILVESTRE ES PATRIMONIO NATURAL DE BOLIVI",
+        "Desde la Secretaría Departamental de Des -> rrollo Sostenible y Medio Ambiente de la",
+        "Gobernación de... LA FAUNA SILVESTRE ES P -> TRIMONIO NATURAL DE BOLIVIA Desde la Secr",
+        "Departamental de Des -> rrollo Sostenible y Medio Ambiente de la",
+        "de Desarrollo Sostenible y Medio -> mbiente de la Gobernación de... LA FAUNA",
+        "SILVESTRE ES PATRIMONIO NATURAL DE BOLIVI -> Desde la Secretaría Departamental de Desa"
       ],
       "alternative_routes": [],
-      "affected_vehicles": [
-        "transporte_pesado"
-      ],
+      "affected_vehicles": [],
       "time_mentions": [],
       "keywords": [
-        "deslizamiento",
-        "mazamorra",
-        "bache",
-        "flujo vehicular",
-        "carretera",
+        "paro",
+        "cierre",
+        "accidente",
         "ruta",
-        "tramo",
-        "doble vía",
-        "kilómetro",
-        "red vial fundamental",
-        "rvf",
-        "transitabilidad",
-        "bacheo",
-        "maquinaria pesada",
-        "transportistas"
+        "ingreso",
+        "kilómetro"
       ],
       "latitude": null,
       "longitude": null,
-      "location_query": "tramo Santa Cruz – Abapó, Villa Tunari, Cochabamba, Bolivia",
+      "location_query": "Ruta del Residuo y las 7R de la economía circular, Portachuelo, La Paz, Santa Cruz, Bolivia",
       "image_urls": [
-        "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/959161886_1504823268267855_605597298156339648_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=76pfB7P0A-8Q7kNvwEqxBdm&_nc_oc=Ado90TRElXnrpD7DktKhYYrRAF4BKlbTolbponCWsHVmFQxH9TaaQ4P6kYv_XK3GwGY&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=mhq3Oo7fm6xo_PBkbTOnIg&_nc_ss=7f389&oh=00_AQVQJCVtNNL382ojT3KAzbnzuasNCCzrgfndfnoutSPOpA&oe=6B2CFBA7"
+        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V8qGszGFAD8Q7kNvwHA0LHW&_nc_oc=AdoZ3EQ3s4GZ6mV9z1kTgtCedgo5jH3HJN2h0-cQXL3BjdUeEHEB8KEeui_MKDYCE6s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=AZoKgU6lweXl79yGRk4kQg&_nc_ss=7f389&oh=00_AQXLt94pCJzsAZG_PhbCP_TpERCK0Hbq7hK6fwTiNlDJyQ&oe=6B2D5BE0",
+        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=V8qGszGFAD8Q7kNvwHA0LHW&_nc_oc=AdoZ3EQ3s4GZ6mV9z1kTgtCedgo5jH3HJN2h0-cQXL3BjdUeEHEB8KEeui_MKDYCE6s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=mr-XbU6Pgbo_bCPUjJ0NoA&_nc_ss=7f389&oh=00_AQVPNksH-0FumyTOkd_IW_lEwT1HMW-Y60P5be-HL7YCWQ&oe=6B2D5BE0",
+        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V8qGszGFAD8Q7kNvwHA0LHW&_nc_oc=AdoZ3EQ3s4GZ6mV9z1kTgtCedgo5jH3HJN2h0-cQXL3BjdUeEHEB8KEeui_MKDYCE6s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=VjZMBCaWnGbHUFhRj-W8dA&_nc_ss=7f389&oh=00_AQVdsUMTyFStskHR02qmZv5CxH0xvkiXyWdD7UVcrW6Ftw&oe=6B2D5BE0"
       ],
-      "video_url": "https://www.facebook.com/100064395380966/videos/pcb.1626406439515853/1794778718277143?__cft__[0]=AZgQSe7SQ50flYshpnNvIzBu24HqftmAN4EHawSfUjOgtfmDImk5wlZGG8D3jnTbzkxmKbXQO3dJt4UNWT5yhQ2orU7iFlFsAi6sYx2UK2hvGW0SayEkBv10bfp5nOkZiSwPpNGvRHRG1XiXVgjsWbOrNP-0aQ_4Q6YIZGo-ZBwhTXldi8M0a7My22Y&__tn__=*b0H-R",
+      "video_url": null,
       "video_thumbnail_url": null,
-      "video_type": "facebook_video",
+      "video_type": null,
       "is_official": true,
-      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/959161886_1504823268267855_605597298156339648_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=76pfB7P0A-8Q7kNvwEqxBdm&_nc_oc=Ado90TRElXnrpD7DktKhYYrRAF4BKlbTolbponCWsHVmFQxH9TaaQ4P6kYv_XK3GwGY&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=mhq3Oo7fm6xo_PBkbTOnIg&_nc_ss=7f389&oh=00_AQVQJCVtNNL382ojT3KAzbnzuasNCCzrgfndfnoutSPOpA&oe=6B2CFBA7",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V8qGszGFAD8Q7kNvwHA0LHW&_nc_oc=AdoZ3EQ3s4GZ6mV9z1kTgtCedgo5jH3HJN2h0-cQXL3BjdUeEHEB8KEeui_MKDYCE6s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=AZoKgU6lweXl79yGRk4kQg&_nc_ss=7f389&oh=00_AQXLt94pCJzsAZG_PhbCP_TpERCK0Hbq7hK6fwTiNlDJyQ&oe=6B2D5BE0",
       "has_image": true,
-      "has_video": true,
+      "has_video": false,
       "media": {
         "images": [
-          "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/959161886_1504823268267855_605597298156339648_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=76pfB7P0A-8Q7kNvwEqxBdm&_nc_oc=Ado90TRElXnrpD7DktKhYYrRAF4BKlbTolbponCWsHVmFQxH9TaaQ4P6kYv_XK3GwGY&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=mhq3Oo7fm6xo_PBkbTOnIg&_nc_ss=7f389&oh=00_AQVQJCVtNNL382ojT3KAzbnzuasNCCzrgfndfnoutSPOpA&oe=6B2CFBA7"
+          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V8qGszGFAD8Q7kNvwHA0LHW&_nc_oc=AdoZ3EQ3s4GZ6mV9z1kTgtCedgo5jH3HJN2h0-cQXL3BjdUeEHEB8KEeui_MKDYCE6s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=AZoKgU6lweXl79yGRk4kQg&_nc_ss=7f389&oh=00_AQXLt94pCJzsAZG_PhbCP_TpERCK0Hbq7hK6fwTiNlDJyQ&oe=6B2D5BE0",
+          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=V8qGszGFAD8Q7kNvwHA0LHW&_nc_oc=AdoZ3EQ3s4GZ6mV9z1kTgtCedgo5jH3HJN2h0-cQXL3BjdUeEHEB8KEeui_MKDYCE6s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=mr-XbU6Pgbo_bCPUjJ0NoA&_nc_ss=7f389&oh=00_AQVPNksH-0FumyTOkd_IW_lEwT1HMW-Y60P5be-HL7YCWQ&oe=6B2D5BE0",
+          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V8qGszGFAD8Q7kNvwHA0LHW&_nc_oc=AdoZ3EQ3s4GZ6mV9z1kTgtCedgo5jH3HJN2h0-cQXL3BjdUeEHEB8KEeui_MKDYCE6s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=VjZMBCaWnGbHUFhRj-W8dA&_nc_ss=7f389&oh=00_AQVdsUMTyFStskHR02qmZv5CxH0xvkiXyWdD7UVcrW6Ftw&oe=6B2D5BE0"
         ],
-        "main_image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/959161886_1504823268267855_605597298156339648_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=76pfB7P0A-8Q7kNvwEqxBdm&_nc_oc=Ado90TRElXnrpD7DktKhYYrRAF4BKlbTolbponCWsHVmFQxH9TaaQ4P6kYv_XK3GwGY&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=mhq3Oo7fm6xo_PBkbTOnIg&_nc_ss=7f389&oh=00_AQVQJCVtNNL382ojT3KAzbnzuasNCCzrgfndfnoutSPOpA&oe=6B2CFBA7",
-        "videos": [
-          {
-            "url": "https://www.facebook.com/100064395380966/videos/pcb.1626406439515853/1794778718277143?__cft__[0]=AZgQSe7SQ50flYshpnNvIzBu24HqftmAN4EHawSfUjOgtfmDImk5wlZGG8D3jnTbzkxmKbXQO3dJt4UNWT5yhQ2orU7iFlFsAi6sYx2UK2hvGW0SayEkBv10bfp5nOkZiSwPpNGvRHRG1XiXVgjsWbOrNP-0aQ_4Q6YIZGo-ZBwhTXldi8M0a7My22Y&__tn__=*b0H-R",
-            "thumbnail_url": null,
-            "type": "facebook_video",
-            "provider": "facebook",
-            "use_official_embed": true,
-            "source_id": "fb_abc"
-          }
-        ]
+        "main_image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V8qGszGFAD8Q7kNvwHA0LHW&_nc_oc=AdoZ3EQ3s4GZ6mV9z1kTgtCedgo5jH3HJN2h0-cQXL3BjdUeEHEB8KEeui_MKDYCE6s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=AZoKgU6lweXl79yGRk4kQg&_nc_ss=7f389&oh=00_AQXLt94pCJzsAZG_PhbCP_TpERCK0Hbq7hK6fwTiNlDJyQ&oe=6B2D5BE0",
+        "videos": []
       },
       "status_conflict": false,
       "status_evidence": [
         {
           "status": "precaucion",
-          "published_at": null,
-          "source_id": "fb_abc",
-          "source_name": "ABC Carreteras Bolivia",
+          "published_at": "3 h, hace 3 horas, ver comentario",
+          "source_id": "fb_gob_scz",
+          "source_name": "Gobernación de Santa Cruz",
           "tier": 1,
-          "url": "https://www.facebook.com/CarreterasBo/posts/pfbid05oW8HXkxsmcmCnPwx4jo3kdyqffS1F49SDwt92DWQwz7CLZB7tu22gK9y6PGRc7Wl?__cft__[0]=AZgQSe7SQ50flYshpnNvIzBu24HqftmAN4EHawSfUjOgtfmDImk5wlZGG8D3jnTbzkxmKbXQO3dJt4UNWT5yhQ2orU7iFlFsAi6sYx2UK2hvGW0SayEkBv10bfp5nOkZiSwPpNGvRHRG1XiXVgjsWbOrNP-0aQ_4Q6YIZGo-ZBwhTXldi8M0a7My22Y&__tn__=%2CO%2CP-R"
-        }
-      ],
-      "latest_update_at": null,
-      "videos": [
+          "url": "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid035GbTSy1X7xDvAQNh4GgXoZnpwD9FXm7HCiHT58citDqeCWWCsBSokCPYt8FeRG6Xl?__cft__[0]=AZgFwVLUobgrlX_hUXrEo0rk-6QR0dwjcNCokJSCZdeWNzd2Ju6b-fuY80VzFshQgaCiaKjL5w8TdVN_ay_9-aMmhSzbEE0l9Bsyi6lAnwQD6UK6s1C8RwjWhdsrPrtJ1z3FYxLj0JNIcXrZH7ROrW3g-XhJxmDHLgZ0d8-4pOrEEfOqBRq2Or72IEQ&__tn__=%2CO%2CP-R"
+        },
         {
-          "url": "https://www.facebook.com/100064395380966/videos/pcb.1626406439515853/1794778718277143?__cft__[0]=AZgQSe7SQ50flYshpnNvIzBu24HqftmAN4EHawSfUjOgtfmDImk5wlZGG8D3jnTbzkxmKbXQO3dJt4UNWT5yhQ2orU7iFlFsAi6sYx2UK2hvGW0SayEkBv10bfp5nOkZiSwPpNGvRHRG1XiXVgjsWbOrNP-0aQ_4Q6YIZGo-ZBwhTXldi8M0a7My22Y&__tn__=*b0H-R",
-          "thumbnail_url": null,
-          "type": "facebook_video",
-          "provider": "facebook",
-          "use_official_embed": true,
-          "source_id": "fb_abc"
+          "status": "precaucion",
+          "published_at": "3 h, hace 3 horas, ver comentario",
+          "source_id": "fb_gob_scz",
+          "source_name": "Gobernación de Santa Cruz",
+          "tier": 1,
+          "url": "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid035GbTSy1X7xDvAQNh4GgXoZnpwD9FXm7HCiHT58citDqeCWWCsBSokCPYt8FeRG6Xl?comment_id=1106822009048777&__cft__[0]=AZgFwVLUobgrlX_hUXrEo0rk-6QR0dwjcNCokJSCZdeWNzd2Ju6b-fuY80VzFshQgaCiaKjL5w8TdVN_ay_9-aMmhSzbEE0l9Bsyi6lAnwQD6UK6s1C8RwjWhdsrPrtJ1z3FYxLj0JNIcXrZH7ROrW3g-XhJxmDHLgZ0d8-4pOrEEfOqBRq2Or72IEQ&__tn__=R-R"
         }
       ],
+      "latest_update_at": "3 h, hace 3 horas, ver comentario",
+      "videos": [],
       "sources": [
         {
-          "id": "fb_abc",
-          "name": "ABC Carreteras Bolivia",
+          "id": "fb_gob_scz",
+          "name": "Gobernación de Santa Cruz",
           "class": "facebook_official",
           "tier": 1,
-          "page_url": "https://www.facebook.com/CarreterasBo/",
-          "post_url": "https://www.facebook.com/CarreterasBo/posts/pfbid05oW8HXkxsmcmCnPwx4jo3kdyqffS1F49SDwt92DWQwz7CLZB7tu22gK9y6PGRc7Wl?__cft__[0]=AZgQSe7SQ50flYshpnNvIzBu24HqftmAN4EHawSfUjOgtfmDImk5wlZGG8D3jnTbzkxmKbXQO3dJt4UNWT5yhQ2orU7iFlFsAi6sYx2UK2hvGW0SayEkBv10bfp5nOkZiSwPpNGvRHRG1XiXVgjsWbOrNP-0aQ_4Q6YIZGo-ZBwhTXldi8M0a7My22Y&__tn__=%2CO%2CP-R",
-          "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=5mhVAZPKs60Q7kNvwEPW-uk&_nc_oc=AdqOQD8T2NvqeMTyVcxVPrl2Ue44_mV6zj-Q1JrfjV9y-NLvWJ42xZT21pTYImFzRTc&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=tUYFx1-EcqC5pgNqigIORg&_nc_ss=7f389&oh=00_AQXhY50SdRuZkVLM-84wl2vbTET6e_D5c3WOFx-m_y9sXw&oe=6B2CF21B",
-          "published_at": null
+          "page_url": "https://www.facebook.com/GobSantaCruz/",
+          "post_url": "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid035GbTSy1X7xDvAQNh4GgXoZnpwD9FXm7HCiHT58citDqeCWWCsBSokCPYt8FeRG6Xl?__cft__[0]=AZgFwVLUobgrlX_hUXrEo0rk-6QR0dwjcNCokJSCZdeWNzd2Ju6b-fuY80VzFshQgaCiaKjL5w8TdVN_ay_9-aMmhSzbEE0l9Bsyi6lAnwQD6UK6s1C8RwjWhdsrPrtJ1z3FYxLj0JNIcXrZH7ROrW3g-XhJxmDHLgZ0d8-4pOrEEfOqBRq2Or72IEQ&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=28WLu9y88ukQ7kNvwG78v-u&_nc_oc=Adrd28am4DMmfe8xmmRl1HYvSPoo14TqoSmscEJdhovm83_0cjPjr-vYBsgueOjFX-I&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=1QAUbvoGJhoAHJW2ybmYrg&_nc_ss=7f389&oh=00_AQXJz-wT8M_r613e4onSUuu-1LvOXbwgc-QJr4J80A7GXA&oe=6B2D773E",
+          "published_at": "3 h, hace 3 horas, ver comentario"
         }
       ],
       "source_count": 1,
       "verification": "una_fuente",
       "corroborated": false,
       "all_urls": [
-        "https://www.facebook.com/CarreterasBo/posts/pfbid05oW8HXkxsmcmCnPwx4jo3kdyqffS1F49SDwt92DWQwz7CLZB7tu22gK9y6PGRc7Wl?__cft__[0]=AZgQSe7SQ50flYshpnNvIzBu24HqftmAN4EHawSfUjOgtfmDImk5wlZGG8D3jnTbzkxmKbXQO3dJt4UNWT5yhQ2orU7iFlFsAi6sYx2UK2hvGW0SayEkBv10bfp5nOkZiSwPpNGvRHRG1XiXVgjsWbOrNP-0aQ_4Q6YIZGo-ZBwhTXldi8M0a7My22Y&__tn__=%2CO%2CP-R"
+        "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid035GbTSy1X7xDvAQNh4GgXoZnpwD9FXm7HCiHT58citDqeCWWCsBSokCPYt8FeRG6Xl?__cft__[0]=AZgFwVLUobgrlX_hUXrEo0rk-6QR0dwjcNCokJSCZdeWNzd2Ju6b-fuY80VzFshQgaCiaKjL5w8TdVN_ay_9-aMmhSzbEE0l9Bsyi6lAnwQD6UK6s1C8RwjWhdsrPrtJ1z3FYxLj0JNIcXrZH7ROrW3g-XhJxmDHLgZ0d8-4pOrEEfOqBRq2Or72IEQ&__tn__=%2CO%2CP-R",
+        "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid035GbTSy1X7xDvAQNh4GgXoZnpwD9FXm7HCiHT58citDqeCWWCsBSokCPYt8FeRG6Xl?comment_id=1106822009048777&__cft__[0]=AZgFwVLUobgrlX_hUXrEo0rk-6QR0dwjcNCokJSCZdeWNzd2Ju6b-fuY80VzFshQgaCiaKjL5w8TdVN_ay_9-aMmhSzbEE0l9Bsyi6lAnwQD6UK6s1C8RwjWhdsrPrtJ1z3FYxLj0JNIcXrZH7ROrW3g-XhJxmDHLgZ0d8-4pOrEEfOqBRq2Or72IEQ&__tn__=R-R"
       ],
-      "merged_items": 1,
-      "incident_id": "inc_e708a722ad8551",
+      "merged_items": 2,
+      "incident_id": "inc_68261ceafcb777",
       "first_seen_at": "2026-12-19T21:53:37-04:00",
       "history": [
         {
@@ -174,32 +146,32 @@
           "reason": "primera_deteccion",
           "status": "precaucion",
           "lifecycle_status": "activo",
-          "severity": "alta",
+          "severity": "media",
           "closure_scope": null,
           "source_count": 1,
           "sources": [
-            "ABC Carreteras Bolivia"
+            "Gobernación de Santa Cruz"
           ],
-          "url": "https://www.facebook.com/CarreterasBo/posts/pfbid05oW8HXkxsmcmCnPwx4jo3kdyqffS1F49SDwt92DWQwz7CLZB7tu22gK9y6PGRc7Wl?__cft__[0]=AZgQSe7SQ50flYshpnNvIzBu24HqftmAN4EHawSfUjOgtfmDImk5wlZGG8D3jnTbzkxmKbXQO3dJt4UNWT5yhQ2orU7iFlFsAi6sYx2UK2hvGW0SayEkBv10bfp5nOkZiSwPpNGvRHRG1XiXVgjsWbOrNP-0aQ_4Q6YIZGo-ZBwhTXldi8M0a7My22Y&__tn__=%2CO%2CP-R"
+          "url": "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid021R9kGJ5hGhx96VUVKLWcQDvZPAuZfPEYLj42Dw8BhtM6bu7ESynkEGrW5p3S2d3Ml?__cft__[0]=AZibARANxqoFTcKi4qS3lSIfIU3XR0sXm7KGq_l-lxtbtErKL7wZFi-z_1J5agfxrFlZ0Pp6vlxtCnkkfdnt5JYtPdN6PekMlZK5tUCDpaJffv4t-57UYY-1kErrQxZvh20Ek_sLPQR6s7z988ZMECpyBzjBXsSsDOkKJh25Czju8LK4xDeuHE5wnSs&__tn__=%2CO%2CP-R"
         }
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-19T21:53:37-04:00",
+      "last_seen_at": "2026-12-20T04:01:12-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
     {
-      "id": "fa9d566e503a05b3",
+      "id": "f9943c5fdeaaae6e",
       "source_id": "fb_transito_nacional",
       "source_name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
       "source_url": "https://www.facebook.com/bolivia.transito/",
       "source_class": "facebook_official",
       "source_tier": 1,
-      "source_icon_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=hluvuiuL3hkQ7kNvwEhuH0Y&_nc_oc=AdpbvjL11jBEwjC-g2UduPBJkuTo_XJsztF9lOJHX6tKLit9JzVZidmHW3-cnM-PPRQ&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&_nc_gid=6goXkPuejq8XhxSfM8D2RQ&_nc_ss=7f389&oh=00_AQUU3qB8U1v2R8LAGk2TE1L6WUGBEFVFs3uSZwROOsKLXw&oe=6B2CFAEB",
-      "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02yu8LFisBaCra89dF1zaPJQujcKpudfyC1xoJNroTces8ffcSVCDcB5HDjhPRvL9tl?__cft__[0]=AZip_YN_qJ4JjNbbxcD1isF12pLog3i1TiKoW54hcWlY731ReGSbTITIZpbo6oLxWxleXTyLWRCca2GzDTK2HVATi1qMfHjKs1znUm5HQMpT3xb5Obi-6OxXOvGQZcT8XpfZm7t1XyVAxKtQVqOhTeXfwtuT-7sQPvXN-zrsXrsB19iG50Pr4s3cKnE&__tn__=%2CO%2CP-R",
+      "source_icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=hluvuiuL3hkQ7kNvwG6vHOV&_nc_oc=AdrRi5ZjMoD5fPcVYG6SrXQ96gSOHv4rupjLtr9m-lsn747RCupAvl5N1ekF2lxinyY&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=5qw757dS0OLdft54TUmPzw&_nc_ss=7f389&oh=00_AQW5BfNMc6BNjS9rpAG94Jb1fzVprjoKY2gWxAP4jb5SmQ&oe=6B2D6B6B",
+      "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02yu8LFisBaCra89dF1zaPJQujcKpudfyC1xoJNroTces8ffcSVCDcB5HDjhPRvL9tl?__cft__[0]=AZiogeNj91J0nFCrk1wuxEe1YUKSYMLLlES2yqAOwabmpFfhSC_FIaESRZTKMR1BFRZ58-fZ-K3rIT7fuSlLxRGvsXBLKZq7h6tXJNZBv0K5wcKuTOpplUgDpK874gDXFFidkvcKLk8saDTSGnSMMFN5zvCbgRENtZwY5Z4MmWI1XkgaQwKG6dWiYU8&__tn__=%2CO%2CP-R",
       "published_at": null,
-      "scraped_at": "2026-12-19T21:53:37-04:00",
+      "scraped_at": "2026-12-20T04:01:12-04:00",
       "department": "Cochabamba",
       "municipality": "Cochabamba",
       "city": "Cochabamba",
@@ -257,30 +229,30 @@
       "longitude": null,
       "location_query": "Avenida Circunvalación Altura el Mastil, Cochabamba, Bolivia",
       "image_urls": [
-        "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=2N3UGbBn3ooQ7kNvwFWv1iB&_nc_oc=AdpWyqNh0SCvi5EDLfs55I3HqwPYOEt3m9nA1wM9UIvDbyBS5BdF3IMncns0fDf94aI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=tIWOqpgtJVx-OTYjKJqXWw&_nc_ss=7f389&oh=00_AQWDMEwRc0ieLuUWw4M28T56ku9-9deUPs4jFPLMYk1u5Q&oe=6B2D029F",
-        "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=2N3UGbBn3ooQ7kNvwFWv1iB&_nc_oc=AdpWyqNh0SCvi5EDLfs55I3HqwPYOEt3m9nA1wM9UIvDbyBS5BdF3IMncns0fDf94aI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9zkEgYIgDFV_hUcpuE2qDQ&_nc_ss=7f389&oh=00_AQWN8c8TQSJwemHEhDgwd5ZeeOkhP38nPAVBu4y8iVtx4Q&oe=6B2D029F",
-        "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938188341_1508184901497560_2955521536847293419_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=GO2A2HC8am8Q7kNvwG3IKvU&_nc_oc=Adrpu2BQj1JAWcKvjdufEElm4VkHaRGceGNAJg9Bdor_4OtZ-Wq4PeMgUlIwtXAiU5Q&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9zkEgYIgDFV_hUcpuE2qDQ&_nc_ss=7f389&oh=00_AQWBbGHPaO8asxS0iA8WzBJjtI4PAxMFqvp5U7FWtu-8rA&oe=6B2D222E",
-        "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936173326_1508184934830890_1029546846058613422_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qA3bJYKA1ToQ7kNvwEJCBTO&_nc_oc=AdqgaGNE-euT4wrU5Lu1gqiajshlQ3KjOyGhAgr1uvEeopnSCNygDAK0VgulttsnHd4&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9zkEgYIgDFV_hUcpuE2qDQ&_nc_ss=7f389&oh=00_AQWvYaRmxddrRGAa-0EwmI_aEDuWsOcA4vqahNXVQX-puQ&oe=6B2D076C",
-        "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935987732_1508184971497553_8020361698952787032_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8HysBIRgQdUQ7kNvwHVLuIt&_nc_oc=AdpBuZaKW874DSXnLFbbESzT3WDnvajeJYXlnxPAurXG1cbPfYq3mihuQEnrYlElWU8&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9zkEgYIgDFV_hUcpuE2qDQ&_nc_ss=7f389&oh=00_AQWrNmfLG1Ou8tkzodFVcfisp4uVZqCUzs1p2fwlUAgQ9g&oe=6B2D1BCF",
-        "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935411552_1508185008164216_9208303565181248210_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_opNNrPPb_YQ7kNvwEfMBME&_nc_oc=AdpSSDhxWa9Jau5ThLL8fJ1Y6OFhL0JCDnxbjLGQeZm_5WOde1Xr6pU59UrhnJiIUkk&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9zkEgYIgDFV_hUcpuE2qDQ&_nc_ss=7f389&oh=00_AQVTwz-DcqoeDkfaoa5nqSZMXU5qezBvAraYVKPGTOF5Hw&oe=6B2D1201"
+        "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=2N3UGbBn3ooQ7kNvwGEp22i&_nc_oc=Adq0WMMp3EPxkMnGTgJyhdB0X2lYJTanyuc2J2d384mVn3KNbel2HLbBvpx52ihkXEQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=VIeZ0QJQ7P8trEtOWiMrzQ&_nc_ss=7f389&oh=00_AQXpEmPBmbYm3Vbvnlg6Vjc2bmamo0gXtCq4CIKHvf8Q6g&oe=6B2D731F",
+        "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=2N3UGbBn3ooQ7kNvwGEp22i&_nc_oc=Adq0WMMp3EPxkMnGTgJyhdB0X2lYJTanyuc2J2d384mVn3KNbel2HLbBvpx52ihkXEQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=veXZ6bVZYw3YClf62wNsZg&_nc_ss=7f389&oh=00_AQUSLBczveN93XDw650FakLxPUojfcOQyfoDZrrNlbt-6w&oe=6B2D731F",
+        "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938188341_1508184901497560_2955521536847293419_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=GO2A2HC8am8Q7kNvwE8JmsY&_nc_oc=AdpriZq9yJGP1cUapGumXLgCeyYk6MFIRy84NjuMzD9bmWLV2YpC3r_M_uMub1Ek1N8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=veXZ6bVZYw3YClf62wNsZg&_nc_ss=7f389&oh=00_AQWQlEcgZlanSuvB2FIDedXdM1i3WfyVpgmbWN7xsMXOLg&oe=6B2D5A6E",
+        "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936173326_1508184934830890_1029546846058613422_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qA3bJYKA1ToQ7kNvwEDZ6dE&_nc_oc=AdrOhSGMM2L2IbEaSD2lxFaLb9YXz9QUbWgnGgh5ZXUmFhXdhwe8mgVJTQS8ruSJEsI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=veXZ6bVZYw3YClf62wNsZg&_nc_ss=7f389&oh=00_AQWW06dZnlBPKy9G85AtTn8mycDYWVpfrjFUHRR-Qm9lrg&oe=6B2D77EC",
+        "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935987732_1508184971497553_8020361698952787032_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8HysBIRgQdUQ7kNvwHhYG7P&_nc_oc=Ado6NQ-LCu9rFJ91ziol4l5YJd2lQUxahaUPd0NQvmyfmVSDAX2GI4_xGbWw9TmzVQg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=veXZ6bVZYw3YClf62wNsZg&_nc_ss=7f389&oh=00_AQXFqfi8fZcKEpquFoeVxNBxol4AK9GzjrNFE2F-6MsuNw&oe=6B2D540F",
+        "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935411552_1508185008164216_9208303565181248210_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_opNNrPPb_YQ7kNvwFPVKK4&_nc_oc=AdrO-tcNfPeuKfcwwgnn8e52Vwcttz4WlAcpM0LJPNA9FFE23VJPPSKXSAAKjhegaBA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=veXZ6bVZYw3YClf62wNsZg&_nc_ss=7f389&oh=00_AQXEyCyt5p3oiCx0bJpsoJd7mUClLOWZOpz9Py4vySCpEQ&oe=6B2D4A41"
       ],
       "video_url": null,
       "video_thumbnail_url": null,
       "video_type": null,
       "is_official": true,
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=2N3UGbBn3ooQ7kNvwFWv1iB&_nc_oc=AdpWyqNh0SCvi5EDLfs55I3HqwPYOEt3m9nA1wM9UIvDbyBS5BdF3IMncns0fDf94aI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=tIWOqpgtJVx-OTYjKJqXWw&_nc_ss=7f389&oh=00_AQWDMEwRc0ieLuUWw4M28T56ku9-9deUPs4jFPLMYk1u5Q&oe=6B2D029F",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=2N3UGbBn3ooQ7kNvwGEp22i&_nc_oc=Adq0WMMp3EPxkMnGTgJyhdB0X2lYJTanyuc2J2d384mVn3KNbel2HLbBvpx52ihkXEQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=VIeZ0QJQ7P8trEtOWiMrzQ&_nc_ss=7f389&oh=00_AQXpEmPBmbYm3Vbvnlg6Vjc2bmamo0gXtCq4CIKHvf8Q6g&oe=6B2D731F",
       "has_image": true,
       "has_video": false,
       "media": {
         "images": [
-          "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=2N3UGbBn3ooQ7kNvwFWv1iB&_nc_oc=AdpWyqNh0SCvi5EDLfs55I3HqwPYOEt3m9nA1wM9UIvDbyBS5BdF3IMncns0fDf94aI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=tIWOqpgtJVx-OTYjKJqXWw&_nc_ss=7f389&oh=00_AQWDMEwRc0ieLuUWw4M28T56ku9-9deUPs4jFPLMYk1u5Q&oe=6B2D029F",
-          "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=2N3UGbBn3ooQ7kNvwFWv1iB&_nc_oc=AdpWyqNh0SCvi5EDLfs55I3HqwPYOEt3m9nA1wM9UIvDbyBS5BdF3IMncns0fDf94aI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9zkEgYIgDFV_hUcpuE2qDQ&_nc_ss=7f389&oh=00_AQWN8c8TQSJwemHEhDgwd5ZeeOkhP38nPAVBu4y8iVtx4Q&oe=6B2D029F",
-          "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938188341_1508184901497560_2955521536847293419_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=GO2A2HC8am8Q7kNvwG3IKvU&_nc_oc=Adrpu2BQj1JAWcKvjdufEElm4VkHaRGceGNAJg9Bdor_4OtZ-Wq4PeMgUlIwtXAiU5Q&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9zkEgYIgDFV_hUcpuE2qDQ&_nc_ss=7f389&oh=00_AQWBbGHPaO8asxS0iA8WzBJjtI4PAxMFqvp5U7FWtu-8rA&oe=6B2D222E",
-          "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936173326_1508184934830890_1029546846058613422_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qA3bJYKA1ToQ7kNvwEJCBTO&_nc_oc=AdqgaGNE-euT4wrU5Lu1gqiajshlQ3KjOyGhAgr1uvEeopnSCNygDAK0VgulttsnHd4&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9zkEgYIgDFV_hUcpuE2qDQ&_nc_ss=7f389&oh=00_AQWvYaRmxddrRGAa-0EwmI_aEDuWsOcA4vqahNXVQX-puQ&oe=6B2D076C",
-          "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935987732_1508184971497553_8020361698952787032_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8HysBIRgQdUQ7kNvwHVLuIt&_nc_oc=AdpBuZaKW874DSXnLFbbESzT3WDnvajeJYXlnxPAurXG1cbPfYq3mihuQEnrYlElWU8&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9zkEgYIgDFV_hUcpuE2qDQ&_nc_ss=7f389&oh=00_AQWrNmfLG1Ou8tkzodFVcfisp4uVZqCUzs1p2fwlUAgQ9g&oe=6B2D1BCF",
-          "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935411552_1508185008164216_9208303565181248210_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_opNNrPPb_YQ7kNvwEfMBME&_nc_oc=AdpSSDhxWa9Jau5ThLL8fJ1Y6OFhL0JCDnxbjLGQeZm_5WOde1Xr6pU59UrhnJiIUkk&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9zkEgYIgDFV_hUcpuE2qDQ&_nc_ss=7f389&oh=00_AQVTwz-DcqoeDkfaoa5nqSZMXU5qezBvAraYVKPGTOF5Hw&oe=6B2D1201"
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=2N3UGbBn3ooQ7kNvwGEp22i&_nc_oc=Adq0WMMp3EPxkMnGTgJyhdB0X2lYJTanyuc2J2d384mVn3KNbel2HLbBvpx52ihkXEQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=VIeZ0QJQ7P8trEtOWiMrzQ&_nc_ss=7f389&oh=00_AQXpEmPBmbYm3Vbvnlg6Vjc2bmamo0gXtCq4CIKHvf8Q6g&oe=6B2D731F",
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=2N3UGbBn3ooQ7kNvwGEp22i&_nc_oc=Adq0WMMp3EPxkMnGTgJyhdB0X2lYJTanyuc2J2d384mVn3KNbel2HLbBvpx52ihkXEQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=veXZ6bVZYw3YClf62wNsZg&_nc_ss=7f389&oh=00_AQUSLBczveN93XDw650FakLxPUojfcOQyfoDZrrNlbt-6w&oe=6B2D731F",
+          "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938188341_1508184901497560_2955521536847293419_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=GO2A2HC8am8Q7kNvwE8JmsY&_nc_oc=AdpriZq9yJGP1cUapGumXLgCeyYk6MFIRy84NjuMzD9bmWLV2YpC3r_M_uMub1Ek1N8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=veXZ6bVZYw3YClf62wNsZg&_nc_ss=7f389&oh=00_AQWQlEcgZlanSuvB2FIDedXdM1i3WfyVpgmbWN7xsMXOLg&oe=6B2D5A6E",
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936173326_1508184934830890_1029546846058613422_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qA3bJYKA1ToQ7kNvwEDZ6dE&_nc_oc=AdrOhSGMM2L2IbEaSD2lxFaLb9YXz9QUbWgnGgh5ZXUmFhXdhwe8mgVJTQS8ruSJEsI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=veXZ6bVZYw3YClf62wNsZg&_nc_ss=7f389&oh=00_AQWW06dZnlBPKy9G85AtTn8mycDYWVpfrjFUHRR-Qm9lrg&oe=6B2D77EC",
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935987732_1508184971497553_8020361698952787032_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8HysBIRgQdUQ7kNvwHhYG7P&_nc_oc=Ado6NQ-LCu9rFJ91ziol4l5YJd2lQUxahaUPd0NQvmyfmVSDAX2GI4_xGbWw9TmzVQg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=veXZ6bVZYw3YClf62wNsZg&_nc_ss=7f389&oh=00_AQXFqfi8fZcKEpquFoeVxNBxol4AK9GzjrNFE2F-6MsuNw&oe=6B2D540F",
+          "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935411552_1508185008164216_9208303565181248210_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_opNNrPPb_YQ7kNvwFPVKK4&_nc_oc=AdrO-tcNfPeuKfcwwgnn8e52Vwcttz4WlAcpM0LJPNA9FFE23VJPPSKXSAAKjhegaBA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=veXZ6bVZYw3YClf62wNsZg&_nc_ss=7f389&oh=00_AQXEyCyt5p3oiCx0bJpsoJd7mUClLOWZOpz9Py4vySCpEQ&oe=6B2D4A41"
         ],
-        "main_image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=2N3UGbBn3ooQ7kNvwFWv1iB&_nc_oc=AdpWyqNh0SCvi5EDLfs55I3HqwPYOEt3m9nA1wM9UIvDbyBS5BdF3IMncns0fDf94aI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=tIWOqpgtJVx-OTYjKJqXWw&_nc_ss=7f389&oh=00_AQWDMEwRc0ieLuUWw4M28T56ku9-9deUPs4jFPLMYk1u5Q&oe=6B2D029F",
+        "main_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936558348_1508184868164230_1293996842827372719_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1500&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=2N3UGbBn3ooQ7kNvwGEp22i&_nc_oc=Adq0WMMp3EPxkMnGTgJyhdB0X2lYJTanyuc2J2d384mVn3KNbel2HLbBvpx52ihkXEQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=VIeZ0QJQ7P8trEtOWiMrzQ&_nc_ss=7f389&oh=00_AQXpEmPBmbYm3Vbvnlg6Vjc2bmamo0gXtCq4CIKHvf8Q6g&oe=6B2D731F",
         "videos": []
       },
       "status_conflict": false,
@@ -291,7 +263,7 @@
           "source_id": "fb_transito_nacional",
           "source_name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
           "tier": 1,
-          "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02yu8LFisBaCra89dF1zaPJQujcKpudfyC1xoJNroTces8ffcSVCDcB5HDjhPRvL9tl?__cft__[0]=AZip_YN_qJ4JjNbbxcD1isF12pLog3i1TiKoW54hcWlY731ReGSbTITIZpbo6oLxWxleXTyLWRCca2GzDTK2HVATi1qMfHjKs1znUm5HQMpT3xb5Obi-6OxXOvGQZcT8XpfZm7t1XyVAxKtQVqOhTeXfwtuT-7sQPvXN-zrsXrsB19iG50Pr4s3cKnE&__tn__=%2CO%2CP-R"
+          "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02yu8LFisBaCra89dF1zaPJQujcKpudfyC1xoJNroTces8ffcSVCDcB5HDjhPRvL9tl?__cft__[0]=AZiogeNj91J0nFCrk1wuxEe1YUKSYMLLlES2yqAOwabmpFfhSC_FIaESRZTKMR1BFRZ58-fZ-K3rIT7fuSlLxRGvsXBLKZq7h6tXJNZBv0K5wcKuTOpplUgDpK874gDXFFidkvcKLk8saDTSGnSMMFN5zvCbgRENtZwY5Z4MmWI1XkgaQwKG6dWiYU8&__tn__=%2CO%2CP-R"
         }
       ],
       "latest_update_at": null,
@@ -303,8 +275,8 @@
           "class": "facebook_official",
           "tier": 1,
           "page_url": "https://www.facebook.com/bolivia.transito/",
-          "post_url": "https://www.facebook.com/bolivia.transito/posts/pfbid02yu8LFisBaCra89dF1zaPJQujcKpudfyC1xoJNroTces8ffcSVCDcB5HDjhPRvL9tl?__cft__[0]=AZip_YN_qJ4JjNbbxcD1isF12pLog3i1TiKoW54hcWlY731ReGSbTITIZpbo6oLxWxleXTyLWRCca2GzDTK2HVATi1qMfHjKs1znUm5HQMpT3xb5Obi-6OxXOvGQZcT8XpfZm7t1XyVAxKtQVqOhTeXfwtuT-7sQPvXN-zrsXrsB19iG50Pr4s3cKnE&__tn__=%2CO%2CP-R",
-          "icon_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=hluvuiuL3hkQ7kNvwEhuH0Y&_nc_oc=AdpbvjL11jBEwjC-g2UduPBJkuTo_XJsztF9lOJHX6tKLit9JzVZidmHW3-cnM-PPRQ&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&_nc_gid=6goXkPuejq8XhxSfM8D2RQ&_nc_ss=7f389&oh=00_AQUU3qB8U1v2R8LAGk2TE1L6WUGBEFVFs3uSZwROOsKLXw&oe=6B2CFAEB",
+          "post_url": "https://www.facebook.com/bolivia.transito/posts/pfbid02yu8LFisBaCra89dF1zaPJQujcKpudfyC1xoJNroTces8ffcSVCDcB5HDjhPRvL9tl?__cft__[0]=AZiogeNj91J0nFCrk1wuxEe1YUKSYMLLlES2yqAOwabmpFfhSC_FIaESRZTKMR1BFRZ58-fZ-K3rIT7fuSlLxRGvsXBLKZq7h6tXJNZBv0K5wcKuTOpplUgDpK874gDXFFidkvcKLk8saDTSGnSMMFN5zvCbgRENtZwY5Z4MmWI1XkgaQwKG6dWiYU8&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=hluvuiuL3hkQ7kNvwG6vHOV&_nc_oc=AdrRi5ZjMoD5fPcVYG6SrXQ96gSOHv4rupjLtr9m-lsn747RCupAvl5N1ekF2lxinyY&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=5qw757dS0OLdft54TUmPzw&_nc_ss=7f389&oh=00_AQW5BfNMc6BNjS9rpAG94Jb1fzVprjoKY2gWxAP4jb5SmQ&oe=6B2D6B6B",
           "published_at": null
         }
       ],
@@ -312,7 +284,7 @@
       "verification": "una_fuente",
       "corroborated": false,
       "all_urls": [
-        "https://www.facebook.com/bolivia.transito/posts/pfbid02yu8LFisBaCra89dF1zaPJQujcKpudfyC1xoJNroTces8ffcSVCDcB5HDjhPRvL9tl?__cft__[0]=AZip_YN_qJ4JjNbbxcD1isF12pLog3i1TiKoW54hcWlY731ReGSbTITIZpbo6oLxWxleXTyLWRCca2GzDTK2HVATi1qMfHjKs1znUm5HQMpT3xb5Obi-6OxXOvGQZcT8XpfZm7t1XyVAxKtQVqOhTeXfwtuT-7sQPvXN-zrsXrsB19iG50Pr4s3cKnE&__tn__=%2CO%2CP-R"
+        "https://www.facebook.com/bolivia.transito/posts/pfbid02yu8LFisBaCra89dF1zaPJQujcKpudfyC1xoJNroTces8ffcSVCDcB5HDjhPRvL9tl?__cft__[0]=AZiogeNj91J0nFCrk1wuxEe1YUKSYMLLlES2yqAOwabmpFfhSC_FIaESRZTKMR1BFRZ58-fZ-K3rIT7fuSlLxRGvsXBLKZq7h6tXJNZBv0K5wcKuTOpplUgDpK874gDXFFidkvcKLk8saDTSGnSMMFN5zvCbgRENtZwY5Z4MmWI1XkgaQwKG6dWiYU8&__tn__=%2CO%2CP-R"
       ],
       "merged_items": 1,
       "incident_id": "inc_aaedbde63c9bab",
@@ -335,143 +307,7 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-19T21:53:37-04:00",
-      "seen_this_run": true,
-      "history_count": 1
-    },
-    {
-      "id": "fdffb1654ef6a293",
-      "source_id": "fb_gob_scz",
-      "source_name": "Gobernación de Santa Cruz",
-      "source_url": "https://www.facebook.com/GobSantaCruz/",
-      "source_class": "facebook_official",
-      "source_tier": 1,
-      "source_icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=28WLu9y88ukQ7kNvwFZxdev&_nc_oc=Adr6QCXDFJrEUY0cqpM2zs1zqfZHQgJP-Fw58K7QpelRRQzJJmILHbYvjo6NczF8Bjg&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=opWS7sjTOfaHWrcehzvEVA&_nc_ss=7f389&oh=00_AQXOxXlXLs6eM80fVWAfT_Dm7XFTBmXFtT7OTnne0H5cpA&oe=6B2D06BE",
-      "url": "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid021R9kGJ5hGhx96VUVKLWcQDvZPAuZfPEYLj42Dw8BhtM6bu7ESynkEGrW5p3S2d3Ml?__cft__[0]=AZibARANxqoFTcKi4qS3lSIfIU3XR0sXm7KGq_l-lxtbtErKL7wZFi-z_1J5agfxrFlZ0Pp6vlxtCnkkfdnt5JYtPdN6PekMlZK5tUCDpaJffv4t-57UYY-1kErrQxZvh20Ek_sLPQR6s7z988ZMECpyBzjBXsSsDOkKJh25Czju8LK4xDeuHE5wnSs&__tn__=%2CO%2CP-R",
-      "published_at": null,
-      "scraped_at": "2026-12-19T21:53:37-04:00",
-      "department": "Santa Cruz",
-      "municipality": "Portachuelo",
-      "city": "Warnes",
-      "event_type": "accidente",
-      "cause": "obras_mantenimiento",
-      "status": "precaucion",
-      "closure_scope": null,
-      "severity": "media",
-      "confidence": 0.95,
-      "relevance_score": 58,
-      "filter_reasons": [
-        "contexto_vial:2",
-        "evento:accidente",
-        "via_detectada:1",
-        "terminos_viales:6",
-        "accion_social:1",
-        "fuente_oficial_facebook"
-      ],
-      "title": "Secretaría de Desarrollo Sostenible y Medio Ambiente",
-      "description": "LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna... LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de... LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna silvestre debe ser protegida. No podemos normalizar su caza ni su consumo. Protegerla es defender nuestra identidad, nuestros ecosistemas y el legado para las futuras generaciones. LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna silvestre debe ser protegida. No podemos normalizar su caza ni su consumo. Protegerla es defender nuestra identidad, nuestros ecosistemas y el legado para las futuras generaciones. En el marco del proceso de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y DICOPAN, llevó adelante una jornada de inspección y monitoreo en el Chorro San Luis. El trabajo permitió realizar el seguimiento de las condiciones del entorno y verificar los valores naturales del área, reafirmando el compromiso institucional con la conservación y protección de nuestras áreas protegidas. En el marco del proceso de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y DICOPAN, llevó adelante una jornada de inspección y monitoreo en el Chorro San Luis. El trabajo permitió realizar el seguimiento de las condiciones del entorno y verificar los valores naturales del área, reafirmando el compromiso institucional con la conservación y protección de nuestras áreas protegidas. Fantástico lugar , fuí en noviembre. Pero haganle un debido mantenimiento, cuando fuí estaba cómo abandonado y además el caminó debería de acomodarse para que las movilidades puedan llegar hasta la entrada. Ante todo un hermoso lugar, para disfrutar. Que recuerdos más buenos tengo de ese lugar en mi pre adolescencia. Hermoso lugar. prohibido vender el agua felicidades señores.. Belleza nuestra SantaCruz Q lindo lugar Hay q cuidar este hermoso lugar. Dónde queda esto Como parte del proceso anual de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y Dicopan, realizó una inspección y monitoreo en Las Pozas de Santiago de Chiquitos El recorrido abarcó aproximadamente 6 kilómetros desde el ingreso, combinando desplazamientos en movilidad y caminata, con el objetivo de verificar las condiciones del área y fortalecer las acciones de conservación y protección de sus valores naturales. Como parte del proceso anual de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y Dicopan, realizó una inspección y monitoreo en Las Pozas de Santiago de Chiquitos El recorrido abarcó aproximadamente 6 kilómetros desde el ingreso, combinando desplazamientos en movilidad y caminata, con el objetivo de verificar las condiciones del área y fortalecer las acciones de conservación y protección de sus valores naturales. Quien la aya descubierto eso no importa , lo que importa es que existen y son muy hermosas y atractivas De los mejores lugares que tiene Santiago de Chiquitos Que belleza Ludwin Jairo Paz Coimbra vamossss!!! Que belleza gracias por compartir estas maravillas de la naturaleza No sé olviden poner señaléticas, y en cada posa su profundidad así no habrá accidentes, las posas se las ven chicas pero son profundas Hermoso lugar, las pozas de santiago de chiquitos Belleza Fui 2 veces son espectaculares Santiago de Chiquito Las cachuelas Realizamos el cierre del Taller Vacacional “ECOGUARDAS 2026: Pequeños héroes por una Santa Cruz sostenible”, organizado por el Programa de Fortalecimiento y Gestión para la Educación Ambiental, en las instalaciones del Centro de Educación Ambiental (CEA). Durante la clausura, los niños compartieron sus conocimientos mediante el circuito educativo “Hoy yo te enseño”, abordando temas como el manejo responsable de residuos, el cuidado de los bosques y el agua, la protección de la fauna silvestre y la labor de los bomberos forestales. La jornada incluyó la toma de juramento a los nuevos guardianes ambientales, además de la entrega de certificados y pasaportes de Ecoguardas. Realizamos el cierre del Tal",
-      "original_text": "LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna... LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de... LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna silvestre debe ser protegida. No podemos normalizar su caza ni su consumo. Protegerla es defender nuestra identidad, nuestros ecosistemas y el legado para las futuras generaciones. LA FAUNA SILVESTRE ES PATRIMONIO NATURAL DE BOLIVIA Desde la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente de la Gobernación de Santa Cruz, recordamos que nuestra fauna silvestre debe ser protegida. No podemos normalizar su caza ni su consumo. Protegerla es defender nuestra identidad, nuestros ecosistemas y el legado para las futuras generaciones. En el marco del proceso de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y DICOPAN, llevó adelante una jornada de inspección y monitoreo en el Chorro San Luis. El trabajo permitió realizar el seguimiento de las condiciones del entorno y verificar los valores naturales del área, reafirmando el compromiso institucional con la conservación y protección de nuestras áreas protegidas. En el marco del proceso de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y DICOPAN, llevó adelante una jornada de inspección y monitoreo en el Chorro San Luis. El trabajo permitió realizar el seguimiento de las condiciones del entorno y verificar los valores naturales del área, reafirmando el compromiso institucional con la conservación y protección de nuestras áreas protegidas. Fantástico lugar , fuí en noviembre. Pero haganle un debido mantenimiento, cuando fuí estaba cómo abandonado y además el caminó debería de acomodarse para que las movilidades puedan llegar hasta la entrada. Ante todo un hermoso lugar, para disfrutar. Que recuerdos más buenos tengo de ese lugar en mi pre adolescencia. Hermoso lugar. prohibido vender el agua felicidades señores.. Belleza nuestra SantaCruz Q lindo lugar Hay q cuidar este hermoso lugar. Dónde queda esto Como parte del proceso anual de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y Dicopan, realizó una inspección y monitoreo en Las Pozas de Santiago de Chiquitos El recorrido abarcó aproximadamente 6 kilómetros desde el ingreso, combinando desplazamientos en movilidad y caminata, con el objetivo de verificar las condiciones del área y fortalecer las acciones de conservación y protección de sus valores naturales. Como parte del proceso anual de verificación de los servicios ecosistémicos para la certificación internacional FSC, la Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y Dicopan, realizó una inspección y monitoreo en Las Pozas de Santiago de Chiquitos El recorrido abarcó aproximadamente 6 kilómetros desde el ingreso, combinando desplazamientos en movilidad y caminata, con el objetivo de verificar las condiciones del área y fortalecer las acciones de conservación y protección de sus valores naturales. Quien la aya descubierto eso no importa , lo que importa es que existen y son muy hermosas y atractivas De los mejores lugares que tiene Santiago de Chiquitos Que belleza Ludwin Jairo Paz Coimbra vamossss!!! Que belleza gracias por compartir estas maravillas de la naturaleza No sé olviden poner señaléticas, y en cada posa su profundidad así no habrá accidentes, las posas se las ven chicas pero son profundas Hermoso lugar, las pozas de santiago de chiquitos Belleza Fui 2 veces son espectaculares Santiago de Chiquito Las cachuelas Realizamos el cierre del Taller Vacacional “ECOGUARDAS 2026: Pequeños héroes por una Santa Cruz sostenible”, organizado por el Programa de Fortalecimiento y Gestión para la Educación Ambiental, en las instalaciones del Centro de Educación Ambiental (CEA). Durante la clausura, los niños compartieron sus conocimientos mediante el circuito educativo “Hoy yo te enseño”, abordando temas como el manejo responsable de residuos, el cuidado de los bosques y el agua, la protección de la fauna silvestre y la labor de los bomberos forestales. La jornada incluyó la toma de juramento a los nuevos guardianes ambientales, además de la entrega de certificados y pasaportes de Ecoguardas. Realizamos el cierre del Taller Vacacional “ECOGUARDAS 2026: Pequeños héroes por una Santa Cruz sostenible”, organizado por el Programa de Fortalecimiento y Gestión para la Educación Ambiental, en las instalaciones del Centro de Educación Ambiental (CEA). Durante la clausura, los niños compartieron sus conocimientos mediante el circuito educativo “Hoy yo te enseño”, abordando temas como el manejo responsable de residuos, el cuidado de los bosques y el agua, la protección de la fauna silvestre y la labor de los bomberos forestales. La jornada incluyó la toma de juramento a los nuevos guardianes ambientales, además de la entrega de certificados y pasaportes de Ecoguardas. Mis niñas no alcanzaron a agarran cupos Sería bueno una segunda versión MaJo VB es que más entran los hijos de los trabajadores Los cursos son para todos los niños, lo que deben hacer es enviar los datos requeridos lo más pronto posible para asegurar sus cupos, ya que no hay muchos cupos, al menos eso me explicaron y así lo hice y participaron mis 2 hijas , y no soy trabajadora... Ver más Si, yo podía haberlas inscrito pero no alcancé a enviar los datos rápido. Quedaron pocos los cupos abiertos porque estaba muy bueno el contenido del curso La Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y la Dirección de Conservación del Patrimonio Natural (DICOPAN), realizó una inspección y monitoreo en los sitios Motacusito 2 y Paredón San Luis 1, donde se encuentran importantes manifestaciones de arte rupestre con una antigüedad de más de 10.000 años a. C. Este trabajo, desarrollado de manera coordinada como parte del proceso anual de verificación para la certificación internacional FSC, permitió evaluar el estado de conservación de estos espacios y fortalecer las acciones de protección de sus valores culturales y naturales dentro de nuestras áreas protegidas. La Gobernación de Santa Cruz, a través de la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente y la Dirección de Conservación del Patrimonio Natural (DICOPAN), realizó una inspección y monitoreo en los sitios Motacusito 2 y Paredón San Luis 1, donde se encuentran importantes manifestaciones de arte rupestre con una antigüedad de más de 10.000 años a. C. Este trabajo, desarrollado de manera coordinada como parte del proceso anual de verificación para la certificación internacional FSC, permitió evaluar el estado de conservación de estos espacios y fortalecer las acciones de protección de sus valores culturales y naturales dentro de nuestras áreas protegidas. Dindecestan esa autoridades Cuando sabremos los resultados finales de la datación? A las Autoridades de Puerto Suárez, Vayan compañen, no sean cómodos .... después quieren la foto oficial. Y MI PROFE ME GRITABA POR DIBUJAR MAL. Continuando con los cursos de Ecoguardas a través de Dicopan, se enseñó a nuestros niños la importancia de las áreas protegidas y el papel fundamental de los bosques para el cuidado del agua. Además, recorrimos el sendero ecológico para descubrir cómo funcionan las cámaras trampa en el monitoreo de nuestra fauna silvestre. La jornada continuó junto a Direna en el huerto ecológico, donde los participantes aprendieron a elaborar abono natural y a sembrar sus propias semillas. Agradecemos el compromiso de cada equipo que suma esfuerzos en la formación de estas nuevas generaciones. ¡La aventura continúa y nos esperan nuevas misiones ambientales! Continuando con los cursos de Ecoguardas a través de Dicopan, se enseñó a nuestros niños la importancia de las áreas protegidas y el papel fundamental de los bosques para el cuidado del agua. Además, recorrimos el sendero ecológico para descubrir cómo funcionan las cámaras trampa en el monitoreo de nuestra fauna silvestre. La jornada continuó junto a Direna en el huerto ecológico, donde los participantes aprendieron a elaborar abono natural y a sembrar sus propias semillas. Agradecemos el compromiso de cada equipo que suma esfuerzos en la formación de estas nuevas generaciones. ¡La aventura continúa y nos esperan nuevas misiones ambientales! Es muy buena iniciativa, aprenden mucho los niños Lo malo es que se llena los cupos, por qué mayormente están los hijos de los funcionarios Por eso deberán abilitar más cupos Tania Duran Un espacio de diálogo e intercambio de experiencias que reunió a representantes de instituciones públicas, entidades financieras, organizaciones de conservación y actores vinculados a la gestión ambiental. El encuentro contó con la participación de Helvetas, a través del Proyecto PASOS, Fundación Profin, la Universidad Católica, Fundación FSC, además de representantes de diferentes fundaciones, organizaciones no gubernamentales (ONG), líderes comunitarios y especialistas en financiamiento climático. Durante la jornada se abordaron oportunidades, herramientas y mecanismos de financiamiento climático orientados a fortalecer las iniciativas de conservación, impulsar proyectos sostenibles y generar alternativas que permitan proteger el Bosque Chiquitano y sus recursos naturales. Un espacio de diálogo e intercambio de experiencias que reunió a representantes de instituciones públicas, entidades financieras, organizaciones de conservación y actores vinculados a la gestión ambiental. El encuentro contó con la participación de Helvetas, a través del Proyecto PASOS, Fundación Profin, la Universidad Católica, Fundación FSC, además de representantes de diferentes fundaciones, organizaciones no gubernamentales (ONG), líderes comunitarios y especialistas en financiamiento climático. Durante la jornada se abordaron oportunidades, herramientas y mecanismos de financiamiento climático orientados a fortalecer las iniciativas de conservación, impulsar proyectos sostenibles y generar alternativas que permitan proteger el Bosque Chiquitano y sus recursos naturales. Durante esta jornada, niñas y niños iniciaron su formación como Guardianes del Patrimonio Natural de los Cruceños, participando en actividades educativas sobre gestión integral de residuos sólidos, los cuatro colores normativos para la separación en origen, la Ruta del Residuo y las 7R de la economía circular. A través de dinámicas y aprendizajes prácticos, los pequeños fortalecen sus conocimientos y conciencia ambiental, comprendiendo la importancia de adoptar hábitos responsables para cuidar su salud, mantener limpia nuestra ciudad y contribuir a la protección de los bosques, ríos y fauna silvestre. Esta iniciativa, impulsada por la Secretaría Departamental de Desarrollo Sostenible y Medio Ambiente, a través del Programa de Fortalecimiento y Gestión para la Educación Ambiental (PFGEA), busca promover valores y buenas prácticas ambientales desde la niñez, formando nuevas generaciones comprometidas con el cuidado y la conservación de nuestro patrimonio natural. Durante esta jornada, niñas y niños iniciaron su formación como Guardianes del Patrimonio Natural de los Cruceños, participando en actividades educativas sobre gestión integ",
-      "roads": [
-        "Ruta del Residuo y las 7R de la economía circular"
-      ],
-      "places": [],
-      "kilometer_mentions": [],
-      "directions": [
-        "de Conservación del Patrimonio Natural (DICOPAN)",
-        "de Recursos Naturales",
-        "LA FAUNA SILVESTRE ES PATRIMONIO NATUR -> L DE BOLIVIA Desde la Secretaría Departam",
-        "de Desarrollo Sostenible y Medio -> mbiente de la Gobernación de Santa Cruz",
-        "recordamos que nuestra fauna... LA FAUN -> SILVESTRE ES PATRIMONIO NATURAL DE BOLIVI",
-        "Desde la Secretaría Departamental de Des -> rrollo Sostenible y Medio Ambiente de la",
-        "Gobernación de... LA FAUNA SILVESTRE ES P -> TRIMONIO NATURAL DE BOLIVIA Desde la Secr",
-        "Departamental de Des -> rrollo Sostenible y Medio Ambiente de la"
-      ],
-      "alternative_routes": [],
-      "affected_vehicles": [],
-      "time_mentions": [],
-      "keywords": [
-        "paro",
-        "cierre",
-        "accidente",
-        "ruta",
-        "ingreso",
-        "kilómetro"
-      ],
-      "latitude": null,
-      "longitude": null,
-      "location_query": "Ruta del Residuo y las 7R de la economía circular, Portachuelo, Warnes, Santa Cruz, Bolivia",
-      "image_urls": [
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V8qGszGFAD8Q7kNvwGPpWuM&_nc_oc=Ado8DdewbgHPLtHvXzGOYK3iFQFCj_AlIKHyHd1vtoWxQ7MEnB8Iw7WG7JJikqZvN_s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=s1UzWXnaLFK7gmXI5EJE9w&_nc_ss=7f389&oh=00_AQWo5DHdOOBw3_Le6wD8U3ZFEkRezgWJGwxyxlH12pVVEw&oe=6B2CEB60",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=V8qGszGFAD8Q7kNvwGPpWuM&_nc_oc=Ado8DdewbgHPLtHvXzGOYK3iFQFCj_AlIKHyHd1vtoWxQ7MEnB8Iw7WG7JJikqZvN_s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=N2W5pfwvOvu5NhdMsUbYEw&_nc_ss=7f389&oh=00_AQU9LI1IFC1T7Lw6YQVBOk0PdZ9Lq5plyoE6FOkFiLReOw&oe=6B2CEB60"
-      ],
-      "video_url": null,
-      "video_thumbnail_url": null,
-      "video_type": null,
-      "is_official": true,
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V8qGszGFAD8Q7kNvwGPpWuM&_nc_oc=Ado8DdewbgHPLtHvXzGOYK3iFQFCj_AlIKHyHd1vtoWxQ7MEnB8Iw7WG7JJikqZvN_s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=s1UzWXnaLFK7gmXI5EJE9w&_nc_ss=7f389&oh=00_AQWo5DHdOOBw3_Le6wD8U3ZFEkRezgWJGwxyxlH12pVVEw&oe=6B2CEB60",
-      "has_image": true,
-      "has_video": false,
-      "media": {
-        "images": [
-          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V8qGszGFAD8Q7kNvwGPpWuM&_nc_oc=Ado8DdewbgHPLtHvXzGOYK3iFQFCj_AlIKHyHd1vtoWxQ7MEnB8Iw7WG7JJikqZvN_s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=s1UzWXnaLFK7gmXI5EJE9w&_nc_ss=7f389&oh=00_AQWo5DHdOOBw3_Le6wD8U3ZFEkRezgWJGwxyxlH12pVVEw&oe=6B2CEB60",
-          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=V8qGszGFAD8Q7kNvwGPpWuM&_nc_oc=Ado8DdewbgHPLtHvXzGOYK3iFQFCj_AlIKHyHd1vtoWxQ7MEnB8Iw7WG7JJikqZvN_s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=N2W5pfwvOvu5NhdMsUbYEw&_nc_ss=7f389&oh=00_AQU9LI1IFC1T7Lw6YQVBOk0PdZ9Lq5plyoE6FOkFiLReOw&oe=6B2CEB60"
-        ],
-        "main_image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/972155051_1145140274995316_1389559305717894976_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V8qGszGFAD8Q7kNvwGPpWuM&_nc_oc=Ado8DdewbgHPLtHvXzGOYK3iFQFCj_AlIKHyHd1vtoWxQ7MEnB8Iw7WG7JJikqZvN_s&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=s1UzWXnaLFK7gmXI5EJE9w&_nc_ss=7f389&oh=00_AQWo5DHdOOBw3_Le6wD8U3ZFEkRezgWJGwxyxlH12pVVEw&oe=6B2CEB60",
-        "videos": []
-      },
-      "status_conflict": false,
-      "status_evidence": [
-        {
-          "status": "precaucion",
-          "published_at": null,
-          "source_id": "fb_gob_scz",
-          "source_name": "Gobernación de Santa Cruz",
-          "tier": 1,
-          "url": "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid021R9kGJ5hGhx96VUVKLWcQDvZPAuZfPEYLj42Dw8BhtM6bu7ESynkEGrW5p3S2d3Ml?__cft__[0]=AZibARANxqoFTcKi4qS3lSIfIU3XR0sXm7KGq_l-lxtbtErKL7wZFi-z_1J5agfxrFlZ0Pp6vlxtCnkkfdnt5JYtPdN6PekMlZK5tUCDpaJffv4t-57UYY-1kErrQxZvh20Ek_sLPQR6s7z988ZMECpyBzjBXsSsDOkKJh25Czju8LK4xDeuHE5wnSs&__tn__=%2CO%2CP-R"
-        }
-      ],
-      "latest_update_at": null,
-      "videos": [],
-      "sources": [
-        {
-          "id": "fb_gob_scz",
-          "name": "Gobernación de Santa Cruz",
-          "class": "facebook_official",
-          "tier": 1,
-          "page_url": "https://www.facebook.com/GobSantaCruz/",
-          "post_url": "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid021R9kGJ5hGhx96VUVKLWcQDvZPAuZfPEYLj42Dw8BhtM6bu7ESynkEGrW5p3S2d3Ml?__cft__[0]=AZibARANxqoFTcKi4qS3lSIfIU3XR0sXm7KGq_l-lxtbtErKL7wZFi-z_1J5agfxrFlZ0Pp6vlxtCnkkfdnt5JYtPdN6PekMlZK5tUCDpaJffv4t-57UYY-1kErrQxZvh20Ek_sLPQR6s7z988ZMECpyBzjBXsSsDOkKJh25Czju8LK4xDeuHE5wnSs&__tn__=%2CO%2CP-R",
-          "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=28WLu9y88ukQ7kNvwFZxdev&_nc_oc=Adr6QCXDFJrEUY0cqpM2zs1zqfZHQgJP-Fw58K7QpelRRQzJJmILHbYvjo6NczF8Bjg&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=opWS7sjTOfaHWrcehzvEVA&_nc_ss=7f389&oh=00_AQXOxXlXLs6eM80fVWAfT_Dm7XFTBmXFtT7OTnne0H5cpA&oe=6B2D06BE",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "verification": "una_fuente",
-      "corroborated": false,
-      "all_urls": [
-        "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid021R9kGJ5hGhx96VUVKLWcQDvZPAuZfPEYLj42Dw8BhtM6bu7ESynkEGrW5p3S2d3Ml?__cft__[0]=AZibARANxqoFTcKi4qS3lSIfIU3XR0sXm7KGq_l-lxtbtErKL7wZFi-z_1J5agfxrFlZ0Pp6vlxtCnkkfdnt5JYtPdN6PekMlZK5tUCDpaJffv4t-57UYY-1kErrQxZvh20Ek_sLPQR6s7z988ZMECpyBzjBXsSsDOkKJh25Czju8LK4xDeuHE5wnSs&__tn__=%2CO%2CP-R"
-      ],
-      "merged_items": 1,
-      "incident_id": "inc_68261ceafcb777",
-      "first_seen_at": "2026-12-19T21:53:37-04:00",
-      "history": [
-        {
-          "at": "2026-12-19T21:53:37-04:00",
-          "detected_at": "2026-12-19T21:53:37-04:00",
-          "reason": "primera_deteccion",
-          "status": "precaucion",
-          "lifecycle_status": "activo",
-          "severity": "media",
-          "closure_scope": null,
-          "source_count": 1,
-          "sources": [
-            "Gobernación de Santa Cruz"
-          ],
-          "url": "https://www.facebook.com/SecSostenibleymedioambiente/posts/pfbid021R9kGJ5hGhx96VUVKLWcQDvZPAuZfPEYLj42Dw8BhtM6bu7ESynkEGrW5p3S2d3Ml?__cft__[0]=AZibARANxqoFTcKi4qS3lSIfIU3XR0sXm7KGq_l-lxtbtErKL7wZFi-z_1J5agfxrFlZ0Pp6vlxtCnkkfdnt5JYtPdN6PekMlZK5tUCDpaJffv4t-57UYY-1kErrQxZvh20Ek_sLPQR6s7z988ZMECpyBzjBXsSsDOkKJh25Czju8LK4xDeuHE5wnSs&__tn__=%2CO%2CP-R"
-        }
-      ],
-      "lifecycle_status": "activo",
-      "is_active": true,
-      "last_seen_at": "2026-12-19T21:53:37-04:00",
+      "last_seen_at": "2026-12-20T04:01:12-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
@@ -485,7 +321,7 @@
       "source_icon_url": "https://www.gmsantacruz.gob.bo/images/LOGO-DEL-GAMSCS-ok-02.png",
       "url": "https://www.gmsantacruz.gob.bo/Noticias/Detalle/?id=1101",
       "published_at": null,
-      "scraped_at": "2026-12-19T21:53:37-04:00",
+      "scraped_at": "2026-12-20T04:01:12-04:00",
       "department": "Santa Cruz",
       "municipality": "Santa Cruz de la Sierra",
       "city": "Santa Cruz de la Sierra",
@@ -614,7 +450,7 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-19T21:53:37-04:00",
+      "last_seen_at": "2026-12-20T04:01:12-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
@@ -628,7 +464,7 @@
       "source_icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "url": "https://www.abc.gob.bo/",
       "published_at": null,
-      "scraped_at": "2026-12-19T21:53:37-04:00",
+      "scraped_at": "2026-12-20T04:01:12-04:00",
       "department": "La Paz",
       "municipality": "El Alto",
       "city": "Cochabamba",
@@ -787,7 +623,7 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-19T21:53:37-04:00",
+      "last_seen_at": "2026-12-20T04:01:12-04:00",
       "seen_this_run": true,
       "history_count": 2
     },
@@ -801,7 +637,7 @@
       "source_icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "url": "https://www.abc.gob.bo/lista-comunicados-page/",
       "published_at": null,
-      "scraped_at": "2026-12-19T21:53:37-04:00",
+      "scraped_at": "2026-12-20T04:01:12-04:00",
       "department": "Santa Cruz",
       "municipality": "Cochabamba",
       "city": "Cochabamba",
@@ -927,7 +763,292 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-19T21:53:37-04:00",
+      "last_seen_at": "2026-12-20T04:01:12-04:00",
+      "seen_this_run": true,
+      "history_count": 1
+    },
+    {
+      "id": "9bd282d4149824e4",
+      "source_id": "fb_gamscs",
+      "source_name": "Gobierno Autónomo Municipal de Santa Cruz de la Sierra",
+      "source_url": "https://www.facebook.com/gamscs/",
+      "source_class": "facebook_official",
+      "source_tier": 1,
+      "source_icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=nM3tEroVfdEQ7kNvwGOvIeT&_nc_oc=AdrJJRWzHQPpM6lk1z-m_uTYwo1My2FWIjNchl2m1Soc9gywgjMj8QJPZcROMJcA5sg&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=6TnhA8fH7VFFZQdcbgdtGQ&_nc_ss=7f389&oh=00_AQU_FPY5l7iC1l1oWpwwsQzv2g3WzwPHgf0O63iDfseyNg&oe=6B2D61D7",
+      "url": "https://www.facebook.com/gamscs/posts/pfbid0jYBZ5CQGL8rCMN319mFLrSurwk5gDBEANgqizcSso8gdeWiJ89D83fqXpLcM1eZ5l?__cft__[0]=AZgFhTIP8zRXSPvsHPPEtoxeaLYb2bjUBFth9ZWW3gxqRtZWmk8b_CBx_cnd8Vy5ZmUYVHz1PNu3DCAWI0gvkcwgfp_aFmMSqx_IRolNgM7vfT5s0fff__lUjnsPAyhxPNAMN-5neEDs99xTz1y7T5Fgsw4veXPOhhKaJj1Yvfh1eS4dGjrfYB_jFec&__tn__=%2CO%2CP-R",
+      "published_at": null,
+      "scraped_at": "2026-12-20T04:01:12-04:00",
+      "department": "Santa Cruz",
+      "municipality": "Santa Cruz de la Sierra",
+      "city": "Santa Cruz de la Sierra",
+      "event_type": "otro",
+      "cause": "lluvia",
+      "status": "desconocido",
+      "closure_scope": null,
+      "severity": "baja",
+      "confidence": 0.85,
+      "relevance_score": 59,
+      "filter_reasons": [
+        "contexto_vial:6",
+        "via_detectada:4",
+        "terminos_viales:4",
+        "fuente_oficial_facebook"
+      ],
+      "title": "Gobierno Autónomo Municipal de Santa Cruz de la Sierra",
+      "description": "🦟💪 ¡Juntos le hacemos frente al dengue! Este sábado 19 de diciembre, nos movilizamos en el Distrito 10 con una gran minga de limpieza y eliminación de criaderos del mosquito transmisor. ❤️💚 ¡Tu... 🦟💪 ¡Juntos le hacemos frente al dengue! Este sábado 19 de diciembre, nos movilizamos en el Distrito 10 con una gran minga de limpieza y eliminación de... ¡Juntos le hacemos frente al dengue! Este sábado 19 de diciembre, nos movilizamos en el Distrito 10 con una gran minga de limpieza y eliminación de criaderos del mosquito transmisor. ¡Tu participación es clave para cuidar la salud de todos! #SantaCruzDeLaSierra #MingaContraElDengue #Prevención #GAMSC ¡Juntos le hacemos frente al dengue! Este sábado 19 de diciembre, nos movilizamos en el Distrito 10 con una gran minga de limpieza y eliminación de criaderos del mosquito transmisor. ¡Tu participación es clave para cuidar la salud de todos! #SantaCruzDeLaSierra #MingaContraElDengue #Prevención #GAMSC ¡Le hacemos frente al dengue! Este sábado llegamos al Distrito 10 con una gran minga de limpieza y prevención para eliminar criaderos de mosquitos y proteger la salud de nuestras familias. ¡La prevención es tarea de todos! #SantaCruzDeLaSierra #MingaContraElDengue #Prevención ¡Le hacemos frente al dengue! Este sábado llegamos al Distrito 10 con una gran minga de limpieza y prevención para eliminar criaderos de mosquitos y proteger la salud de nuestras familias. ¡La prevención es tarea de todos! #SantaCruzDeLaSierra #MingaContraElDengue #Prevención ¡RECUPERAMOS NUESTROS CANALES DE DRENAJE! Después de años sin mantenimiento, avanzamos con la limpieza del sistema de drenaje de Santa Cruz de la Sierra. Ya alcanzamos el 80 % de avance en la primera fase de limpieza de canales revestidos y proyectamos llegar al 100 % hasta febrero. Canales limpios significan mayor capacidad de desfogue y una ciudad mejor preparada para las lluvias. #CanalesDeDrenaje #SantaCruzDeLaSierra #GAMSCS ¡RECUPERAMOS NUESTROS CANALES DE DRENAJE! Después de años sin mantenimiento, avanzamos con la limpieza del sistema de drenaje de Santa Cruz de la Sierra. Ya alcanzamos el 80 % de avance en la primera fase de limpieza de canales revestidos y proyectamos llegar al 100 % hasta febrero. Canales limpios significan mayor capacidad de desfogue y una ciudad mejor preparada para las lluvias. #CanalesDeDrenaje #SantaCruzDeLaSierra #GAMSCS ¡Pagar puntual también tiene recompensa! En Santa Cruz de la Sierra, los buenos contribuyentes tendrán beneficios especiales. Porque cumplir con tus impuestos merece un reconocimiento. ¡Premiamos tu compromiso con nuestra ciudad! #SantaCruzDeLaSierra #ContribuyentesResponsables ¡Pagar puntual también tiene recompensa! En Santa Cruz de la Sierra, los buenos contribuyentes tendrán beneficios especiales. Porque cumplir con tus impuestos merece un reconocimiento. ¡Premiamos tu compromiso con nuestra ciudad! #SantaCruzDeLaSierra #ContribuyentesResponsables Que el cambio de radicatoria sea gratis y rápido qué buena noticia!!! premio para los puntuales siii Donde es q se paga? Xfavor la direccion Cuántito creen que costo este video Para los puntuales el descuento es casi nada, pero para los deudores es el triple o mas de descuento, mínimo el 50% para los puntuales. No es nada ese descuento Desde que fecha ya se puede cancelar ? Esos descuentos donde salen para llevar directo el dinero y cancelar Dijero p los puntuales hasta mes de febrero eso dijo mamen ahora mamona dice otra cosa ¡Estas vacaciones, la aventura te espera en el Zoológico Municipal! Ven a descubrir, aprender y disfrutar de un encuentro especial con la naturaleza y sus increíbles especies. ¡Prepara a la familia y vive unas vacaciones diferentes, llenas de diversión y aprendizaje! ¡Te esperamos! #ZoológicoMunicipal #SantaCruzDeLaSierra #GAMSCS ¡Estas vacaciones, la aventura te espera en el Zoológico Municipal! Ven a descubrir, aprender y disfrutar de un encuentro especial con la naturaleza y sus increíbles especies. ¡Prepara a la familia y vive unas vacaciones diferentes, llenas de diversión y aprendizaje! ¡Te esperamos! #ZoológicoMunicipal #SantaCruzDeLaSierra #GAMSCS Parque Infantil, IMM-8437 de PlayZone Bolivia, \"Expertos en la creación y desarro de áreas seguras y atractivas para la diversión y entretenimiento de los niños como el disfrute de sus acompañantes\". ¡Buenas noticias! Se amplía el Perdonazo Municipal hasta el 30 de diciembre. Aprovechá esta oportunidad para regularizar tus impuestos y ponerte al día con tus tributos municipales. ¡No dejés pasar esta última oportunidad! #PerdonazoMunicipal #ImpuestosMunicipales #SantaCruzDeLaSierra #GAMSCS ¡Buenas noticias! Se amplía el Perdonazo Municipal hasta el 30 de diciembre. Aprovechá esta oportunidad para regularizar tus impuestos y ponerte al día con tus tributos municipales. ¡No dejés pasar esta última oportunidad! #PerdonazoMunicipal #ImpuestosMunicipales #SantaCruzDeLaSierra #GAMSCS ¡Seguimos trabajando por una ciudad más ordenada y segura! Avanzamos con los traba",
+      "original_text": "🦟💪 ¡Juntos le hacemos frente al dengue! Este sábado 19 de diciembre, nos movilizamos en el Distrito 10 con una gran minga de limpieza y eliminación de criaderos del mosquito transmisor. ❤️💚 ¡Tu... 🦟💪 ¡Juntos le hacemos frente al dengue! Este sábado 19 de diciembre, nos movilizamos en el Distrito 10 con una gran minga de limpieza y eliminación de... ¡Juntos le hacemos frente al dengue! Este sábado 19 de diciembre, nos movilizamos en el Distrito 10 con una gran minga de limpieza y eliminación de criaderos del mosquito transmisor. ¡Tu participación es clave para cuidar la salud de todos! #SantaCruzDeLaSierra #MingaContraElDengue #Prevención #GAMSC ¡Juntos le hacemos frente al dengue! Este sábado 19 de diciembre, nos movilizamos en el Distrito 10 con una gran minga de limpieza y eliminación de criaderos del mosquito transmisor. ¡Tu participación es clave para cuidar la salud de todos! #SantaCruzDeLaSierra #MingaContraElDengue #Prevención #GAMSC ¡Le hacemos frente al dengue! Este sábado llegamos al Distrito 10 con una gran minga de limpieza y prevención para eliminar criaderos de mosquitos y proteger la salud de nuestras familias. ¡La prevención es tarea de todos! #SantaCruzDeLaSierra #MingaContraElDengue #Prevención ¡Le hacemos frente al dengue! Este sábado llegamos al Distrito 10 con una gran minga de limpieza y prevención para eliminar criaderos de mosquitos y proteger la salud de nuestras familias. ¡La prevención es tarea de todos! #SantaCruzDeLaSierra #MingaContraElDengue #Prevención ¡RECUPERAMOS NUESTROS CANALES DE DRENAJE! Después de años sin mantenimiento, avanzamos con la limpieza del sistema de drenaje de Santa Cruz de la Sierra. Ya alcanzamos el 80 % de avance en la primera fase de limpieza de canales revestidos y proyectamos llegar al 100 % hasta febrero. Canales limpios significan mayor capacidad de desfogue y una ciudad mejor preparada para las lluvias. #CanalesDeDrenaje #SantaCruzDeLaSierra #GAMSCS ¡RECUPERAMOS NUESTROS CANALES DE DRENAJE! Después de años sin mantenimiento, avanzamos con la limpieza del sistema de drenaje de Santa Cruz de la Sierra. Ya alcanzamos el 80 % de avance en la primera fase de limpieza de canales revestidos y proyectamos llegar al 100 % hasta febrero. Canales limpios significan mayor capacidad de desfogue y una ciudad mejor preparada para las lluvias. #CanalesDeDrenaje #SantaCruzDeLaSierra #GAMSCS ¡Pagar puntual también tiene recompensa! En Santa Cruz de la Sierra, los buenos contribuyentes tendrán beneficios especiales. Porque cumplir con tus impuestos merece un reconocimiento. ¡Premiamos tu compromiso con nuestra ciudad! #SantaCruzDeLaSierra #ContribuyentesResponsables ¡Pagar puntual también tiene recompensa! En Santa Cruz de la Sierra, los buenos contribuyentes tendrán beneficios especiales. Porque cumplir con tus impuestos merece un reconocimiento. ¡Premiamos tu compromiso con nuestra ciudad! #SantaCruzDeLaSierra #ContribuyentesResponsables Que el cambio de radicatoria sea gratis y rápido qué buena noticia!!! premio para los puntuales siii Donde es q se paga? Xfavor la direccion Cuántito creen que costo este video Para los puntuales el descuento es casi nada, pero para los deudores es el triple o mas de descuento, mínimo el 50% para los puntuales. No es nada ese descuento Desde que fecha ya se puede cancelar ? Esos descuentos donde salen para llevar directo el dinero y cancelar Dijero p los puntuales hasta mes de febrero eso dijo mamen ahora mamona dice otra cosa ¡Estas vacaciones, la aventura te espera en el Zoológico Municipal! Ven a descubrir, aprender y disfrutar de un encuentro especial con la naturaleza y sus increíbles especies. ¡Prepara a la familia y vive unas vacaciones diferentes, llenas de diversión y aprendizaje! ¡Te esperamos! #ZoológicoMunicipal #SantaCruzDeLaSierra #GAMSCS ¡Estas vacaciones, la aventura te espera en el Zoológico Municipal! Ven a descubrir, aprender y disfrutar de un encuentro especial con la naturaleza y sus increíbles especies. ¡Prepara a la familia y vive unas vacaciones diferentes, llenas de diversión y aprendizaje! ¡Te esperamos! #ZoológicoMunicipal #SantaCruzDeLaSierra #GAMSCS Parque Infantil, IMM-8437 de PlayZone Bolivia, \"Expertos en la creación y desarro de áreas seguras y atractivas para la diversión y entretenimiento de los niños como el disfrute de sus acompañantes\". ¡Buenas noticias! Se amplía el Perdonazo Municipal hasta el 30 de diciembre. Aprovechá esta oportunidad para regularizar tus impuestos y ponerte al día con tus tributos municipales. ¡No dejés pasar esta última oportunidad! #PerdonazoMunicipal #ImpuestosMunicipales #SantaCruzDeLaSierra #GAMSCS ¡Buenas noticias! Se amplía el Perdonazo Municipal hasta el 30 de diciembre. Aprovechá esta oportunidad para regularizar tus impuestos y ponerte al día con tus tributos municipales. ¡No dejés pasar esta última oportunidad! #PerdonazoMunicipal #ImpuestosMunicipales #SantaCruzDeLaSierra #GAMSCS ¡Seguimos trabajando por una ciudad más ordenada y segura! Avanzamos con los trabajos de señalización, líneas divisorias de carriles y pasos peatonales en la avenida Cristo Redentor, mejorando la circulación vehicular y brindando mayor seguridad a conductores y peatones. #SeñalizaciónDeVías #AvenidaCristoRedentor #GAMSCS ¡Seguimos trabajando por una ciudad más ordenada y segura! Avanzamos con los trabajos de señalización, líneas divisorias de carriles y pasos peatonales en la avenida Cristo Redentor, mejorando la circulación vehicular y brindando mayor seguridad a conductores y peatones. #SeñalizaciónDeVías #AvenidaCristoRedentor #GAMSCS Mis felicitaciones por el excelente trabajo que está haciendo el gobierno municipal por la ciudad de Santa Cruz..al fin se está viendo cambios y mejoras en nuestra hermosa tierra.. Mejoren su comunicación en las redes Que bueno que utilzen este tipo de pintura. Muchos municipios utilizan pintura común. Xfvor virgen de Cotoca Al fin se acordaron Excelente FELICIDADES Los paso de cebras y cámaras ..que las personas atraviesen sin miedo las calles seguras. .concientización ...que falta mucho pa eso ..pero bueno ...me alegro y buena gestión se está haciendo ¿Y a virgen de Cotoca hasta la tranca ida y vuelta cuando? A ver si lo hacen del octavo anillo y cristo redentor para adelante ¡Estas vacaciones se viven aprendiendo, creando y divirtiéndose! Disfrutá de estas Vacaciones Útiles, una iniciativa para que nuestros niños y jóvenes aprovechen su tiempo libre desarrollando talentos, descubriendo la naturaleza y compartiendo momentos inolvidables. ¡Porque aprender también puede ser divertido! #VacacionesÚtiles #SantaCruzDeLaSierra #GAMSCS ¡Estas vacaciones se viven aprendiendo, creando y divirtiéndose! Disfrutá de estas Vacaciones Útiles, una iniciativa para que nuestros niños y jóvenes aprovechen su tiempo libre desarrollando talentos, descubriendo la naturaleza y compartiendo momentos inolvidables. ¡Porque aprender también puede ser divertido! #VacacionesÚtiles #SantaCruzDeLaSierra #GAMSCS ¡Estas vacaciones, conectate con la naturaleza en el Jardín Botánico! Deslizá el carrusel y conocé todas las actividades que tenemos preparadas para vos. ¡Te esperamos para disfrutar unas vacaciones diferentes! #JardínBotánico #SantaCruzDeLaSierra #GAMSCS ¡Estas vacaciones, conectate con la naturaleza en el Jardín Botánico! Deslizá el carrusel y conocé todas las actividades que tenemos preparadas para vos. ¡Te esperamos para disfrutar unas vacaciones diferentes! #JardínBotánico #SantaCruzDeLaSierra #GAMSCS ¡Más seguridad y menos robos para nuestra ciudad! Estamos reemplazando las tapas metálicas de alcantarillas por tapas de hormigón, una medida para evitar su robo y garantizar mayor seguridad para peatones y conductores. ¡Cuidar nuestra ciudad también es responsabilidad de todos! #TapaAlcantarillas #SantaCruzDeLaSierra #GAMSCS ¡Más seguridad y menos robos para nuestra ciudad! Estamos reemplazando las tapas metálicas de alcantarillas por tapas de hormigón, una medida para evitar su robo y garantizar mayor seguridad para peatones y conductores. ¡Cuidar nuestra ciudad también es responsabilidad de todos! #TapaAlcantarillas #SantaCruzDeLaSierra #GAMSCS Hola, sí, por favor, ¿a qué número se puede hacer la denuncia o informar sobre lugares donde faltan esas tapas o rejillas?, acá por la avenida Suárez Arana, entre 1er y 2do anillo, hay como dos lugares, si es que no son más, por la calle Horacio Ríos, faltan 2 rejillas. El Curichi La Madre te espera para disfrutar, explorar y compartir momentos especiales en familia. Deslizá y mirá las imágenes para conocer cómo ingresar al lugar y disfrutar de tu visita sin inconvenientes. ¡Viví unas vacaciones diferentes, rodeado de naturaleza! #CurichiLaMadre #SantaCruzDeLaSierra #GAMSCS El Curichi La Madre te espera para disfrutar, explorar y compartir momentos especiales en familia. Deslizá y mirá las imágenes para conocer cómo ingresar al lugar y disfrutar de tu visita sin inconvenientes. ¡Viví unas vacaciones diferentes, rodeado de naturaleza! #CurichiLaMadre #SantaCruzDeLaSierra #GAMSCS Un número para más información...y el costo por favor PRECIO DE LA ENTRADA? MAYOR Y MENOR",
+      "roads": [
+        "avenida Cristo Redentor",
+        "anillo y cristo redentor para adelante ¡Estas vacaciones se viven aprendiendo",
+        "avenida Suárez Arana",
+        "calle Horacio Ríos"
+      ],
+      "places": [],
+      "kilometer_mentions": [],
+      "directions": [
+        "Cuántito creen que costo este video Para los puntuales el descuento es casi nada",
+        "Juntos le hacemos frente -> l dengue",
+        "Este sáb -> do 19 de diciembre",
+        "nos movilizamos en el Distrito 10 con un -> gran minga de limpieza y eliminación de c",
+        "del mosquito tr -> nsmisor",
+        "nos movilizamos en el Distrito 10 con un -> gran minga de limpieza y eliminación de",
+        "Tu participación es clave para cuidar l -> salud de todos",
+        "SantaCruzDeL -> Sierra"
+      ],
+      "alternative_routes": [],
+      "affected_vehicles": [],
+      "time_mentions": [],
+      "keywords": [
+        "ruta",
+        "avenida",
+        "calle",
+        "anillo"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "location_query": "avenida Cristo Redentor, Santa Cruz de la Sierra, Santa Cruz, Bolivia",
+      "image_urls": [
+        "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/937961450_1632975632207473_1377761274801418722_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=p600x600&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=dxD4MYgzkKkQ7kNvwGKYoaM&_nc_oc=AdpaHqMUTNG5JfFXuFiFb3D_3njrthXYSZtCPQH-aR1hy8F4RS3ASxoaWt19aNGrOKU&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=5LzkvoGpYcuDHS2stTUyNg&_nc_ss=7f389&oh=00_AQW1R7BlJgMLdebkTRLqoMKz5yJpFEYbWiBI3tA95TfkvA&oe=6B2D67CC",
+        "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/937961450_1632975632207473_1377761274801418722_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=dxD4MYgzkKkQ7kNvwGKYoaM&_nc_oc=AdpaHqMUTNG5JfFXuFiFb3D_3njrthXYSZtCPQH-aR1hy8F4RS3ASxoaWt19aNGrOKU&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=PreSCA3HJWMEdj_ln0Py0A&_nc_ss=7f389&oh=00_AQXECXyvB9SmuvHfHwxoRAhspLK3Dra-vF3CHQtEdpxCRA&oe=6B2D67CC",
+        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936173216_1632975772207459_8119407722132155313_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=xfyxRT6V8isQ7kNvwGJ3oJo&_nc_oc=Adq602XtO6mcO4DrfyBi6IkJjbGyxr7SdYbqxUA-dBYRk54wpvHis0YT3_DG69yG6TA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=PreSCA3HJWMEdj_ln0Py0A&_nc_ss=7f389&oh=00_AQWbMo_Rh0XcTsrE9dEXgGzOZn3kyyuNpRdW6OUdloXOQA&oe=6B2D4B62",
+        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936173372_1632975635540806_1562214656527909866_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=rXgPS1FZsBgQ7kNvwHsC3-U&_nc_oc=AdpBPfA_VTt_vojoLH6RAeam02qW6r1g3BXhH7UZqAzyVweOjjIp7YasXOCG03LpepY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=PreSCA3HJWMEdj_ln0Py0A&_nc_ss=7f389&oh=00_AQXMdhUWJ01EmR-sA2nkIpAjUQBg0FvwwQACxh6F4nUimQ&oe=6B2D5E3E",
+        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/934328571_1632975802207456_52673360208258720_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Pt_S25pGqjQQ7kNvwED9Mi_&_nc_oc=AdpDK54l4UjYbEMnjFRpJ9mlCI1aEmXE7qkoCZkDzcwmfxHbniNk3A0tF-CKV_9Iv2U&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=PreSCA3HJWMEdj_ln0Py0A&_nc_ss=7f389&oh=00_AQWLIRBkGWEi6rN_d92fFXnu4uG_8GQb_PeqMamWVXFcyw&oe=6B2D7606",
+        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937565599_1632975732207463_4666478855510826108_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=s590x590&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_edJdr0xLHgQ7kNvwEyl7mt&_nc_oc=AdruP7tgAksCq4g02cfBNbqnriuK-DpYtO88IVV9zeyx3BcBmDC4zFoOnSmEpeTviy0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=PreSCA3HJWMEdj_ln0Py0A&_nc_ss=7f389&oh=00_AQVfvkofiXJZqjQnhi30GasJLiL4kWC7sV1b_Qvo7hjvAg&oe=6B2D5624"
+      ],
+      "video_url": null,
+      "video_thumbnail_url": null,
+      "video_type": null,
+      "is_official": true,
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/937961450_1632975632207473_1377761274801418722_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=p600x600&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=dxD4MYgzkKkQ7kNvwGKYoaM&_nc_oc=AdpaHqMUTNG5JfFXuFiFb3D_3njrthXYSZtCPQH-aR1hy8F4RS3ASxoaWt19aNGrOKU&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=5LzkvoGpYcuDHS2stTUyNg&_nc_ss=7f389&oh=00_AQW1R7BlJgMLdebkTRLqoMKz5yJpFEYbWiBI3tA95TfkvA&oe=6B2D67CC",
+      "has_image": true,
+      "has_video": false,
+      "media": {
+        "images": [
+          "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/937961450_1632975632207473_1377761274801418722_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=p600x600&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=dxD4MYgzkKkQ7kNvwGKYoaM&_nc_oc=AdpaHqMUTNG5JfFXuFiFb3D_3njrthXYSZtCPQH-aR1hy8F4RS3ASxoaWt19aNGrOKU&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=5LzkvoGpYcuDHS2stTUyNg&_nc_ss=7f389&oh=00_AQW1R7BlJgMLdebkTRLqoMKz5yJpFEYbWiBI3tA95TfkvA&oe=6B2D67CC",
+          "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/937961450_1632975632207473_1377761274801418722_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=dxD4MYgzkKkQ7kNvwGKYoaM&_nc_oc=AdpaHqMUTNG5JfFXuFiFb3D_3njrthXYSZtCPQH-aR1hy8F4RS3ASxoaWt19aNGrOKU&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=PreSCA3HJWMEdj_ln0Py0A&_nc_ss=7f389&oh=00_AQXECXyvB9SmuvHfHwxoRAhspLK3Dra-vF3CHQtEdpxCRA&oe=6B2D67CC",
+          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936173216_1632975772207459_8119407722132155313_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=xfyxRT6V8isQ7kNvwGJ3oJo&_nc_oc=Adq602XtO6mcO4DrfyBi6IkJjbGyxr7SdYbqxUA-dBYRk54wpvHis0YT3_DG69yG6TA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=PreSCA3HJWMEdj_ln0Py0A&_nc_ss=7f389&oh=00_AQWbMo_Rh0XcTsrE9dEXgGzOZn3kyyuNpRdW6OUdloXOQA&oe=6B2D4B62",
+          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936173372_1632975635540806_1562214656527909866_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=rXgPS1FZsBgQ7kNvwHsC3-U&_nc_oc=AdpBPfA_VTt_vojoLH6RAeam02qW6r1g3BXhH7UZqAzyVweOjjIp7YasXOCG03LpepY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=PreSCA3HJWMEdj_ln0Py0A&_nc_ss=7f389&oh=00_AQXMdhUWJ01EmR-sA2nkIpAjUQBg0FvwwQACxh6F4nUimQ&oe=6B2D5E3E",
+          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/934328571_1632975802207456_52673360208258720_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Pt_S25pGqjQQ7kNvwED9Mi_&_nc_oc=AdpDK54l4UjYbEMnjFRpJ9mlCI1aEmXE7qkoCZkDzcwmfxHbniNk3A0tF-CKV_9Iv2U&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=PreSCA3HJWMEdj_ln0Py0A&_nc_ss=7f389&oh=00_AQWLIRBkGWEi6rN_d92fFXnu4uG_8GQb_PeqMamWVXFcyw&oe=6B2D7606",
+          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937565599_1632975732207463_4666478855510826108_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=s590x590&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_edJdr0xLHgQ7kNvwEyl7mt&_nc_oc=AdruP7tgAksCq4g02cfBNbqnriuK-DpYtO88IVV9zeyx3BcBmDC4zFoOnSmEpeTviy0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=PreSCA3HJWMEdj_ln0Py0A&_nc_ss=7f389&oh=00_AQVfvkofiXJZqjQnhi30GasJLiL4kWC7sV1b_Qvo7hjvAg&oe=6B2D5624"
+        ],
+        "main_image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/937961450_1632975632207473_1377761274801418722_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1600&ctp=p600x600&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=dxD4MYgzkKkQ7kNvwGKYoaM&_nc_oc=AdpaHqMUTNG5JfFXuFiFb3D_3njrthXYSZtCPQH-aR1hy8F4RS3ASxoaWt19aNGrOKU&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=5LzkvoGpYcuDHS2stTUyNg&_nc_ss=7f389&oh=00_AQW1R7BlJgMLdebkTRLqoMKz5yJpFEYbWiBI3tA95TfkvA&oe=6B2D67CC",
+        "videos": []
+      },
+      "status_conflict": false,
+      "status_evidence": [
+        {
+          "status": "desconocido",
+          "published_at": null,
+          "source_id": "fb_gamscs",
+          "source_name": "Gobierno Autónomo Municipal de Santa Cruz de la Sierra",
+          "tier": 1,
+          "url": "https://www.facebook.com/gamscs/posts/pfbid0jYBZ5CQGL8rCMN319mFLrSurwk5gDBEANgqizcSso8gdeWiJ89D83fqXpLcM1eZ5l?__cft__[0]=AZgFhTIP8zRXSPvsHPPEtoxeaLYb2bjUBFth9ZWW3gxqRtZWmk8b_CBx_cnd8Vy5ZmUYVHz1PNu3DCAWI0gvkcwgfp_aFmMSqx_IRolNgM7vfT5s0fff__lUjnsPAyhxPNAMN-5neEDs99xTz1y7T5Fgsw4veXPOhhKaJj1Yvfh1eS4dGjrfYB_jFec&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "latest_update_at": null,
+      "videos": [],
+      "sources": [
+        {
+          "id": "fb_gamscs",
+          "name": "Gobierno Autónomo Municipal de Santa Cruz de la Sierra",
+          "class": "facebook_official",
+          "tier": 1,
+          "page_url": "https://www.facebook.com/gamscs/",
+          "post_url": "https://www.facebook.com/gamscs/posts/pfbid0jYBZ5CQGL8rCMN319mFLrSurwk5gDBEANgqizcSso8gdeWiJ89D83fqXpLcM1eZ5l?__cft__[0]=AZgFhTIP8zRXSPvsHPPEtoxeaLYb2bjUBFth9ZWW3gxqRtZWmk8b_CBx_cnd8Vy5ZmUYVHz1PNu3DCAWI0gvkcwgfp_aFmMSqx_IRolNgM7vfT5s0fff__lUjnsPAyhxPNAMN-5neEDs99xTz1y7T5Fgsw4veXPOhhKaJj1Yvfh1eS4dGjrfYB_jFec&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=nM3tEroVfdEQ7kNvwGOvIeT&_nc_oc=AdrJJRWzHQPpM6lk1z-m_uTYwo1My2FWIjNchl2m1Soc9gywgjMj8QJPZcROMJcA5sg&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=6TnhA8fH7VFFZQdcbgdtGQ&_nc_ss=7f389&oh=00_AQU_FPY5l7iC1l1oWpwwsQzv2g3WzwPHgf0O63iDfseyNg&oe=6B2D61D7",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "verification": "una_fuente",
+      "corroborated": false,
+      "all_urls": [
+        "https://www.facebook.com/gamscs/posts/pfbid0jYBZ5CQGL8rCMN319mFLrSurwk5gDBEANgqizcSso8gdeWiJ89D83fqXpLcM1eZ5l?__cft__[0]=AZgFhTIP8zRXSPvsHPPEtoxeaLYb2bjUBFth9ZWW3gxqRtZWmk8b_CBx_cnd8Vy5ZmUYVHz1PNu3DCAWI0gvkcwgfp_aFmMSqx_IRolNgM7vfT5s0fff__lUjnsPAyhxPNAMN-5neEDs99xTz1y7T5Fgsw4veXPOhhKaJj1Yvfh1eS4dGjrfYB_jFec&__tn__=%2CO%2CP-R"
+      ],
+      "merged_items": 1,
+      "incident_id": "inc_13c6d22a8ec6d0",
+      "first_seen_at": "2026-12-19T07:02:35-04:00",
+      "history": [
+        {
+          "at": "2026-12-19T07:02:35-04:00",
+          "detected_at": "2026-12-19T07:02:35-04:00",
+          "reason": "primera_deteccion",
+          "status": "desconocido",
+          "lifecycle_status": "desconocido",
+          "severity": "baja",
+          "closure_scope": null,
+          "source_count": 1,
+          "sources": [
+            "Gobierno Autónomo Municipal de Santa Cruz de la Sierra"
+          ],
+          "url": "https://www.facebook.com/gamscs/posts/pfbid0jYBZ5CQGL8rCMN319mFLrSurwk5gDBEANgqizcSso8gdeWiJ89D83fqXpLcM1eZ5l?__cft__[0]=AZiqEe11ngqIBcCi0u87RHwiVcoDqrljSj8piBA3WeavWwBmdIA_9X3G2XNWFHbUuUH6TxPm654n3qpKCd1Yh0jISHVXL4blV8OJps4mBswnSt5ezsb1O6cd6Dvm8pIcydSSP7AOAkKmrqPxfAxgshJPDiwBNJu1E4QmCnny1NXJAiJU00TMejIAHAk&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "lifecycle_status": "desconocido",
+      "is_active": null,
+      "last_seen_at": "2026-12-20T04:01:12-04:00",
+      "seen_this_run": true,
+      "history_count": 1
+    },
+    {
+      "id": "42a88fb2635ad3e1",
+      "source_id": "fb_eldeber",
+      "source_name": "EL DEBER",
+      "source_url": "https://www.facebook.com/GrupoELDEBER/",
+      "source_class": "media",
+      "source_tier": 3,
+      "source_icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=yBR6cs0DG2cQ7kNvwEV7zNj&_nc_oc=Ado3CLhOD802uDoPskoyNg7CelZbbjz_DgPXu0CbvSVNo6bElT91yhkfpd9JR2vf-BM&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=sO8hSn5zdiup3rX-Wq4tpg&_nc_ss=7f389&oh=00_AQXwHS3-BFcUDYN-VkV3RQ_mlehZSHdT73UFlg-eWFLmjw&oe=6B2D50EF",
+      "url": "https://www.facebook.com/GrupoELDEBER/posts/pfbid0zhykwtYfGzQgwFMQAqrDCvM9YCsjoa5fvz4ED5hfGBPzEtb5t864BgEussBd8Z3el?__cft__[0]=AZjGNgNqZ06oEKoKPZctgLTpOggz1DYz09sgcyEVb2admAuB5Wck_LTvWx8TH1lskTopCYUXgXd8KolY3cJIBbmA_NB4jDFmYCjBF-UYqbGgyqMOEtojyPjbRiOjwTm-Uy7FPv15zV2E9_E4bWS0QSoXibkEMFXkDCBc5T3-aFAiAeRz1dk1ceIpXEA&__tn__=%2CO%2CP-R",
+      "published_at": null,
+      "scraped_at": "2026-12-20T04:01:12-04:00",
+      "department": "Santa Cruz",
+      "municipality": "La Guardia",
+      "city": "La Paz",
+      "event_type": "obras",
+      "cause": "inundacion_riada",
+      "status": "desconocido",
+      "closure_scope": null,
+      "severity": "baja",
+      "confidence": 0.76,
+      "relevance_score": 78,
+      "filter_reasons": [
+        "contexto_vial:6",
+        "evento:obras",
+        "via_detectada:5",
+        "sector_detectado:1",
+        "terminos_viales:5"
+      ],
+      "title": "El proyecto abarca más de 129 kilómetros y forma parte del Programa Multigestión de Conservación Vial 2027-2028, que está en proceso de licitación.",
+      "description": "El proyecto abarca más de 129 kilómetros y forma parte del Programa Multigestión de Conservación Vial 2027-2028, que está en proceso de licitación. La estatal también reportó trabajos de emergencia... El proyecto abarca más de 129 kilómetros y forma parte del Programa Multigestión de Conservación Vial 2027-2028, que está en proceso de licitación. La... El proyecto abarca más de 129 kilómetros y forma parte del Programa Multigestión de Conservación Vial 2027-2028, que está en proceso de licitación. La estatal también reportó trabajos de emergencia en sectores críticos como Tarumá y la quebrada Agua Salada https://eldeber.com.bo/.../abc-preve-invertir-bs-5... Excelente gestión Luis Ernesto Kito Arrazola Alpire La carretera no está tan mal ,pero es bueno mantenerla al 100, Quisiera que se haga también el tramo de abapo al espino. Y pa cuando la doble via Cuánto se robarán. ABC prevé invertir Bs 5 millones en la conservación de la carretera Santa Cruz-Abapó Mmm para carretera La Paz Oruro Ojalá. Para el 2050 Patricia Hurtado Viveros Para una empresa constructora de la familia del pollo LA DOBLE VIA LA PAZ ORURO CUANDO???? Y ma doble via la guardia pa cuando ? Eso seguro alcanza para unos 20 kilómetros La mitad para el partido del gallo y su clan Una marca en la piel con un significado que va mucho más allá de lo estético. Jota Narbaja comparte la historia detrás de su tatuaje y la frase que tiene un lugar especial en su vida. Mira la entrevista completa en nuestro canal de YouTube. #ELDEBER #JotaNarbaja #Bolivia #SonidosDeLaRedacciónED Una marca en la piel con un significado que va mucho más allá de lo estético. Jota Narbaja comparte la historia detrás de su tatuaje y la frase que tiene un lugar especial en su vida. Mira la entrevista completa en nuestro canal de YouTube. #ELDEBER #JotaNarbaja #Bolivia #SonidosDeLaRedacciónED Se tatuó en los pozos con un pitillero??? ESE TATUAJE SE LO HIZO EL MISMO CON UN BOLÍGRAFO EN LA BIBLIA ESTÁ QUE NADIE SE TATUE EL CUERPO Patrice Evra, exjugador del Manchester United, y Carlos Tévez sorprendieron al compartir escenario con el Chaqueño Palavecino e interpretar juntos 'La ley y la trampa', durante un festejo en Los Cardales, Argentina. Evra será uno de los invitados al partido de despedida de Tévez, previsto para este domingo. Infórmate en www.eldeber.com.bo #ELDEBER #PatriceEvra #CarlosTévez #ChaqueñoPalavecino El Canciller Patrice Evra, exjugador del Manchester United, y Carlos Tévez sorprendieron al compartir escenario con el Chaqueño Palavecino e interpretar juntos 'La ley y la trampa', durante un festejo en Los Cardales, Argentina. Evra será uno de los invitados al partido de despedida de Tévez, previsto para este domingo. Infórmate en www.eldeber.com.bo #ELDEBER #PatriceEvra #CarlosTévez #ChaqueñoPalavecino El Canciller Grande..!! Carlitos... Y a q hora muestran a infantino, prensa zurda El alcalde Manuel Saavedra participó de la proyección audiovisual que se realizó en las paredes de la Casa de la Cultura, convirtiendo la Plaza 24 de Septiembre en un espacio de encuentro y entretenimiento familiar https://eldeber.com.bo/.../plaza-irradia-navidad... Y así le estaban hechando palo por el Volvió a renacer Santa Cruz!! Tener un Alcalde que ama su tierra es una bendición Cuando hay amor a su tierra se ven los resultados bravo. Viva SC ahora nos todos hacer nuestra parte concervarla limpia. Que belleza hizo buen trabajo Mamen..Felicidades.. HERMOSOOOOO!!!! Al fin contratan artistas de verdad. Bien Mamén Belleza Quedó divino!! Super el espectáculo!! 100 puntos!!!!! Ese equipo jurídico buscará la liberación de la autoridad judicial, aprehendida tras emitir una resolución de medidas cautelares. La defensa cuestiona el procedimiento y advierte una vulneración de la independencia judicial https://eldeber.com.bo/.../conforman-comision-abogados... Entre bomberos no se pisan la manguera Nuestro sistema procesal tiene una regla muy simple, quien no está de acuerdo con una Resolución simple y llanamente la apela; la Constitución Política del Estado, garantiza el principio de impugnación prevista en el art. 180-II; y, la Fiscalía como pa... Ver más Esa comisión ya quiere morder algo Una raya mas pal tigre...igual no se notará... el Consorcio.....del Famoso VOCAL!!! Sus pinkis jejejej Colegio de abogados tiene que participar Y no hay comisión para Spencer? Q terrible... eso es injerencia, el juez puede disponer la medida cautelar q considere pertinente de acuerdo a los riesgos procesales, procedimiento y conforme a su sano criterio, no está emitiendo una resolución final o sentencia, es susceptible de ap... Ver más El cuarto encuentro de robótica, organizado por el Instituto de Investigaciones Mecánicas y Electromecánicas (IIME) de la universidad estatal Mayor de San Andrés (UMSA), estuvo marcado por la innovación y creatividad en la fabricación de robots https://eldeber.com.bo/.../estudiantes-desafian-aptitudes... La ABC movilizó maquinaria pesada para contener el avance del agua y p",
+      "original_text": "El proyecto abarca más de 129 kilómetros y forma parte del Programa Multigestión de Conservación Vial 2027-2028, que está en proceso de licitación. La estatal también reportó trabajos de emergencia... El proyecto abarca más de 129 kilómetros y forma parte del Programa Multigestión de Conservación Vial 2027-2028, que está en proceso de licitación. La... El proyecto abarca más de 129 kilómetros y forma parte del Programa Multigestión de Conservación Vial 2027-2028, que está en proceso de licitación. La estatal también reportó trabajos de emergencia en sectores críticos como Tarumá y la quebrada Agua Salada https://eldeber.com.bo/.../abc-preve-invertir-bs-5... Excelente gestión Luis Ernesto Kito Arrazola Alpire La carretera no está tan mal ,pero es bueno mantenerla al 100, Quisiera que se haga también el tramo de abapo al espino. Y pa cuando la doble via Cuánto se robarán. ABC prevé invertir Bs 5 millones en la conservación de la carretera Santa Cruz-Abapó Mmm para carretera La Paz Oruro Ojalá. Para el 2050 Patricia Hurtado Viveros Para una empresa constructora de la familia del pollo LA DOBLE VIA LA PAZ ORURO CUANDO???? Y ma doble via la guardia pa cuando ? Eso seguro alcanza para unos 20 kilómetros La mitad para el partido del gallo y su clan Una marca en la piel con un significado que va mucho más allá de lo estético. Jota Narbaja comparte la historia detrás de su tatuaje y la frase que tiene un lugar especial en su vida. Mira la entrevista completa en nuestro canal de YouTube. #ELDEBER #JotaNarbaja #Bolivia #SonidosDeLaRedacciónED Una marca en la piel con un significado que va mucho más allá de lo estético. Jota Narbaja comparte la historia detrás de su tatuaje y la frase que tiene un lugar especial en su vida. Mira la entrevista completa en nuestro canal de YouTube. #ELDEBER #JotaNarbaja #Bolivia #SonidosDeLaRedacciónED Se tatuó en los pozos con un pitillero??? ESE TATUAJE SE LO HIZO EL MISMO CON UN BOLÍGRAFO EN LA BIBLIA ESTÁ QUE NADIE SE TATUE EL CUERPO Patrice Evra, exjugador del Manchester United, y Carlos Tévez sorprendieron al compartir escenario con el Chaqueño Palavecino e interpretar juntos 'La ley y la trampa', durante un festejo en Los Cardales, Argentina. Evra será uno de los invitados al partido de despedida de Tévez, previsto para este domingo. Infórmate en www.eldeber.com.bo #ELDEBER #PatriceEvra #CarlosTévez #ChaqueñoPalavecino El Canciller Patrice Evra, exjugador del Manchester United, y Carlos Tévez sorprendieron al compartir escenario con el Chaqueño Palavecino e interpretar juntos 'La ley y la trampa', durante un festejo en Los Cardales, Argentina. Evra será uno de los invitados al partido de despedida de Tévez, previsto para este domingo. Infórmate en www.eldeber.com.bo #ELDEBER #PatriceEvra #CarlosTévez #ChaqueñoPalavecino El Canciller Grande..!! Carlitos... Y a q hora muestran a infantino, prensa zurda El alcalde Manuel Saavedra participó de la proyección audiovisual que se realizó en las paredes de la Casa de la Cultura, convirtiendo la Plaza 24 de Septiembre en un espacio de encuentro y entretenimiento familiar https://eldeber.com.bo/.../plaza-irradia-navidad... Y así le estaban hechando palo por el Volvió a renacer Santa Cruz!! Tener un Alcalde que ama su tierra es una bendición Cuando hay amor a su tierra se ven los resultados bravo. Viva SC ahora nos todos hacer nuestra parte concervarla limpia. Que belleza hizo buen trabajo Mamen..Felicidades.. HERMOSOOOOO!!!! Al fin contratan artistas de verdad. Bien Mamén Belleza Quedó divino!! Super el espectáculo!! 100 puntos!!!!! Ese equipo jurídico buscará la liberación de la autoridad judicial, aprehendida tras emitir una resolución de medidas cautelares. La defensa cuestiona el procedimiento y advierte una vulneración de la independencia judicial https://eldeber.com.bo/.../conforman-comision-abogados... Entre bomberos no se pisan la manguera Nuestro sistema procesal tiene una regla muy simple, quien no está de acuerdo con una Resolución simple y llanamente la apela; la Constitución Política del Estado, garantiza el principio de impugnación prevista en el art. 180-II; y, la Fiscalía como pa... Ver más Esa comisión ya quiere morder algo Una raya mas pal tigre...igual no se notará... el Consorcio.....del Famoso VOCAL!!! Sus pinkis jejejej Colegio de abogados tiene que participar Y no hay comisión para Spencer? Q terrible... eso es injerencia, el juez puede disponer la medida cautelar q considere pertinente de acuerdo a los riesgos procesales, procedimiento y conforme a su sano criterio, no está emitiendo una resolución final o sentencia, es susceptible de ap... Ver más El cuarto encuentro de robótica, organizado por el Instituto de Investigaciones Mecánicas y Electromecánicas (IIME) de la universidad estatal Mayor de San Andrés (UMSA), estuvo marcado por la innovación y creatividad en la fabricación de robots https://eldeber.com.bo/.../estudiantes-desafian-aptitudes... La ABC movilizó maquinaria pesada para contener el avance del agua y proteger la plataforma vial en el sector de Villa Isora, en Beni. Los trabajos de emergencia buscan evitar daños en la carretera y mantener la circulación https://eldeber.com.bo/.../crecida-rio-mamore-pone-riesgo... La travesía de todos los años Por eso el puente Rio Mamore es muy importante reeeeimportante Todos años lo mismo no cambia nada Un trabajo que transforma espacios y lleva esperanza a quienes más lo necesitan En una nueva edición de En Confianza conoceremos la labor de Pintando Esperanza, una iniciativa que transforma ambientes hospitalarios con arte y color, además de impulsar acciones solidarias para apoyar a pacientes y sus familias. Junto a Marcela Casal, conoceremos más sobre esta labor. Mira la entrevista completa en nuestro canal de YouTube. Miércoles 23 de diciembre | 22:00 Síguelo en vivo por EL DEBER TV, EL DEBER Radio y todas sus plataformas digitales. #ELDEBER #EnConfianzaED #PintandoEsperanza #Bolivia Shalma Pastrana Un trabajo que transforma espacios y lleva esperanza a quienes más lo necesitan En una nueva edición de En Confianza conoceremos la labor de Pintando Esperanza, una iniciativa que transforma ambientes hospitalarios con arte y color, además de impulsar acciones solidarias para apoyar a pacientes y sus familias. Junto a Marcela Casal, conoceremos más sobre esta labor. Miércoles 23 de diciembre | 22:00 Síguelo en vivo por EL DEBER TV, EL DEBER Radio y todas sus plataformas digitales. #ELDEBER #EnConfianzaED #PintandoEsperanza #Bolivia Shalma Pastrana El plazo para la inspección técnica vehicular vence este domingo y la Policía reportó un avance del 70% del parque automotor a cuatro días de la fecha límite https://eldeber.com.bo/.../inspeccion-vehicular-largas... Que lo amplien Lo ampliarán 31 dic",
+      "roads": [
+        "carretera no",
+        "tramo de abapo al espino",
+        "doble via Cuánto se robarán",
+        "carretera Santa Cruz-Abapó Mmm para carretera La Paz Oruro Ojalá",
+        "carretera y mantener la circulación https"
+      ],
+      "places": [
+        "sector de Villa Isora"
+      ],
+      "kilometer_mentions": [],
+      "directions": [
+        "El proyecto abarc -> más de 129 kilómetros y forma parte del P",
+        "Multigestión de Conservación Vi -> l 2027-2028",
+        "que está en proceso de licitación. La est -> tal también reportó trabajos de emergenci",
+        "que está en proceso de licit -> ción. La... El proyecto abarca más de 129",
+        "kilómetros y forma parte del Program -> Multigestión de Conservación Vial 2027-20",
+        "en sectores críticos como Tarumá y l -> quebrada Agua Salada https",
+        "Excelente gestión Luis Ernesto Kito Arr -> zola Alpire La carretera no está tan mal",
+        "pero es bueno mantenerla -> l 100"
+      ],
+      "alternative_routes": [],
+      "affected_vehicles": [],
+      "time_mentions": [
+        "22:00"
+      ],
+      "keywords": [
+        "carretera",
+        "puente",
+        "tramo",
+        "kilómetro",
+        "maquinaria pesada"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "location_query": "carretera no, La Guardia, La Paz, Santa Cruz, Bolivia",
+      "image_urls": [
+        "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/939742803_1751193116356779_1246277887266888741_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=UT-GPxHAGQkQ7kNvwGVHmq9&_nc_oc=AdoxX2awPWaFBAcvTMhEWmIQYhxPoHgUbiOtWkQ0hAp5LgUT-w-3aay6FEN8FXjqf4E&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=po2zyk3FH8z4ph0QY6d7ig&_nc_ss=7f389&oh=00_AQWVBjrCO7xFh38N4cILboTV5PK_weV9OiNivLnOg28uIQ&oe=6B2D5B15",
+        "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/939742803_1751193116356779_1246277887266888741_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UT-GPxHAGQkQ7kNvwGVHmq9&_nc_oc=AdoxX2awPWaFBAcvTMhEWmIQYhxPoHgUbiOtWkQ0hAp5LgUT-w-3aay6FEN8FXjqf4E&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=EBrExR6fnWxEUK98rsJsdA&_nc_ss=7f389&oh=00_AQVP_irzxik3KTE1cBwtKH2YH6BvrCN7fCSz9dDlYdi03g&oe=6B2D5B15"
+      ],
+      "video_url": null,
+      "video_thumbnail_url": null,
+      "video_type": null,
+      "is_official": false,
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/939742803_1751193116356779_1246277887266888741_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=UT-GPxHAGQkQ7kNvwGVHmq9&_nc_oc=AdoxX2awPWaFBAcvTMhEWmIQYhxPoHgUbiOtWkQ0hAp5LgUT-w-3aay6FEN8FXjqf4E&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=po2zyk3FH8z4ph0QY6d7ig&_nc_ss=7f389&oh=00_AQWVBjrCO7xFh38N4cILboTV5PK_weV9OiNivLnOg28uIQ&oe=6B2D5B15",
+      "has_image": true,
+      "has_video": false,
+      "media": {
+        "images": [
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/939742803_1751193116356779_1246277887266888741_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=UT-GPxHAGQkQ7kNvwGVHmq9&_nc_oc=AdoxX2awPWaFBAcvTMhEWmIQYhxPoHgUbiOtWkQ0hAp5LgUT-w-3aay6FEN8FXjqf4E&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=po2zyk3FH8z4ph0QY6d7ig&_nc_ss=7f389&oh=00_AQWVBjrCO7xFh38N4cILboTV5PK_weV9OiNivLnOg28uIQ&oe=6B2D5B15",
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/939742803_1751193116356779_1246277887266888741_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UT-GPxHAGQkQ7kNvwGVHmq9&_nc_oc=AdoxX2awPWaFBAcvTMhEWmIQYhxPoHgUbiOtWkQ0hAp5LgUT-w-3aay6FEN8FXjqf4E&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=EBrExR6fnWxEUK98rsJsdA&_nc_ss=7f389&oh=00_AQVP_irzxik3KTE1cBwtKH2YH6BvrCN7fCSz9dDlYdi03g&oe=6B2D5B15"
+        ],
+        "main_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/939742803_1751193116356779_1246277887266888741_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=UT-GPxHAGQkQ7kNvwGVHmq9&_nc_oc=AdoxX2awPWaFBAcvTMhEWmIQYhxPoHgUbiOtWkQ0hAp5LgUT-w-3aay6FEN8FXjqf4E&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=po2zyk3FH8z4ph0QY6d7ig&_nc_ss=7f389&oh=00_AQWVBjrCO7xFh38N4cILboTV5PK_weV9OiNivLnOg28uIQ&oe=6B2D5B15",
+        "videos": []
+      },
+      "status_conflict": false,
+      "status_evidence": [
+        {
+          "status": "desconocido",
+          "published_at": null,
+          "source_id": "fb_eldeber",
+          "source_name": "EL DEBER",
+          "tier": 3,
+          "url": "https://www.facebook.com/GrupoELDEBER/posts/pfbid0zhykwtYfGzQgwFMQAqrDCvM9YCsjoa5fvz4ED5hfGBPzEtb5t864BgEussBd8Z3el?__cft__[0]=AZjGNgNqZ06oEKoKPZctgLTpOggz1DYz09sgcyEVb2admAuB5Wck_LTvWx8TH1lskTopCYUXgXd8KolY3cJIBbmA_NB4jDFmYCjBF-UYqbGgyqMOEtojyPjbRiOjwTm-Uy7FPv15zV2E9_E4bWS0QSoXibkEMFXkDCBc5T3-aFAiAeRz1dk1ceIpXEA&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "latest_update_at": null,
+      "videos": [],
+      "sources": [
+        {
+          "id": "fb_eldeber",
+          "name": "EL DEBER",
+          "class": "media",
+          "tier": 3,
+          "page_url": "https://www.facebook.com/GrupoELDEBER/",
+          "post_url": "https://www.facebook.com/GrupoELDEBER/posts/pfbid0zhykwtYfGzQgwFMQAqrDCvM9YCsjoa5fvz4ED5hfGBPzEtb5t864BgEussBd8Z3el?__cft__[0]=AZjGNgNqZ06oEKoKPZctgLTpOggz1DYz09sgcyEVb2admAuB5Wck_LTvWx8TH1lskTopCYUXgXd8KolY3cJIBbmA_NB4jDFmYCjBF-UYqbGgyqMOEtojyPjbRiOjwTm-Uy7FPv15zV2E9_E4bWS0QSoXibkEMFXkDCBc5T3-aFAiAeRz1dk1ceIpXEA&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=yBR6cs0DG2cQ7kNvwEV7zNj&_nc_oc=Ado3CLhOD802uDoPskoyNg7CelZbbjz_DgPXu0CbvSVNo6bElT91yhkfpd9JR2vf-BM&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=sO8hSn5zdiup3rX-Wq4tpg&_nc_ss=7f389&oh=00_AQXwHS3-BFcUDYN-VkV3RQ_mlehZSHdT73UFlg-eWFLmjw&oe=6B2D50EF",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "verification": "una_fuente",
+      "corroborated": false,
+      "all_urls": [
+        "https://www.facebook.com/GrupoELDEBER/posts/pfbid0zhykwtYfGzQgwFMQAqrDCvM9YCsjoa5fvz4ED5hfGBPzEtb5t864BgEussBd8Z3el?__cft__[0]=AZjGNgNqZ06oEKoKPZctgLTpOggz1DYz09sgcyEVb2admAuB5Wck_LTvWx8TH1lskTopCYUXgXd8KolY3cJIBbmA_NB4jDFmYCjBF-UYqbGgyqMOEtojyPjbRiOjwTm-Uy7FPv15zV2E9_E4bWS0QSoXibkEMFXkDCBc5T3-aFAiAeRz1dk1ceIpXEA&__tn__=%2CO%2CP-R"
+      ],
+      "merged_items": 1,
+      "incident_id": "inc_fc85928974e587",
+      "first_seen_at": "2026-12-20T04:01:12-04:00",
+      "history": [
+        {
+          "at": "2026-12-20T04:01:12-04:00",
+          "detected_at": "2026-12-20T04:01:12-04:00",
+          "reason": "primera_deteccion",
+          "status": "desconocido",
+          "lifecycle_status": "desconocido",
+          "severity": "baja",
+          "closure_scope": null,
+          "source_count": 1,
+          "sources": [
+            "EL DEBER"
+          ],
+          "url": "https://www.facebook.com/GrupoELDEBER/posts/pfbid0zhykwtYfGzQgwFMQAqrDCvM9YCsjoa5fvz4ED5hfGBPzEtb5t864BgEussBd8Z3el?__cft__[0]=AZjGNgNqZ06oEKoKPZctgLTpOggz1DYz09sgcyEVb2admAuB5Wck_LTvWx8TH1lskTopCYUXgXd8KolY3cJIBbmA_NB4jDFmYCjBF-UYqbGgyqMOEtojyPjbRiOjwTm-Uy7FPv15zV2E9_E4bWS0QSoXibkEMFXkDCBc5T3-aFAiAeRz1dk1ceIpXEA&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "lifecycle_status": "desconocido",
+      "is_active": null,
+      "last_seen_at": "2026-12-20T04:01:12-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
@@ -941,7 +1062,7 @@
       "source_icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "url": "https://www.abc.gob.bo/nota_prensa/el-gobierno-reactiva-con-mas-de-bs-76-5-millones-adicionales-la-obra-de-ampliacion-a-8-carriles-senkata-apacheta-carretera-la-paz-oruro-y-entrega-estudio-de-la-avenida-periferica-en-el-al/",
       "published_at": null,
-      "scraped_at": "2026-12-19T21:53:37-04:00",
+      "scraped_at": "2026-12-20T04:01:12-04:00",
       "department": "La Paz",
       "municipality": "El Alto",
       "city": "La Paz",
@@ -1059,7 +1180,7 @@
       ],
       "lifecycle_status": "desconocido",
       "is_active": null,
-      "last_seen_at": "2026-12-19T21:53:37-04:00",
+      "last_seen_at": "2026-12-20T04:01:12-04:00",
       "seen_this_run": true,
       "history_count": 1
     }
@@ -1074,7 +1195,7 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=5mhVAZPKs60Q7kNvwEPW-uk&_nc_oc=AdqOQD8T2NvqeMTyVcxVPrl2Ue44_mV6zj-Q1JrfjV9y-NLvWJ42xZT21pTYImFzRTc&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=tUYFx1-EcqC5pgNqigIORg&_nc_ss=7f389&oh=00_AQXhY50SdRuZkVLM-84wl2vbTET6e_D5c3WOFx-m_y9sXw&oe=6B2CF21B",
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ulc6mmUnTg8Q7kNvwFdCg5I&_nc_oc=AdrdK3dWf_1UtSCqGaeFfNyvkJW2GU-ebwrQWCBvEkLco_3uxoGskADtEm8sZvSUOek&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=T_J4z8F04PnFJKrOCAS19Q&_nc_ss=7f389&oh=00_AQWcdLh2jxY_TUNDgAwSP7hSzS31VQSxSotZ9feaq43-ew&oe=6B2D629B",
       "status": "ok"
     },
     {
@@ -1086,7 +1207,7 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=hluvuiuL3hkQ7kNvwEhuH0Y&_nc_oc=AdpbvjL11jBEwjC-g2UduPBJkuTo_XJsztF9lOJHX6tKLit9JzVZidmHW3-cnM-PPRQ&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&_nc_gid=6goXkPuejq8XhxSfM8D2RQ&_nc_ss=7f389&oh=00_AQUU3qB8U1v2R8LAGk2TE1L6WUGBEFVFs3uSZwROOsKLXw&oe=6B2CFAEB",
+      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=hluvuiuL3hkQ7kNvwG6vHOV&_nc_oc=AdrRi5ZjMoD5fPcVYG6SrXQ96gSOHv4rupjLtr9m-lsn747RCupAvl5N1ekF2lxinyY&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=5qw757dS0OLdft54TUmPzw&_nc_ss=7f389&oh=00_AQW5BfNMc6BNjS9rpAG94Jb1fzVprjoKY2gWxAP4jb5SmQ&oe=6B2D6B6B",
       "status": "ok"
     },
     {
@@ -1122,8 +1243,8 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/845506952_1548647057282865_4991712260108151286_n.jpg?stp=dst-jpg_tt6&cstp=mx2001x2048&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=cmw_OSB9TUAQ7kNvwEat9Tn&_nc_oc=AdodS-EzlfrH6sXNYtShvKUVMGHUHlV8FsLJLicaswUNecU9InrjmqYxV3aOFPhyIHs&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=KaNQqqJgroBG31E9C5qCpg&_nc_ss=7f389&oh=00_AQWwDG7KdCLhNI9Tr3DYYLDHMMtg-QRRcYrAIjeYeo7bgQ&oe=6B2D0680",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_gobernacion_lapaz",
@@ -1134,7 +1255,7 @@
       "tier": 1,
       "region": "La Paz",
       "city": null,
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/768347805_1502232895265442_2186557397682008895_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=z-1bn7WmnvgQ7kNvwHpBo0J&_nc_oc=AdqDmJaZUqGE3bOD2fNz6QA3sFccneii94zM1KDXkDkOpACD1wfwfaAxRl_aBDcsP0A&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=urzT5kdC62j8EOVnZa0hxg&_nc_ss=7f389&oh=00_AQWdiGGOLjxKW7a-3wkJNuyyNmsiuAHz3rbgHKklaJe1mA&oe=6B2CFF78",
+      "icon_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-1/768347805_1502232895265442_2186557397682008895_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=z-1bn7WmnvgQ7kNvwHD4-aX&_nc_oc=AdoBuCf0xhbreyp8npv4qmalhyhtgqBf0aJAKdlemABt9mlma4urrgQ3sklHbmCNWv8&_nc_zt=24&_nc_ht=scontent-atl3-2.xx&_nc_gid=N5472CBzHefUeuUXn92puQ&_nc_ss=7f389&oh=00_AQU0vUFQiEHeX1joBbhMd4iWXcbeW9gm-9x_av3aaY869w&oe=6B2D6FF8",
       "status": "ok"
     },
     {
@@ -1146,8 +1267,8 @@
       "tier": 1,
       "region": "La Paz",
       "city": "El Alto",
-      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Imp3CKuWreAQ7kNvwH2r4Al&_nc_oc=Adpb4ofvieXK1RHxZOvbpJNpCBmDf2Ui0BUp_iMa58CzxkEyQNP1411hdaFIwjJSnYE&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=ZT_vBLvOCOry-Gc4gDuoyQ&_nc_ss=7f389&oh=00_AQX2rwMUU9JCCY2NBDRK4MbR2ST7OWqCHZPgAulm91cb-Q&oe=6B2D1300",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_gam_cbba",
@@ -1170,8 +1291,8 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": null,
-      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/279669759_364273245744401_480300021015194641_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=QIq_-DIJ9oEQ7kNvwHF7X5M&_nc_oc=AdqNwF-6NNx0siqavlDoofftwNblOCISAKMSUBtygnnIZg3ScLP4srXAK87sZnpHqBk&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=lf1ZgM8J-K_xuR5QQiNy4Q&_nc_ss=7f389&oh=00_AQWdvWlhLpJIa2W6K6B6IhUf3qrdvkL12vf2g1f2s9Mkag&oe=6B2CF997",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_transito_cbba",
@@ -1194,7 +1315,7 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/938411627_1753683729471912_9008669669627821608_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1600&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=et_Lx3BRWWMQ7kNvwHvYKFI&_nc_oc=Adp3OiaUtUnkPmSnViJhtqVz-H701FZogbTSP5wuh3n8yItZDEXPFHqGIBm2ZhuncsI&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=kBzGqmU5MmS9ScuwLAsutA&_nc_ss=7f389&oh=00_AQU7CilS8bnMRvabHeOX45ASNSW_W6dvZkMVPIVE_U5gFg&oe=6B2D0ACF",
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/938411627_1753683729471912_9008669669627821608_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1600&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=et_Lx3BRWWMQ7kNvwECflSk&_nc_oc=Adq0TSfmWzj8Bba9-oSWpm7Q2KtUMXT2SLkPeqcae8HbmHY_x1SzzEUb7foQ3Go8flk&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=M_7QnKdaCkyP6GK6v-zExA&_nc_ss=7f389&oh=00_AQW1TyJvi1-xwFx26VNX4Zi1NTj8z4_eYEdJ__OCtVGYgA&oe=6B2D430F",
       "status": "ok"
     },
     {
@@ -1218,7 +1339,7 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=nM3tEroVfdEQ7kNvwEe7CkQ&_nc_oc=AdpnCQg1YsnZfkcofuZtbmQj7UCdueIsvSLLYbVeS-a6H6GQK4oubgo7mj0XpsTOWZk&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=db8GquNxwIGxVjJA4dhcEA&_nc_ss=7f389&oh=00_AQU66jMTjW3mK0RbV8FDEuuKZwLre1QnKLC35gXgijYnVw&oe=6B2CF157",
+      "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=nM3tEroVfdEQ7kNvwGOvIeT&_nc_oc=AdrJJRWzHQPpM6lk1z-m_uTYwo1My2FWIjNchl2m1Soc9gywgjMj8QJPZcROMJcA5sg&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=6TnhA8fH7VFFZQdcbgdtGQ&_nc_ss=7f389&oh=00_AQU_FPY5l7iC1l1oWpwwsQzv2g3WzwPHgf0O63iDfseyNg&oe=6B2D61D7",
       "status": "ok"
     },
     {
@@ -1230,7 +1351,7 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/696497519_1292090033039124_5001391766428296422_n.jpg?stp=dst-jpg_tt6&cstp=mx1313x1313&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=R9yJeTcft_YQ7kNvwEkQY0-&_nc_oc=AdpyyN97PPNgMuTq8VSZJbmsFtwOFjAFTyXBDw-ZaImjvlwhjKEn-9AMD1u2iVGkYAo&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=dCRvTNTuNSL7NLnLHNoNog&_nc_ss=7f389&oh=00_AQUN5C-AauEJCFlkvVgpF2u3Qc3kdZChbeAYeUE2lFATzA&oe=6B2D1D11",
+      "icon_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/696497519_1292090033039124_5001391766428296422_n.jpg?stp=dst-jpg_tt6&cstp=mx1313x1313&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=R9yJeTcft_YQ7kNvwFA0mY5&_nc_oc=AdrV4Dd2VPm-OEbOC9C3oF2xdWvKRMfFlKJEkIiwYsYkkrgFmrnupkZc3KeP2kVNRCE&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=tr4d7fIr4bfKGDb0JQ8H5A&_nc_ss=7f389&oh=00_AQVH78vGJWIpBLmsyfyKGrv8EcaBXB08hmDrslTdiNKJIw&oe=6B2D5551",
       "status": "ok"
     },
     {
@@ -1242,7 +1363,7 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=28WLu9y88ukQ7kNvwFZxdev&_nc_oc=Adr6QCXDFJrEUY0cqpM2zs1zqfZHQgJP-Fw58K7QpelRRQzJJmILHbYvjo6NczF8Bjg&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=opWS7sjTOfaHWrcehzvEVA&_nc_ss=7f389&oh=00_AQXOxXlXLs6eM80fVWAfT_Dm7XFTBmXFtT7OTnne0H5cpA&oe=6B2D06BE",
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=28WLu9y88ukQ7kNvwG78v-u&_nc_oc=Adrd28am4DMmfe8xmmRl1HYvSPoo14TqoSmscEJdhovm83_0cjPjr-vYBsgueOjFX-I&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=1QAUbvoGJhoAHJW2ybmYrg&_nc_ss=7f389&oh=00_AQXJz-wT8M_r613e4onSUuu-1LvOXbwgc-QJr4J80A7GXA&oe=6B2D773E",
       "status": "ok"
     },
     {
@@ -1338,7 +1459,7 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=udnZg28BYsgQ7kNvwFU01WF&_nc_oc=AdrOk3lTaeuPLU5d9zZH0Ms8fjwnIdsJk4jOHoMWKyq6hjVEMtg0ssXVFjYdZeR9jXM&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_ss=7f389&oh=00_AQXAcqv6dN3bTxM0QTwS_iLLEqlA4awV0K3ioTZM9FR3aw&oe=6B4EB43A",
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=sewgbhP4ZcEQ7kNvwEL3Hc3&_nc_oc=AdpZzg7u94Pu5WtEuiK9Z2tWR3wHLoYAQFR2lFJoZ0xGZ_mRBQ3bsQROa7vqGtAUwjA&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_ss=7f389&oh=00_AQVbvgkcqFHLqdA8FT8IaEIkqoGd_PlAEwv1_8uPCA2I1A&oe=6B4EEC7A",
       "status": "ok"
     },
     {
@@ -1350,7 +1471,7 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=03TqoMEQb48Q7kNvwESZGH_&_nc_oc=AdpcIiPVg1RAkjnSgLSmo_FYKbu_vYLFTO-jItfqVHs-OFg3GNe8tVyoPIRZd-D9uhs&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=wyWw4iweM7WqCD64YgXPNA&_nc_ss=7f389&oh=00_AQWbK9W53GlGpfCT0PFYt26CNd2gZmtaXHDJfXmGhi_V8w&oe=6B2D050D",
+      "icon_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=03TqoMEQb48Q7kNvwE-hKDt&_nc_oc=AdoFmvuKFCCi9Jjjmddje9abcFWh0JWACWrSxVmExDYcOVGFLNA2qfORWbP3XWEwrPo&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Y4306SGxU4D3c9jy1WKYmQ&_nc_ss=7f389&oh=00_AQUDfpnYXH8YAheJYMDn2sJoBNK-vKmCm4NGqy6NEt_cag&oe=6B2D758D",
       "status": "ok"
     },
     {
@@ -1362,8 +1483,8 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/445368692_847415944090863_7823262783277165368_n.jpg?stp=dst-jpg_tt6&cstp=mx800x792&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=UotWzD9pYUIQ7kNvwFC4znI&_nc_oc=AdoLG3NoIT2sBkH6s9KJrwCEdtdN-ud96ynruBawMCFb-UexogustIXb68ax46yK5Hc&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=RWZ0n5CgHjb_bbClLnO6iQ&_nc_ss=7f389&oh=00_AQXL_OgkN5CWibdN-YNjJMnF3Odz-UBO7UvY2STh2p5meQ&oe=6B2D170C",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_rtp",
@@ -1374,7 +1495,7 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=LYJ8leEBrScQ7kNvwG55nWx&_nc_oc=AdrLuPpztly8N15RCy9Lpay_UedF-d1jObCoDfYbB9SI3de5WLnD2Rpjn_1_Zk85S9s&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=eBZA830Y7Ty0MRvLDBHnMA&_nc_ss=7f389&oh=00_AQXWeJOdt0zwXz1AXaKUj7WoB7Xupnjoz7N0oVYNhBuSkA&oe=6B2CF945",
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=LYJ8leEBrScQ7kNvwGLRIWy&_nc_oc=AdrrZEfIHhhF_4ifN1eqvTT5gvCNs5l3njZe1vIwjU6qU-WQGqI1mCdzP7YG7YlSGhA&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=7mv-BD4NwEnu7pcHESaN3A&_nc_ss=7f389&oh=00_AQWaG_cPBVnrDGwaF2A3jPla-I3uSTUl2uXYbSMINQNZ9A&oe=6B2D69C5",
       "status": "ok"
     },
     {
@@ -1398,7 +1519,7 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=A3IS9cFJn9kQ7kNvwEFIBHO&_nc_oc=AdqI3WqLtrcTYs22JnBl_POdrj5PVMjKQc3FLjc0plIgMxhcalxbIznDN3_ygTxuDRg&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=haAa-BAOL8kAczn7_0nLZQ&_nc_ss=7f389&oh=00_AQVcJqPgEBLfoZnMKDABA0pNYucjLbx1UhF4IcWe4SSuoA&oe=6B2D0AA6",
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=A3IS9cFJn9kQ7kNvwG2ASmH&_nc_oc=AdoQ2C0IehcHMhrr4MA-0caqkFgQh5q26Org1qIQLzdCUID0jBfwhAYv8g-qfUyqdM4&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=hTZ6K-DGIR08gLbJHzEbOw&_nc_ss=7f389&oh=00_AQWNvlGQhmdZQZgcXjAXmYbYFc9L3PQLf1uqH3Xt2KUirw&oe=6B2D42E6",
       "status": "ok"
     },
     {
@@ -1410,7 +1531,7 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=yBR6cs0DG2cQ7kNvwHkNhGM&_nc_oc=AdroNMndxBohMTLZjwJnzAWRdJlqrjcXM-PwR7tM9DZ3kcG9fJhpU6C3dlF2SRztUR4&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=pAD71PzLJu_61pmNxnnBtQ&_nc_ss=7f389&oh=00_AQUi6Kd1yYO7aze5ASPwPUsHbdjX8yofnYCmnf4njEmiYg&oe=6B2D18AF",
+      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=yBR6cs0DG2cQ7kNvwEV7zNj&_nc_oc=Ado3CLhOD802uDoPskoyNg7CelZbbjz_DgPXu0CbvSVNo6bElT91yhkfpd9JR2vf-BM&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=sO8hSn5zdiup3rX-Wq4tpg&_nc_ss=7f389&oh=00_AQXwHS3-BFcUDYN-VkV3RQ_mlehZSHdT73UFlg-eWFLmjw&oe=6B2D50EF",
       "status": "ok"
     },
     {
@@ -1422,8 +1543,8 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/671497781_122231114474544446_2152142393396283238_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=z0r65KLIaaQQ7kNvwEOkhbv&_nc_oc=Adp4LniNo6VIG_QcKXHjBX1iDjh7RqxwWoh-f_h0gGCp58-p2D7C7-D-q_TH38MOS88&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=nFS5absDLeVxLflJmJTuCQ&_nc_ss=7f389&oh=00_AQXG8GhM71K0J-YfDfIMnkC5ZutXfEpUnmdGt25UQsn7Yg&oe=6B2D1C41",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_erbol",
@@ -1434,8 +1555,8 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/455193141_907027488130978_7154724612594296265_n.jpg?stp=dst-jpg_tt6&cstp=mx593x593&ctp=s593x593&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=VQf6ubM7YtYQ7kNvwGGeAm7&_nc_oc=Ado8FdY4jH-28LdN8miicvV6t1fV5xw7-yC0_voetAh4F0c4ukxDCyeUIoztU1EVZTg&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=aYe6NuRqJKNFlViF_6cH6Q&_nc_ss=7f389&oh=00_AQUJQqFX8kPlyrUn6Ixbb9pfoZ4K0D9nyTIYPfmbLuzFfg&oe=6B2CED28",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_radio_fides",
@@ -1446,7 +1567,7 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/593818109_1293889389436272_929550741814242582_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=LfKfwZHiqBwQ7kNvwGFmu8x&_nc_oc=AdrJPi3huhi0O-79r4NDr1bnmJVSdfNDITL9ueLm8koG-SDzynJVNzevOtmUaLnDlJA&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=m67DKTVhWykOil3_shuABg&_nc_ss=7f389&oh=00_AQUPZGLP0v5Nutt0Aajd4Xui6ngGyBZS7ijekYLHBAJT1w&oe=6B2D19A2",
+      "icon_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-1/593818109_1293889389436272_929550741814242582_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=LfKfwZHiqBwQ7kNvwGsWPDA&_nc_oc=AdqwKmbHeOP3Re46AevCO3G3QvK8A0zMW4tPqcpDi7Fl-552okxFcVxqAdi75jMI40A&_nc_zt=24&_nc_ht=scontent-atl3-1.xx&_nc_gid=T_1kYgp13suD9pCEZp8N9A&_nc_ss=7f389&oh=00_AQW3yI4GyQleS7MqtglAC0jXWBP3uyQklBohUEMtei6kvg&oe=6B2D51E2",
       "status": "ok"
     },
     {
@@ -1458,8 +1579,8 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/902755443_1180396121052196_5761275687725298277_n.avif?stp=dst-jpg_tt6&cstp=mx753x753&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=bqkkD3H9DpYQ7kNvwGOhoOH&_nc_oc=AdqaZeE3E2302gWlIL0faLPC4wJPeYPPhNTk9nUOFqHsLpEAOb8h_X3kxG_bZiRMEhI&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=jZ6S7HujRUTmA8Rxuhdzyg&_nc_ss=7f389&oh=00_AQWir9mev15B5bVWQHgj6Uji5d8Ez3l35HZPpxBKERGbVw&oe=6B2D0B3F",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_fides_cbba",
@@ -1470,7 +1591,7 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-1/608954805_1753269002592699_8721920969112624285_n.jpg?stp=dst-jpg_tt6&cstp=mx891x779&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=MRmysct3p40Q7kNvwFNrut4&_nc_oc=AdqCx7S-eW45pa_ZWpgKsWbb3-nxReSPzlZC99R3dbC5KC41zoacuyN2HmRw2oUMHok&_nc_zt=24&_nc_ht=scontent-lga3-1.xx&_nc_gid=EtKM0GL7o897W-HpaVwgDQ&_nc_ss=7f389&oh=00_AQUlQa_i2JyEl_GKXAfHTMpIu-Hzw7uFovkTIyawH4TpYQ&oe=6B2D13F7",
+      "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/608954805_1753269002592699_8721920969112624285_n.jpg?stp=dst-jpg_tt6&cstp=mx891x779&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=MRmysct3p40Q7kNvwEiRmzd&_nc_oc=AdpHAIfbngH1gCJ9W1hnEnQRfZLntf9pvcTmWRq8X7BqBbf4ufHkKUsMrPn7lGe3lMI&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=eDqHDymsA73smr6i8-0WBw&_nc_ss=7f389&oh=00_AQXk-tUcmgXswiT-MUSWyoFHWu0GOyGWBThBccaZAmd5pA&oe=6B2D4C37",
       "status": "ok"
     },
     {
@@ -1482,8 +1603,8 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-1/275106952_7178915782179260_4458913939073249228_n.jpg?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=mXTbuR6EEXYQ7kNvwH7zKyV&_nc_oc=AdoRIHtIt8mf2TRJjQmLkgVGSWxYqSAuvuVT8gbcmgmfkcRpsjSXw_5-X9aU2i6VrcQ&_nc_zt=24&_nc_ht=scontent-lga3-1.xx&_nc_gid=gj9VPacJOF1X3itD3ieDEg&_nc_ss=7f389&oh=00_AQXxUqEylq3P24e9_0oOBrsUUW3G0Brqx85yHzpy1D2BVw&oe=6B2D16BD",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_el_diario",
@@ -1494,8 +1615,8 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/339919125_1058763662177679_7324750540752210608_n.jpg?stp=dst-jpg_tt6&cstp=mx839x839&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=khh2FiA8tIoQ7kNvwHeqiNT&_nc_oc=AdrfVpLBdC3ALg34QmH7GURQUV2Jj8jvw7u3gSe7iRFzr728uDxq7eW_LX1vOJYswtY&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=V2BKUcBoBH-ebkutr_rJ0g&_nc_ss=7f389&oh=00_AQWftQqUMKwHOs1aAOsYRXb7UBpxivovz0zkok4SPv9h6g&oe=6B2D1D61",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_abya_yala",
