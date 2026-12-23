@@ -1,183 +1,193 @@
 {
   "schema_version": "3.2-fast",
-  "generated_at": "2026-12-22T21:20:10-04:00",
+  "generated_at": "2026-12-23T03:51:37-04:00",
   "timezone": "America/La_Paz",
   "summary": {
     "facebook_sources": 30,
     "web_sources": 7,
-    "sources_ok": 24,
-    "sources_error": 13,
-    "raw_publications": 33,
-    "vial_publications": 8,
-    "incidents": 7
+    "sources_ok": 25,
+    "sources_error": 12,
+    "raw_publications": 40,
+    "vial_publications": 10,
+    "incidents": 8
   },
   "incidents": [
     {
-      "id": "9db3bcb71980f3e7",
-      "source_id": "fb_transito_nacional",
-      "source_name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
-      "source_url": "https://www.facebook.com/bolivia.transito/",
-      "source_class": "facebook_official",
-      "source_tier": 1,
-      "source_icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=izJbECGZ0WYQ7kNvwFW3TZA&_nc_oc=AdryMTfwVlxS3QdzsWXSma5NKl4_R5gzou2uw1e3GG4fHmnmzXDfdATXJb0TPBxVGA8&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=NrQNB8-38u3wcDzM_zR5hA&_nc_ss=7f389&oh=00_AQUzcxlUaGuJyusMyQJjiRlFrCrnZdfef5FiTVCo3_2LzA&oe=6B30EF6B",
-      "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02R6uaJbT8bCEyNa8mFLoPMBNLUgBF8f5TmLLgmri3zNjtwKfDtMV5xxFEWWsF8RDCl?__cft__[0]=AZhgYW816UsV0PoT27TLpC9AqMfcjL5TABPL5VuqOXJzQn1uoNJWiKlCgweaUsiVQCKwy-wZu5Z2ySd74Qr1WbDp5YiDN9cO1KcdfOrVnPslcD6ZK74w3Jl-HXH5hr5Dt5Wg_PGSgM--ftBYfADWMcTknVgS1WwT1h5QISBCl4w6252XsmQcsoHvVis&__tn__=%2CO%2CP-R",
-      "published_at": null,
-      "scraped_at": "2026-12-22T21:20:10-04:00",
-      "department": "Cochabamba",
+      "id": "9029ef0896167e4b",
+      "source_id": "fb_anf",
+      "source_name": "Agencia de Noticias Fides - ANF",
+      "source_url": "https://www.facebook.com/ANFidesBolivia/",
+      "source_class": "media",
+      "source_tier": 3,
+      "source_icon_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/593884347_1275640727931509_2516368209297954917_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=yiOTynug41QQ7kNvwE54GfA&_nc_oc=AdrnWMMJG1UU737PFHimJwyv5aCcWQlkWjosP2-Fm5qZb8XkBk0bdF2WMw8hE4bV6CI&_nc_zt=24&_nc_ht=scontent-lga3-2.xx&_nc_gid=35ZspuB7U_q6URPkjS0d2A&_nc_ss=7f389&oh=00_AQWRvNob5B51l_zj0RyeqDkzXBhkFuO2dHP0-hoJIPrxdQ&oe=6B3165C1",
+      "url": "https://www.facebook.com/ANFidesBolivia/posts/pfbid0p5P3NZsX4LkUk3vkwLJkvTXMtnsyjbsNN52QxuoRzdLM1jWz4GdoDpoYbVcXNdKol?comment_id=2315571449017392&__cft__[0]=AZhiyaJJimJc5vdIVSr9Ia4BosEpf9nr5VnK6QYeX7DXzg0jbJvbbz1gMlV1OWx61adI-Bp-vqFgNj97d0ht3NGO7CeDW0tX2EO3fphIXScUunBgFRiG7RnKUhDDgLPgJapNfCotvnrWLBKGSERhQ3k_Y_lAnHAtFTthHJTAhQ6erBTRpWW4tnKa_ak&__tn__=R-R",
+      "published_at": "6 h, hace 6 horas, ver comentario",
+      "scraped_at": "2026-12-23T03:51:37-04:00",
+      "department": "La Paz",
       "municipality": "Cochabamba",
       "city": "Cochabamba",
-      "event_type": "accidente",
-      "cause": "accidente",
+      "event_type": "derrumbe",
+      "cause": "derrumbe_deslizamiento",
       "status": "precaucion",
       "closure_scope": null,
-      "severity": "media",
-      "confidence": 0.97,
-      "relevance_score": 83,
+      "severity": "alta",
+      "confidence": 0.88,
+      "relevance_score": 85,
       "filter_reasons": [
-        "contexto_vial:12",
-        "evento:accidente",
+        "contexto_vial:6",
+        "evento:derrumbe",
         "via_detectada:2",
-        "terminos_viales:13",
-        "fuente_oficial_facebook"
+        "sector_detectado:2",
+        "terminos_viales:6"
       ],
-      "title": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
-      "description": "\"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y... \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección... \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial desarrollamos controles estáticos y actividades preventivas en el Parque Tematico. ​Compartimos material informativo y conversamos con conductores, peatones y pasajeros bajo nuestro lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​Sabemos que en estas fechas hay más apuro y circulación en las calles, por eso seguimos trabajando para evitar hechos de tránsito y cuidar la vida de todos. ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial desarrollamos controles estáticos y actividades preventivas en el Parque Tematico. ​Compartimos material informativo y conversamos con conductores, peatones y pasajeros bajo nuestro lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​Sabemos que en estas fechas hay más apuro y circulación en las calles, por eso seguimos trabajando para evitar hechos de tránsito y cuidar la vida de todos. ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño ASISTENCIA A REUNIÓN DE EMERGENCIA Y COORDINACIÓN CON MOVILIDAD URBANA PARA EL ARREGLO DE SEMÁFORO EN LA ROTONDA DE SAN JERÓNIMO ​Este lunes 21 de diciembre, en el marco de la “Operación 200”, personal de la Dirección Departamental de Tránsito, Transporte y Seguridad Vial Tarija (División Servicios Públicos) realizó un servicio extraordinario de coordinación y control vehicular en la rotonda San Jerónimo, junto al director de Movilidad Urbana, Sr. Rodrigo Condori, y su equipo de señalización (Sr. Gustavo Chambi), con el objetivo de restablecer el semáforo afectado por un hecho de tránsito y planificar la señalización vial del sector. ​En atención a la denuncia de los vecinos del barrio San Jerónimo, efectivos de Tránsito realizaron cortes y regulación vehicular en horas pico. Agradecemos la comprensión de conductores y peatones mientras se ejecutan estos trabajos de seguridad vial. ​#PolicíaBoliviana #TránsitoTarija #SeguridadVial #Operación200 #Tarija ASISTENCIA A REUNIÓN DE EMERGENCIA Y COORDINACIÓN CON MOVILIDAD URBANA PARA EL ARREGLO DE SEMÁFORO EN LA ROTONDA DE SAN JERÓNIMO ​Este lunes 21 de diciembre, en el marco de la “Operación 200”, personal de la Dirección Departamental de Tránsito, Transporte y Seguridad Vial Tarija (División Servicios Públicos) realizó un servicio extraordinario de coordinación y control vehicular en la rotonda San Jerónimo, junto al director de Movilidad Urbana, Sr. Rodrigo Condori, y su equipo de señalización (Sr. Gustavo Chambi), con el objetivo de restablecer el semáforo afectado por un hecho de tránsito y planificar la señalización vial del sector. ​En atención a la denuncia de los vecinos del barrio San Jerónimo, efectivos de Tránsito realizaron cortes y regulación vehicular en horas pico. Agradecemos la comprensión de conductores y peatones mientras se ejecutan estos trabajos de seguridad vial. ​#PolicíaBoliviana #TránsitoTarija #SeguridadVial #Operación200 #Tarija \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​Arrancamos la semana de Navidad firmes en la prevención. Hoy lunes 21 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Tarija desarrollamos controles estáticos y actividades preventivas en la Avenida Circunvalación altura bosquesillo. Seguimos entregando material informativo y dialogando con la ciudadanía bajo el lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​A pocos días de las fiestas, el movimiento en las calles aumenta, por eso nuestro compromiso es claro, prevenir hechos de tránsito y proteger la vida de todos en las vías. ​¡Gracias a quienes se suman día a día a construir una Tarija más segura! ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño ​Arrancamos la semana de Navidad firmes en la prevención. Hoy lunes 21 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Tarija desarrollamos controles estáticos y actividades preventivas en la Avenida Circunvalación altura bosquesillo. Seguimos entregando material informativo y dialogando con la ciudadanía bajo el lema \"Soy un Conductor,",
-      "original_text": "\"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y... \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección... \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial desarrollamos controles estáticos y actividades preventivas en el Parque Tematico. ​Compartimos material informativo y conversamos con conductores, peatones y pasajeros bajo nuestro lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​Sabemos que en estas fechas hay más apuro y circulación en las calles, por eso seguimos trabajando para evitar hechos de tránsito y cuidar la vida de todos. ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial desarrollamos controles estáticos y actividades preventivas en el Parque Tematico. ​Compartimos material informativo y conversamos con conductores, peatones y pasajeros bajo nuestro lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​Sabemos que en estas fechas hay más apuro y circulación en las calles, por eso seguimos trabajando para evitar hechos de tránsito y cuidar la vida de todos. ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño ASISTENCIA A REUNIÓN DE EMERGENCIA Y COORDINACIÓN CON MOVILIDAD URBANA PARA EL ARREGLO DE SEMÁFORO EN LA ROTONDA DE SAN JERÓNIMO ​Este lunes 21 de diciembre, en el marco de la “Operación 200”, personal de la Dirección Departamental de Tránsito, Transporte y Seguridad Vial Tarija (División Servicios Públicos) realizó un servicio extraordinario de coordinación y control vehicular en la rotonda San Jerónimo, junto al director de Movilidad Urbana, Sr. Rodrigo Condori, y su equipo de señalización (Sr. Gustavo Chambi), con el objetivo de restablecer el semáforo afectado por un hecho de tránsito y planificar la señalización vial del sector. ​En atención a la denuncia de los vecinos del barrio San Jerónimo, efectivos de Tránsito realizaron cortes y regulación vehicular en horas pico. Agradecemos la comprensión de conductores y peatones mientras se ejecutan estos trabajos de seguridad vial. ​#PolicíaBoliviana #TránsitoTarija #SeguridadVial #Operación200 #Tarija ASISTENCIA A REUNIÓN DE EMERGENCIA Y COORDINACIÓN CON MOVILIDAD URBANA PARA EL ARREGLO DE SEMÁFORO EN LA ROTONDA DE SAN JERÓNIMO ​Este lunes 21 de diciembre, en el marco de la “Operación 200”, personal de la Dirección Departamental de Tránsito, Transporte y Seguridad Vial Tarija (División Servicios Públicos) realizó un servicio extraordinario de coordinación y control vehicular en la rotonda San Jerónimo, junto al director de Movilidad Urbana, Sr. Rodrigo Condori, y su equipo de señalización (Sr. Gustavo Chambi), con el objetivo de restablecer el semáforo afectado por un hecho de tránsito y planificar la señalización vial del sector. ​En atención a la denuncia de los vecinos del barrio San Jerónimo, efectivos de Tránsito realizaron cortes y regulación vehicular en horas pico. Agradecemos la comprensión de conductores y peatones mientras se ejecutan estos trabajos de seguridad vial. ​#PolicíaBoliviana #TránsitoTarija #SeguridadVial #Operación200 #Tarija \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​Arrancamos la semana de Navidad firmes en la prevención. Hoy lunes 21 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Tarija desarrollamos controles estáticos y actividades preventivas en la Avenida Circunvalación altura bosquesillo. Seguimos entregando material informativo y dialogando con la ciudadanía bajo el lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​A pocos días de las fiestas, el movimiento en las calles aumenta, por eso nuestro compromiso es claro, prevenir hechos de tránsito y proteger la vida de todos en las vías. ​¡Gracias a quienes se suman día a día a construir una Tarija más segura! ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño ​Arrancamos la semana de Navidad firmes en la prevención. Hoy lunes 21 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Tarija desarrollamos controles estáticos y actividades preventivas en la Avenida Circunvalación altura bosquesillo. Seguimos entregando material informativo y dialogando con la ciudadanía bajo el lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​A pocos días de las fiestas, el movimiento en las calles aumenta, por eso nuestro compromiso es claro, prevenir hechos de tránsito y proteger la vida de todos en las vías. ​¡Gracias a quienes se suman día a día a construir una Tarija más segura! \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase I ​¡Buen sábado para toda Tarija! Esta mañana, 19 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial continuamos firmes en las calles con controles estáticos y actividades preventivas en parque temático. ​Aprovechamos la jornada para compartir material informativo y recordar a conductores, peatones y pasajeros nuestro lema: \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​Incluso en fin de semana, la prevención no se detiene: nuestro objetivo sigue siendo evitar hechos de tránsito y cuidar la vida de todos en estas fiestas de fin de año. ​¡Gracias por su amabilidad y por sumarse a construir una movilidad más segura! ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño Fase I ​¡Buen sábado para toda Tarija! Esta mañana, 19 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial continuamos firmes en las calles con controles estáticos y actividades preventivas en parque temático. ​Aprovechamos la jornada para compartir material informativo y recordar a conductores, peatones y pasajeros nuestro lema: \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​Incluso en fin de semana, la prevención no se detiene: nuestro objetivo sigue siendo evitar hechos de tránsito y cuidar la vida de todos en estas fiestas de fin de año. ​¡Gracias por su amabilidad y por sumarse a construir una movilidad más segura! DIRECCIÓN DEPARTAMENTAL DE TRÁNSITO, TRANSPORTE Y SEGURIDAD VIAL – ORURO OPERATIVOS DE CONTROL Y PREVENCIÓN POR LAS FIESTAS DE FIN DE AÑO En cumplimiento a los operativos de control y prevención dispuestos por la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Oruro, personal policial de Tránsito, por inmediaciones de la ex Terminal \"Hernando Siles\", en coordinación con diferentes unidades operativas como la FELCC, FELCV e INTERPOL, llevó adelante controles preventivos y aleatorios a los minivans de salida y llegada de diferentes departamentos y provincias, con el objetivo de fortalecer la seguridad vial y precautelar la integridad de los pasajeros durante los viajes por las fiestas de fin de año. Durante el operativo se realizaron las siguientes verificaciones: Implementos de seguridad: Revisión del botiquín de primeros auxilios, triángulos de señalización, llanta de auxilio y extintor. Lista de pasajeros: Control de la correcta elaboración y registro de pasajeros. Viaje de menores de edad: Verificación de las autorizaciones correspondientes emitidas por la Defensoría de la Niñez y Adolescencia. Ciudadanos extranjeros: Control de la documentación legal correspondiente para su ingreso al país. Estas acciones tienen como finalidad prevenir accidentes de tránsito, promover viajes seguros y garantizar que las empresas de transporte cumplan con las medidas de seguridad establecidas. ¡TU SEGURIDAD ES NUESTRA PRIORIDAD! #PolicíaBoliviana #TránsitoTransporteYSeguridadVialOruro #200AñosDeHistoriaVocaciónDeServicioALaPatria #FiestasDeFinDeAño #ViajeSeguro DIRECCIÓN DEPARTAMENTAL DE TRÁNSITO, TRANSPORTE Y SEGURIDAD VIAL – ORURO OPERATIVOS DE CONTROL Y PREVENCIÓN POR LAS FIESTAS DE FIN DE AÑO En cumplimiento a los operativos de control y prevención dispuestos por la Dirección Departamental de Tránsito, Transporte y Seguridad Vial de Oruro, personal policial de Tránsito, por inmediaciones de la ex Terminal \"Hernando Siles\", en coordinación con diferentes unidades operativas como la FELCC, FELCV e INTERPOL, llevó adelante controles preventivos y aleatorios a los minivans de salida y llegada de diferentes departamentos y provincias, con el objetivo de fortalecer la seguridad vial y precautelar la integridad de los pasajeros durante los viajes por las fiestas de fin de año. Durante el operativo se realizaron las siguientes verificaciones: Implementos de seguridad: Revisión del botiquín de primeros auxilios, triángulos de señalización, llanta de auxilio y extintor. Lista de pasajeros: Control de la correcta elaboración y registro de pasajeros. Viaje de menores de edad: Verificación de las autorizaciones correspondientes emitidas por la Defensoría de la Niñez y Adolescencia. Ciudadanos extranjeros: Control de la documentación legal correspondiente para su ingreso al país. Estas acciones tienen como finalidad prevenir accidentes de tránsito, promover viajes seguros y garantizar que las empresas de transporte cumplan con las medidas de seguridad establecidas. ¡TU SEGURIDAD ES NUESTRA PRIORIDAD! #PolicíaBoliviana #TránsitoTransporteYSeguridadVialOruro #200AñosDeHistoriaVocaciónDeServicioALaPatria #FiestasDeFinDeAño #ViajeSeguro Exelente Excelente Excelente trabajo de la policía boliviana Bien tránsito Buen trabajo Exelente trabajo Muy bien por el trabajo que realizan Prohibido de manejar pero ellodi en si tomar ley seca son los más maleante s ¡LA MAGIA DE LA NAVIDAD LLEGÓ A LAS CALLES DE ORURO! En un ambiente lleno de alegría, unión y espíritu navideño, el personal de Tránsito, Transporte y Seguridad Vial de la ciudad de Oruro fue partícipe de la tradicional Caravana Navideña, que se realizó en el departamento de Oruro, compartiendo momentos de felicidad y entusiasmo con las familias orureñas, especialmente con los más pequeños. Con la temática de Batman, que causó gran alegría y entusiasmo entre los niños y la ciudadanía en general, se obtuvo una gran aceptación por parte de la población, quienes disfrutaron de esta actividad llena de sorpresas, sonrisas y espíritu navideño. A través de esta actividad, la Policía Boliviana reafirma su compromiso de estar cerca de la ciudadanía, no solo velando por su seguridad, sino también siendo parte de aquellos momentos que fortalecen la unión, la solidaridad y la esperanza. ¡Porque la Navidad también se construye compartiendo sonrisas y llevando alegría a nuestros hogares! #PolicíaBoliviana #TránsitoTransporteYSeguridadVialOruro #ComandoDepartamentalOruro #200AñosDeHistoriaVocaciónDeServicioALaPatria #CaravanaNavideña #Navidad2026 ¡LA MAGIA DE LA NAVIDAD LLEGÓ A LAS CALLES DE ORURO! En un ambiente lleno de alegría, unión y espíritu navideño, el personal de Tránsito, Transporte y Seguridad Vial de la ciudad de Oruro fue partícipe de la tradicional Caravana Navideña, que se realizó en el departamento de Oruro, compartiendo momentos de felicidad y entusiasmo con las familias orureñas, especialmente con los más pequeños. Con la temática de Batman, que causó gran alegría y entusiasmo entre los niños y la ciudadanía en general, se obtuvo una gran aceptación por parte de la población, quienes disfrutaron de esta actividad llena de sorpre",
+      "title": "Edson Cruz comentó: solidaridad? se necesitan acciones inmediatas!",
+      "description": "🔵#GrupoFides | #ANF #Política Presidente Rodrigo Paz: “Quiero transmitir mi cariño y solidaridad al norte de La Paz, está pasando complejos, el país se... #GrupoFides | #ANF #Política Presidente Rodrigo Paz: “Quiero transmitir mi cariño y solidaridad al norte de La Paz, está pasando complejos, el país se une detrás de ellos”. solidaridad? se necesitan acciones inmediatas! Revocatorio Todos suponemos que enviara ayuda no, o solo lo dijo para quedar bien ??? [ Innovación y Educación] Proyectos, prácticas supervisadas, laboratorios, simulaciones, investigaciones y desafíos interdisciplinarios pueden generar evidencias concretas de las competencias desarrolladas durante la carrera. Lea la nota aquí acortar.link/OSRVt5 #Unifranz #Educación #CalidadAcadémica #Empleabilidad #ProyectosIntegradores #AprenderHaciendo [ Innovación y Educación] Proyectos, prácticas supervisadas, laboratorios, simulaciones, investigaciones y desafíos interdisciplinarios pueden generar evidencias concretas de las competencias desarrolladas durante la carrera. Lea la nota aquí acortar.link/OSRVt5 #Unifranz #Educación #CalidadAcadémica #Empleabilidad #ProyectosIntegradores #AprenderHaciendo #GrupoFides | #ANF #Economía COB analizará el alza salarial y dirigentes de Cochabamba plantean elevar un 40% al mínimo nacional y 30% al básico Lea la nota aquí https://acortar.link/LD1ig1 #GrupoFides | #ANF #Economía COB analizará el alza salarial y dirigentes de Cochabamba plantean elevar un 40% al mínimo nacional y 30% al básico Lea la nota aquí https://acortar.link/LD1ig1 Alguien que les diga que su amo Evo no está en el poder De una, 10 000 bs a todos así el pan estará a 5 bs la unidad y la carne a 200 el kilo #GrupoFides | #ANF #Política Los diputados de la bancada de Libre expresan solidaridad con ANF, Brújula y Correo del Sur, y rechazan el intento de amedrentar y censurar a la prensa mediante procesos judiciales. Lo más controvertido es que el hermano del ministro Oscar Mario Justiniano decidió llevar a tres medios de comunicación ante la Justicia Constitucional por publicaciones relacionadas con su persona y su empresa Exomad Industria Maderera, con denuncias ... Ver más Resumen de noticias del 22 de diciembre de 2026 #RadioFidesBolivia #GrupoFides | #InnovaciónyEducación #Unifranz ¿Qué demuestra que un estudiante sabe hacer su trabajo antes de graduarse? Lea la nota aquí acortar.link/OSRVt5 #CalidadAcadémica #Empleabilidad #ProyectosIntegradores #AprenderHaciendo #GrupoFides | #InnovaciónyEducación #Unifranz ¿Qué demuestra que un estudiante sabe hacer su trabajo antes de graduarse? #CalidadAcadémica #Empleabilidad #ProyectosIntegradores #AprenderHaciendo #GrupoFides | #ANF #Sociedad Rodrigo Paz dijo varias veces que respeta la libertad de prensa y ahora le piden pronunciarse Lea la nota aquí https://acortar.link/RDyQ43 #GrupoFides | #ANF #Sociedad Rodrigo Paz dijo varias veces que respeta la libertad de prensa y ahora le piden pronunciarse Lea la nota aquí https://acortar.link/RDyQ43 [ Innovación y Educación] A diferencia de una plataforma académica tradicional, concentrada en funciones como consultar contenidos, entregar tareas o revisar información, UX+ reúne distintas dimensiones de la vida universitaria. Lea la nota aquí acortar.link/ulTeS1 #Unifranz #CoachAcadémicoIA #InnovaciónEnEducación #CalidadUniversitaria #UnifranzUx [ Innovación y Educación] A diferencia de una plataforma académica tradicional, concentrada en funciones como consultar contenidos, entregar tareas o revisar información, UX+ reúne distintas dimensiones de la vida universitaria. Lea la nota aquí acortar.link/ulTeS1 #Unifranz #CoachAcadémicoIA #InnovaciónEnEducación #CalidadUniversitaria #UnifranzUx #GrupoFides | #ANF #Sociedad Tras una inspección, el transporte libre de Cochabamba evidenció nuevos daños en el Puente Sajta del Trópico y denuncia trabajos improvisados por la Administradora Boliviana de Carreteras. #GrupoFides | #ANF #Sociedad Tránsito de Cochabamba reporta derrumbe en el sector de San Jacinto en la carretera nueva a Santa Cruz. La Administradora Boliviana de Carreteras (ABC) desplegó maquinaría para despejar la vía y garantizar la transitabilidad. #GrupoFides | #ANF #Sociedad El viceministro de Defensa Civil, Roberto Rivero, reporta seis d3c3s0a y personas desaparecidas a causa del desborde del río Merke en el municipio de Mapiri, en La Paz.",
+      "original_text": "🔵#GrupoFides | #ANF #Política Presidente Rodrigo Paz: “Quiero transmitir mi cariño y solidaridad al norte de La Paz, está pasando complejos, el país se... #GrupoFides | #ANF #Política Presidente Rodrigo Paz: “Quiero transmitir mi cariño y solidaridad al norte de La Paz, está pasando complejos, el país se une detrás de ellos”. solidaridad? se necesitan acciones inmediatas! Revocatorio Todos suponemos que enviara ayuda no, o solo lo dijo para quedar bien ??? [ Innovación y Educación] Proyectos, prácticas supervisadas, laboratorios, simulaciones, investigaciones y desafíos interdisciplinarios pueden generar evidencias concretas de las competencias desarrolladas durante la carrera. Lea la nota aquí acortar.link/OSRVt5 #Unifranz #Educación #CalidadAcadémica #Empleabilidad #ProyectosIntegradores #AprenderHaciendo [ Innovación y Educación] Proyectos, prácticas supervisadas, laboratorios, simulaciones, investigaciones y desafíos interdisciplinarios pueden generar evidencias concretas de las competencias desarrolladas durante la carrera. Lea la nota aquí acortar.link/OSRVt5 #Unifranz #Educación #CalidadAcadémica #Empleabilidad #ProyectosIntegradores #AprenderHaciendo #GrupoFides | #ANF #Economía COB analizará el alza salarial y dirigentes de Cochabamba plantean elevar un 40% al mínimo nacional y 30% al básico Lea la nota aquí https://acortar.link/LD1ig1 #GrupoFides | #ANF #Economía COB analizará el alza salarial y dirigentes de Cochabamba plantean elevar un 40% al mínimo nacional y 30% al básico Lea la nota aquí https://acortar.link/LD1ig1 Alguien que les diga que su amo Evo no está en el poder De una, 10 000 bs a todos así el pan estará a 5 bs la unidad y la carne a 200 el kilo #GrupoFides | #ANF #Política Los diputados de la bancada de Libre expresan solidaridad con ANF, Brújula y Correo del Sur, y rechazan el intento de amedrentar y censurar a la prensa mediante procesos judiciales. Lo más controvertido es que el hermano del ministro Oscar Mario Justiniano decidió llevar a tres medios de comunicación ante la Justicia Constitucional por publicaciones relacionadas con su persona y su empresa Exomad Industria Maderera, con denuncias ... Ver más Resumen de noticias del 22 de diciembre de 2026 #RadioFidesBolivia #GrupoFides | #InnovaciónyEducación #Unifranz ¿Qué demuestra que un estudiante sabe hacer su trabajo antes de graduarse? Lea la nota aquí acortar.link/OSRVt5 #CalidadAcadémica #Empleabilidad #ProyectosIntegradores #AprenderHaciendo #GrupoFides | #InnovaciónyEducación #Unifranz ¿Qué demuestra que un estudiante sabe hacer su trabajo antes de graduarse? #CalidadAcadémica #Empleabilidad #ProyectosIntegradores #AprenderHaciendo #GrupoFides | #ANF #Sociedad Rodrigo Paz dijo varias veces que respeta la libertad de prensa y ahora le piden pronunciarse Lea la nota aquí https://acortar.link/RDyQ43 #GrupoFides | #ANF #Sociedad Rodrigo Paz dijo varias veces que respeta la libertad de prensa y ahora le piden pronunciarse Lea la nota aquí https://acortar.link/RDyQ43 [ Innovación y Educación] A diferencia de una plataforma académica tradicional, concentrada en funciones como consultar contenidos, entregar tareas o revisar información, UX+ reúne distintas dimensiones de la vida universitaria. Lea la nota aquí acortar.link/ulTeS1 #Unifranz #CoachAcadémicoIA #InnovaciónEnEducación #CalidadUniversitaria #UnifranzUx [ Innovación y Educación] A diferencia de una plataforma académica tradicional, concentrada en funciones como consultar contenidos, entregar tareas o revisar información, UX+ reúne distintas dimensiones de la vida universitaria. Lea la nota aquí acortar.link/ulTeS1 #Unifranz #CoachAcadémicoIA #InnovaciónEnEducación #CalidadUniversitaria #UnifranzUx #GrupoFides | #ANF #Sociedad Tras una inspección, el transporte libre de Cochabamba evidenció nuevos daños en el Puente Sajta del Trópico y denuncia trabajos improvisados por la Administradora Boliviana de Carreteras. #GrupoFides | #ANF #Sociedad Tránsito de Cochabamba reporta derrumbe en el sector de San Jacinto en la carretera nueva a Santa Cruz. La Administradora Boliviana de Carreteras (ABC) desplegó maquinaría para despejar la vía y garantizar la transitabilidad. #GrupoFides | #ANF #Sociedad El viceministro de Defensa Civil, Roberto Rivero, reporta seis d3c3s0a y personas desaparecidas a causa del desborde del río Merke en el municipio de Mapiri, en La Paz.",
       "roads": [
-        "Avenida Circunvalación altura bosquesillo",
-        "Avenida Circunvalación Altura el Mastil"
+        "Puente Sajta del Trópico y denuncia trabajos improvisados",
+        "carretera nueva a Santa Cruz"
       ],
-      "places": [],
+      "places": [
+        "Puente Sajta del Trópico y denuncia trabajos improvisados",
+        "sector de San Jacinto en la carretera nueva a Santa Cruz"
+      ],
       "kilometer_mentions": [],
       "directions": [
-        "Departamental de Tránsito",
-        "AÑOS PROTEGIENDO TU N -> VIDAD",
-        "A solo dos dí -> s de Nochebuena",
-        "la prevención sigue firme en T -> rija. Hoy martes 22 de diciembre",
-        "la Dirección Departament -> l de Tránsito",
-        "Transporte y Seguridad Vial desarroll -> mos controles estáticos y actividades pre",
-        "en el Parque Tem -> tico",
-        "Compartimos material inform -> tivo y conversamos con conductores"
+        "Polític -> Presidente Rodrigo Paz",
+        "Quiero transmitir mi cariño y solidaridad -> l norte de La Paz",
+        "está pas -> ndo complejos",
+        "el p -> ís se",
+        "el p -> ís se une detrás de ellos",
+        "solid -> ridad",
+        "se necesitan acciones inmedi -> tas",
+        "Revocatorio Todos suponemos que enviara -> yuda no",
+        "Sant -> Cruz Presidente Rodrigo Paz",
+        "LaPaz Los diputados de la bancad -> de Libre expresan solidaridad con ANF"
       ],
       "alternative_routes": [
-        "ley seca son los más maleante s ¡LA MAGIA DE LA NAVIDAD LLEGÓ A LAS CALLES DE ORURO! En un ambiente lleno de alegría, unión y espíritu navideño, el personal de Tránsito"
+        "la vía judicial o amenazas de orden patrimonial como mecanismo de presión para amedrentar a salas de redacción y suprimir coberturas sobre asuntos de interés público\""
       ],
-      "affected_vehicles": [
-        "buses"
-      ],
+      "affected_vehicles": [],
       "time_mentions": [],
       "keywords": [
-        "accidente",
-        "hecho de tránsito",
+        "derrumbe",
+        "desborde",
         "tránsito",
-        "ruta",
-        "avenida",
-        "calle",
-        "rotonda",
-        "salida",
-        "ingreso",
-        "terminal de buses",
-        "buses",
-        "control vehicular",
-        "semáforo"
+        "carretera",
+        "puente",
+        "transitabilidad"
       ],
       "latitude": null,
       "longitude": null,
-      "location_query": "Avenida Circunvalación altura bosquesillo, Cochabamba, Bolivia",
+      "location_query": "Puente Sajta del Trópico y denuncia trabajos improvisados, Cochabamba, La Paz, Bolivia",
       "image_urls": [
-        "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=w9bWCZgLHCQQ7kNvwHiskrb&_nc_oc=AdrHWk9ZafKYmb3xArjg8uqrv8KOAHLSR_2QdcpnQaJpR61l6hdEpe44elfxpsiGsEc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=-1_w7L0hhw0y8VC1-IPhQw&_nc_ss=7f389&oh=00_AQVbjFjLiyE2OyyWK2fc_MMVqNeGyp7ch0iSV53ALNje3Q&oe=6B30FE43",
-        "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=w9bWCZgLHCQQ7kNvwHiskrb&_nc_oc=AdrHWk9ZafKYmb3xArjg8uqrv8KOAHLSR_2QdcpnQaJpR61l6hdEpe44elfxpsiGsEc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=vRiQP4m3f4cG1ytr-kQP3Q&_nc_ss=7f389&oh=00_AQUuCIPkzTRRPeb7OJt1SygSfTDeg8xQrQewmbwKLF9cpg&oe=6B30FE43",
-        "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/965579692_1511393584510025_6671398024439418000_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=EdbvRkR1AroQ7kNvwH4UdQG&_nc_oc=AdoZINphQACtShGQ4pDElYpqfuI19g2QK9xj2xBmpq9yoXMRrv0EShn6yV3AKHXXQ14&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=vRiQP4m3f4cG1ytr-kQP3Q&_nc_ss=7f389&oh=00_AQWsakdHFwUCjbHMqeSzG-xLFrTa7g_z64C1bkDgPjlt4A&oe=6B30FB30",
-        "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938851133_1511393647843352_5748019891702063926_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=H_mwDTLhEd0Q7kNvwEAB3kq&_nc_oc=AdoTZWE-pOJyPiFvGQIHiRyQf9u2kp1TZn0We5TeOChA3fQzDquQzRkxHn2FLNGKzHI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=vRiQP4m3f4cG1ytr-kQP3Q&_nc_ss=7f389&oh=00_AQXXw892QV6Yhqv0PhFrerbOU17g6VX7iqghik-Ftek3eA&oe=6B30DD2E",
-        "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/980993539_1511393717843345_1283112452806910140_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1qhbgDdLTCQQ7kNvwEJg4bd&_nc_oc=AdpCs37ae9x31UpFWeENqPq781XW2BRaAa-RDLXlPQd1JOUB9ECbdOu1K2gFd0DNxc4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=vRiQP4m3f4cG1ytr-kQP3Q&_nc_ss=7f389&oh=00_AQVnki8ODJ-zldg9h6dQ0OA9Xd2nAHvZd_Iy9CB6DZAKhQ&oe=6B30F8B6",
-        "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/981319191_1511393907843326_1050538309804798848_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=y7yqB8p6_agQ7kNvwHcH0LE&_nc_oc=AdoVq37Hc9D2ULhUMMKeyXo_yovUsS0t8SMKBmgUW0vKr2JyKCPiJuWBjIFHi19XzpE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=vRiQP4m3f4cG1ytr-kQP3Q&_nc_ss=7f389&oh=00_AQW3OP-rsq-YAIIGBT5Dhv62_JyulfxJS3ZsUta154q7mw&oe=6B30DD34"
+        "https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/971988288_1717659113424352_343473299694267788_n.png?stp=dst-jpg_tt6&cstp=mx1371x744&ctp=p600x600&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=h5n6iava8kgQ7kNvwEYSOpq&_nc_oc=AdrDPxpWf-8O1xayr8GMQWirbM7fn0ksvt1nZmScZCMa_4Oipby6awYsCZr-2wI1aKU&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=KvDOIXm3iCgQuMKwyA2AqA&_nc_ss=7f389&oh=00_AQUcC9CSL_Dt7_Jo-rROO5f7yToBrslumD4J0S6UAB1Znw&oe=6B3160A6",
+        "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981911150_2375104416423342_2248802613366126480_n.png?stp=dst-jpg_tt6&cstp=mx1371x744&ctp=p600x600&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=dzix92_kKvgQ7kNvwF7Uakr&_nc_oc=Ado0mjPYcvsR6MrcQJgZgcal6xC4Juuve1bv9APQGbyCLvR_R6suxKWFt-ozdCTU9Ps&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=kbuvE8rdVDdgDS8db7Poag&_nc_ss=7f389&oh=00_AQXgtmxRIKLFp6w7LNlj-aqijDQmQlKkdCqXKKacx_yDHQ&oe=6B31450D",
+        "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981911150_2375104416423342_2248802613366126480_n.png?stp=dst-jpg_tt6&cstp=mx1371x744&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dzix92_kKvgQ7kNvwF7Uakr&_nc_oc=Ado0mjPYcvsR6MrcQJgZgcal6xC4Juuve1bv9APQGbyCLvR_R6suxKWFt-ozdCTU9Ps&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=THbSLf3u7YW9uMvKvQfpSQ&_nc_ss=7f389&oh=00_AQX1oJXir7jwSIPqaPyJa-bCOZTi2-0So_P7_y-K_bBoUQ&oe=6B31450D"
       ],
       "video_url": null,
       "video_thumbnail_url": null,
       "video_type": null,
-      "is_official": true,
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=w9bWCZgLHCQQ7kNvwHiskrb&_nc_oc=AdrHWk9ZafKYmb3xArjg8uqrv8KOAHLSR_2QdcpnQaJpR61l6hdEpe44elfxpsiGsEc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=-1_w7L0hhw0y8VC1-IPhQw&_nc_ss=7f389&oh=00_AQVbjFjLiyE2OyyWK2fc_MMVqNeGyp7ch0iSV53ALNje3Q&oe=6B30FE43",
+      "is_official": false,
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/971988288_1717659113424352_343473299694267788_n.png?stp=dst-jpg_tt6&cstp=mx1371x744&ctp=p600x600&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=h5n6iava8kgQ7kNvwEYSOpq&_nc_oc=AdrDPxpWf-8O1xayr8GMQWirbM7fn0ksvt1nZmScZCMa_4Oipby6awYsCZr-2wI1aKU&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=KvDOIXm3iCgQuMKwyA2AqA&_nc_ss=7f389&oh=00_AQUcC9CSL_Dt7_Jo-rROO5f7yToBrslumD4J0S6UAB1Znw&oe=6B3160A6",
       "has_image": true,
       "has_video": false,
       "media": {
         "images": [
-          "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=w9bWCZgLHCQQ7kNvwHiskrb&_nc_oc=AdrHWk9ZafKYmb3xArjg8uqrv8KOAHLSR_2QdcpnQaJpR61l6hdEpe44elfxpsiGsEc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=-1_w7L0hhw0y8VC1-IPhQw&_nc_ss=7f389&oh=00_AQVbjFjLiyE2OyyWK2fc_MMVqNeGyp7ch0iSV53ALNje3Q&oe=6B30FE43",
-          "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=w9bWCZgLHCQQ7kNvwHiskrb&_nc_oc=AdrHWk9ZafKYmb3xArjg8uqrv8KOAHLSR_2QdcpnQaJpR61l6hdEpe44elfxpsiGsEc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=vRiQP4m3f4cG1ytr-kQP3Q&_nc_ss=7f389&oh=00_AQUuCIPkzTRRPeb7OJt1SygSfTDeg8xQrQewmbwKLF9cpg&oe=6B30FE43",
-          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/965579692_1511393584510025_6671398024439418000_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=EdbvRkR1AroQ7kNvwH4UdQG&_nc_oc=AdoZINphQACtShGQ4pDElYpqfuI19g2QK9xj2xBmpq9yoXMRrv0EShn6yV3AKHXXQ14&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=vRiQP4m3f4cG1ytr-kQP3Q&_nc_ss=7f389&oh=00_AQWsakdHFwUCjbHMqeSzG-xLFrTa7g_z64C1bkDgPjlt4A&oe=6B30FB30",
-          "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938851133_1511393647843352_5748019891702063926_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=H_mwDTLhEd0Q7kNvwEAB3kq&_nc_oc=AdoTZWE-pOJyPiFvGQIHiRyQf9u2kp1TZn0We5TeOChA3fQzDquQzRkxHn2FLNGKzHI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=vRiQP4m3f4cG1ytr-kQP3Q&_nc_ss=7f389&oh=00_AQXXw892QV6Yhqv0PhFrerbOU17g6VX7iqghik-Ftek3eA&oe=6B30DD2E",
-          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/980993539_1511393717843345_1283112452806910140_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1qhbgDdLTCQQ7kNvwEJg4bd&_nc_oc=AdpCs37ae9x31UpFWeENqPq781XW2BRaAa-RDLXlPQd1JOUB9ECbdOu1K2gFd0DNxc4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=vRiQP4m3f4cG1ytr-kQP3Q&_nc_ss=7f389&oh=00_AQVnki8ODJ-zldg9h6dQ0OA9Xd2nAHvZd_Iy9CB6DZAKhQ&oe=6B30F8B6",
-          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/981319191_1511393907843326_1050538309804798848_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=y7yqB8p6_agQ7kNvwHcH0LE&_nc_oc=AdoVq37Hc9D2ULhUMMKeyXo_yovUsS0t8SMKBmgUW0vKr2JyKCPiJuWBjIFHi19XzpE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=vRiQP4m3f4cG1ytr-kQP3Q&_nc_ss=7f389&oh=00_AQW3OP-rsq-YAIIGBT5Dhv62_JyulfxJS3ZsUta154q7mw&oe=6B30DD34"
+          "https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/971988288_1717659113424352_343473299694267788_n.png?stp=dst-jpg_tt6&cstp=mx1371x744&ctp=p600x600&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=h5n6iava8kgQ7kNvwEYSOpq&_nc_oc=AdrDPxpWf-8O1xayr8GMQWirbM7fn0ksvt1nZmScZCMa_4Oipby6awYsCZr-2wI1aKU&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=KvDOIXm3iCgQuMKwyA2AqA&_nc_ss=7f389&oh=00_AQUcC9CSL_Dt7_Jo-rROO5f7yToBrslumD4J0S6UAB1Znw&oe=6B3160A6",
+          "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981911150_2375104416423342_2248802613366126480_n.png?stp=dst-jpg_tt6&cstp=mx1371x744&ctp=p600x600&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=dzix92_kKvgQ7kNvwF7Uakr&_nc_oc=Ado0mjPYcvsR6MrcQJgZgcal6xC4Juuve1bv9APQGbyCLvR_R6suxKWFt-ozdCTU9Ps&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=kbuvE8rdVDdgDS8db7Poag&_nc_ss=7f389&oh=00_AQXgtmxRIKLFp6w7LNlj-aqijDQmQlKkdCqXKKacx_yDHQ&oe=6B31450D",
+          "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981911150_2375104416423342_2248802613366126480_n.png?stp=dst-jpg_tt6&cstp=mx1371x744&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dzix92_kKvgQ7kNvwF7Uakr&_nc_oc=Ado0mjPYcvsR6MrcQJgZgcal6xC4Juuve1bv9APQGbyCLvR_R6suxKWFt-ozdCTU9Ps&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=THbSLf3u7YW9uMvKvQfpSQ&_nc_ss=7f389&oh=00_AQX1oJXir7jwSIPqaPyJa-bCOZTi2-0So_P7_y-K_bBoUQ&oe=6B31450D"
         ],
-        "main_image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=w9bWCZgLHCQQ7kNvwHiskrb&_nc_oc=AdrHWk9ZafKYmb3xArjg8uqrv8KOAHLSR_2QdcpnQaJpR61l6hdEpe44elfxpsiGsEc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=-1_w7L0hhw0y8VC1-IPhQw&_nc_ss=7f389&oh=00_AQVbjFjLiyE2OyyWK2fc_MMVqNeGyp7ch0iSV53ALNje3Q&oe=6B30FE43",
+        "main_image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.99422-6/971988288_1717659113424352_343473299694267788_n.png?stp=dst-jpg_tt6&cstp=mx1371x744&ctp=p600x600&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=h5n6iava8kgQ7kNvwEYSOpq&_nc_oc=AdrDPxpWf-8O1xayr8GMQWirbM7fn0ksvt1nZmScZCMa_4Oipby6awYsCZr-2wI1aKU&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=KvDOIXm3iCgQuMKwyA2AqA&_nc_ss=7f389&oh=00_AQUcC9CSL_Dt7_Jo-rROO5f7yToBrslumD4J0S6UAB1Znw&oe=6B3160A6",
         "videos": []
       },
       "status_conflict": false,
       "status_evidence": [
         {
           "status": "precaucion",
+          "published_at": "6 h, hace 6 horas, ver comentario",
+          "source_id": "fb_anf",
+          "source_name": "Agencia de Noticias Fides - ANF",
+          "tier": 3,
+          "url": "https://www.facebook.com/ANFidesBolivia/posts/pfbid0p5P3NZsX4LkUk3vkwLJkvTXMtnsyjbsNN52QxuoRzdLM1jWz4GdoDpoYbVcXNdKol?comment_id=2315571449017392&__cft__[0]=AZhiyaJJimJc5vdIVSr9Ia4BosEpf9nr5VnK6QYeX7DXzg0jbJvbbz1gMlV1OWx61adI-Bp-vqFgNj97d0ht3NGO7CeDW0tX2EO3fphIXScUunBgFRiG7RnKUhDDgLPgJapNfCotvnrWLBKGSERhQ3k_Y_lAnHAtFTthHJTAhQ6erBTRpWW4tnKa_ak&__tn__=R-R"
+        },
+        {
+          "status": "precaucion",
           "published_at": null,
-          "source_id": "fb_transito_nacional",
-          "source_name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
-          "tier": 1,
-          "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02R6uaJbT8bCEyNa8mFLoPMBNLUgBF8f5TmLLgmri3zNjtwKfDtMV5xxFEWWsF8RDCl?__cft__[0]=AZhgYW816UsV0PoT27TLpC9AqMfcjL5TABPL5VuqOXJzQn1uoNJWiKlCgweaUsiVQCKwy-wZu5Z2ySd74Qr1WbDp5YiDN9cO1KcdfOrVnPslcD6ZK74w3Jl-HXH5hr5Dt5Wg_PGSgM--ftBYfADWMcTknVgS1WwT1h5QISBCl4w6252XsmQcsoHvVis&__tn__=%2CO%2CP-R"
+          "source_id": "fb_fides_tv",
+          "source_name": "Fides TV",
+          "tier": 3,
+          "url": "https://www.facebook.com/FidesTV/posts/pfbid08wZKAKTfptvtetKAYs9AQezSEquZz3f9m64VSTKpNn62dVod2PyKLxgMgtPWBFtml?__cft__[0]=AZjwm-zMYSz5iwgRXras84tnDmhMqnkTTm-wKNIv9vqFIIZNA883eWeIS-A6_n0HCnZLEPLdgJruwoFqq2qo162PoB2apFWO14ELc0zFIowGhsX6EHoetJGNZwIk2P6_-K0OUOC7Wf5uUM9T5IeJtAq25JTEsyIZ6fc23TaroraqRkwvHcF5UtAP8bs&__tn__=%2CO%2CP-R"
         }
       ],
-      "latest_update_at": null,
+      "latest_update_at": "6 h, hace 6 horas, ver comentario",
       "videos": [],
       "sources": [
         {
-          "id": "fb_transito_nacional",
-          "name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
-          "class": "facebook_official",
-          "tier": 1,
-          "page_url": "https://www.facebook.com/bolivia.transito/",
-          "post_url": "https://www.facebook.com/bolivia.transito/posts/pfbid02R6uaJbT8bCEyNa8mFLoPMBNLUgBF8f5TmLLgmri3zNjtwKfDtMV5xxFEWWsF8RDCl?__cft__[0]=AZhgYW816UsV0PoT27TLpC9AqMfcjL5TABPL5VuqOXJzQn1uoNJWiKlCgweaUsiVQCKwy-wZu5Z2ySd74Qr1WbDp5YiDN9cO1KcdfOrVnPslcD6ZK74w3Jl-HXH5hr5Dt5Wg_PGSgM--ftBYfADWMcTknVgS1WwT1h5QISBCl4w6252XsmQcsoHvVis&__tn__=%2CO%2CP-R",
-          "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=izJbECGZ0WYQ7kNvwFW3TZA&_nc_oc=AdryMTfwVlxS3QdzsWXSma5NKl4_R5gzou2uw1e3GG4fHmnmzXDfdATXJb0TPBxVGA8&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=NrQNB8-38u3wcDzM_zR5hA&_nc_ss=7f389&oh=00_AQUzcxlUaGuJyusMyQJjiRlFrCrnZdfef5FiTVCo3_2LzA&oe=6B30EF6B",
+          "id": "fb_anf",
+          "name": "Agencia de Noticias Fides - ANF",
+          "class": "media",
+          "tier": 3,
+          "page_url": "https://www.facebook.com/ANFidesBolivia/",
+          "post_url": "https://www.facebook.com/ANFidesBolivia/posts/pfbid0p5P3NZsX4LkUk3vkwLJkvTXMtnsyjbsNN52QxuoRzdLM1jWz4GdoDpoYbVcXNdKol?comment_id=2315571449017392&__cft__[0]=AZhiyaJJimJc5vdIVSr9Ia4BosEpf9nr5VnK6QYeX7DXzg0jbJvbbz1gMlV1OWx61adI-Bp-vqFgNj97d0ht3NGO7CeDW0tX2EO3fphIXScUunBgFRiG7RnKUhDDgLPgJapNfCotvnrWLBKGSERhQ3k_Y_lAnHAtFTthHJTAhQ6erBTRpWW4tnKa_ak&__tn__=R-R",
+          "icon_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/593884347_1275640727931509_2516368209297954917_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=yiOTynug41QQ7kNvwE54GfA&_nc_oc=AdrnWMMJG1UU737PFHimJwyv5aCcWQlkWjosP2-Fm5qZb8XkBk0bdF2WMw8hE4bV6CI&_nc_zt=24&_nc_ht=scontent-lga3-2.xx&_nc_gid=35ZspuB7U_q6URPkjS0d2A&_nc_ss=7f389&oh=00_AQWRvNob5B51l_zj0RyeqDkzXBhkFuO2dHP0-hoJIPrxdQ&oe=6B3165C1",
+          "published_at": "6 h, hace 6 horas, ver comentario"
+        },
+        {
+          "id": "fb_fides_tv",
+          "name": "Fides TV",
+          "class": "media",
+          "tier": 3,
+          "page_url": "https://www.facebook.com/FidesTV/",
+          "post_url": "https://www.facebook.com/FidesTV/posts/pfbid08wZKAKTfptvtetKAYs9AQezSEquZz3f9m64VSTKpNn62dVod2PyKLxgMgtPWBFtml?__cft__[0]=AZjwm-zMYSz5iwgRXras84tnDmhMqnkTTm-wKNIv9vqFIIZNA883eWeIS-A6_n0HCnZLEPLdgJruwoFqq2qo162PoB2apFWO14ELc0zFIowGhsX6EHoetJGNZwIk2P6_-K0OUOC7Wf5uUM9T5IeJtAq25JTEsyIZ6fc23TaroraqRkwvHcF5UtAP8bs&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/275106952_7178915782179260_4458913939073249228_n.jpg?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=L7rnl1x1afkQ7kNvwG05CNj&_nc_oc=Adp-0lhT7b9zukP4Y4uQLyQCdiBMl-g0bZTvLdgsvQFSsANI20Yc9CA7iAx2p3BOHm4&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=CuX4DZnhFhK9tOKxCL9Opg&_nc_ss=7f389&oh=00_AQW2yrPkrEYNbnFG6bhGLzRLwly70dQQPLDnehalhRpkxw&oe=6B31437D",
           "published_at": null
         }
       ],
-      "source_count": 1,
-      "verification": "una_fuente",
-      "corroborated": false,
+      "source_count": 2,
+      "verification": "multiples_medios",
+      "corroborated": true,
       "all_urls": [
-        "https://www.facebook.com/bolivia.transito/posts/pfbid02R6uaJbT8bCEyNa8mFLoPMBNLUgBF8f5TmLLgmri3zNjtwKfDtMV5xxFEWWsF8RDCl?__cft__[0]=AZhgYW816UsV0PoT27TLpC9AqMfcjL5TABPL5VuqOXJzQn1uoNJWiKlCgweaUsiVQCKwy-wZu5Z2ySd74Qr1WbDp5YiDN9cO1KcdfOrVnPslcD6ZK74w3Jl-HXH5hr5Dt5Wg_PGSgM--ftBYfADWMcTknVgS1WwT1h5QISBCl4w6252XsmQcsoHvVis&__tn__=%2CO%2CP-R"
+        "https://www.facebook.com/ANFidesBolivia/posts/pfbid0p5P3NZsX4LkUk3vkwLJkvTXMtnsyjbsNN52QxuoRzdLM1jWz4GdoDpoYbVcXNdKol?comment_id=2315571449017392&__cft__[0]=AZhiyaJJimJc5vdIVSr9Ia4BosEpf9nr5VnK6QYeX7DXzg0jbJvbbz1gMlV1OWx61adI-Bp-vqFgNj97d0ht3NGO7CeDW0tX2EO3fphIXScUunBgFRiG7RnKUhDDgLPgJapNfCotvnrWLBKGSERhQ3k_Y_lAnHAtFTthHJTAhQ6erBTRpWW4tnKa_ak&__tn__=R-R",
+        "https://www.facebook.com/FidesTV/posts/pfbid08wZKAKTfptvtetKAYs9AQezSEquZz3f9m64VSTKpNn62dVod2PyKLxgMgtPWBFtml?__cft__[0]=AZjwm-zMYSz5iwgRXras84tnDmhMqnkTTm-wKNIv9vqFIIZNA883eWeIS-A6_n0HCnZLEPLdgJruwoFqq2qo162PoB2apFWO14ELc0zFIowGhsX6EHoetJGNZwIk2P6_-K0OUOC7Wf5uUM9T5IeJtAq25JTEsyIZ6fc23TaroraqRkwvHcF5UtAP8bs&__tn__=%2CO%2CP-R"
       ],
-      "merged_items": 1,
-      "incident_id": "inc_aaedbde63c9bab",
-      "first_seen_at": "2026-12-09T23:40:57-04:00",
+      "merged_items": 2,
+      "incident_id": "inc_109570faad7ec0",
+      "first_seen_at": "2026-12-23T03:51:37-04:00",
       "history": [
         {
-          "at": "2026-12-09T23:40:57-04:00",
-          "detected_at": "2026-12-09T23:40:57-04:00",
+          "at": "6 h, hace 6 horas, ver comentario",
+          "detected_at": "2026-12-23T03:51:37-04:00",
           "reason": "primera_deteccion",
           "status": "precaucion",
           "lifecycle_status": "activo",
-          "severity": "media",
+          "severity": "alta",
           "closure_scope": null,
-          "source_count": 1,
+          "source_count": 2,
           "sources": [
-            "Dirección Nacional de Tránsito, Transporte y Seguridad Vial"
+            "Agencia de Noticias Fides - ANF",
+            "Fides TV"
           ],
-          "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02FS77Cu1i8z6r2BmoSzkifgyW9y6WrFh8u6REYQPWKFPmTshWbQDv4WaVrUnXwpz6l?__cft__[0]=AZiwiVznvKSslTYgXe8DPzy3U5qWw5IXl0_4YEP_rKOIJlL2m-Noxp34HATfCQUfqBR9rjby5DyQhPt4tvpPcli0B2KSVbHMFj7yUkP8XFxV42kt-e6HfEJvY0MuTwkXYauyq7FIqI_6MbL7jiMefCbLeEZbzb6Hy34GGVdiPWiY3HLD-uaQ2UbXz24&__tn__=%2CO%2CP-R"
+          "url": "https://www.facebook.com/ANFidesBolivia/posts/pfbid0p5P3NZsX4LkUk3vkwLJkvTXMtnsyjbsNN52QxuoRzdLM1jWz4GdoDpoYbVcXNdKol?comment_id=2315571449017392&__cft__[0]=AZhiyaJJimJc5vdIVSr9Ia4BosEpf9nr5VnK6QYeX7DXzg0jbJvbbz1gMlV1OWx61adI-Bp-vqFgNj97d0ht3NGO7CeDW0tX2EO3fphIXScUunBgFRiG7RnKUhDDgLPgJapNfCotvnrWLBKGSERhQ3k_Y_lAnHAtFTthHJTAhQ6erBTRpWW4tnKa_ak&__tn__=R-R"
         }
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-22T21:20:10-04:00",
+      "last_seen_at": "2026-12-23T03:51:37-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
     {
-      "id": "db0812908353af3a",
+      "id": "b9d87d13a724a646",
       "source_id": "fb_alcaldia_el_alto",
       "source_name": "Gobierno Autónomo Municipal de El Alto",
       "source_url": "https://www.facebook.com/ElAltoAlcaldia/",
       "source_class": "facebook_official",
       "source_tier": 1,
-      "source_icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=IqCzBd8cfqQQ7kNvwFhqS2J&_nc_oc=AdrBbeWwZI6fpdtxu7peqnQiAKr53IKm-Ax-xQmFLUrpgR4DYJT8r7f4zolR-4lJ4TQ&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=K2RWNf-9OuKxHDAT2yAj_A&_nc_ss=7f389&oh=00_AQWX92cspaWzQs9elaswpJTAWZIuFVedo3pHnj9rTKNv5A&oe=6B310780",
-      "url": "https://www.facebook.com/ElAltoAlcaldia/posts/pfbid0sXfv12R5rBzQPdPbRz8yZZ2sjeRyL4YCb6NC6Fv2945QWf2gNVaiYhLKbpy4hBJDl?__cft__[0]=AZj31FQYd0EIQGqmfeP5A2foL1JghDEOk7v99tezRGBeU8AU7BgbqSWF3KHTgjyVUef7A3UVFPC9I35lnaOzuDOm0pkaOd7OxQGituHR0x4CxYrv5n532qni5K7nD9B1rUhSwkyJ7U6JFu3z7rD1ufBRxWYJE73Ds7B5C239GkNJRaTVuiCil-dr4NI&__tn__=%2CO%2CP-R",
+      "source_icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=IqCzBd8cfqQQ7kNvwGtnJpN&_nc_oc=AdqnYTJ1XQMAV9WdaWXJdQOpX0Ahc-wb4nnUVUrsnHJcpdH7cVYXxwalP1v7c8JF9j8&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=_9mx5XS_GNGNKZ0LUriH3g&_nc_ss=7f389&oh=00_AQVrhdrd_D9gIf4h3_DNXq4ibw73m0p3O8rYsw_YzyPZwQ&oe=6B313FC0",
+      "url": "https://www.facebook.com/ElAltoAlcaldia/posts/pfbid026HTjzNGcJWvM5wjxod39Ky7zp75VbHVUa97xw4c8hbedihmjYcD4Rovis2ArfQ78l?__cft__[0]=AZjdU3paPDOXLUBYmSF-9ikQ7zhzC-c07GlwO3r3d3ILhqki3zfcjixzbD5sgZY0H57aBunRjEubM2blFEK0FlcDRwOeDotV5bmeVzFuxhwV5-E3auoosmwOYyEmIkl3VQ6Bhm5zB2FxW2OvCnv7McWZDPNx0jTbINDL8FcwKFmIHk8YpuE1HAK08RQ&__tn__=%2CO%2CP-R",
       "published_at": null,
-      "scraped_at": "2026-12-22T21:20:10-04:00",
+      "scraped_at": "2026-12-23T03:51:37-04:00",
       "department": "La Paz",
       "municipality": "El Alto",
       "city": "El Alto",
@@ -186,30 +196,35 @@
       "status": "precaucion",
       "closure_scope": null,
       "severity": "media",
-      "confidence": 0.88,
-      "relevance_score": 45,
+      "confidence": 0.95,
+      "relevance_score": 64,
       "filter_reasons": [
-        "contexto_vial:2",
+        "contexto_vial:3",
         "evento:deterioro_vial",
+        "via_detectada:1",
+        "sector_detectado:1",
         "terminos_viales:4",
-        "fuente_oficial_facebook",
-        "umbral_oficial_reducido"
+        "fuente_oficial_facebook"
       ],
       "title": "Gobierno Autónomo Municipal de El Alto",
-      "description": "Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno Autónomo Municipal de El Alto, a través de la... Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno... Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno Autónomo Municipal de El Alto, a través de la Subalcaldía del Distrito Municipal 14, realizó la entrega definitiva de nueve proyectos de enlosetado y construcción de cordones de acera en diferentes Urbanizaciones, obras destinadas a mejorar la transitabilidad vehicular y peatonal, además de brindar mejores condiciones de seguridad a las familias alteñas. Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno Autónomo Municipal de El Alto, a través de la Subalcaldía del Distrito Municipal 14, realizó la entrega definitiva de nueve proyectos de enlosetado y construcción de cordones de acera en diferentes Urbanizaciones, obras destinadas a mejorar la transitabilidad vehicular y peatonal, además de brindar mejores condiciones de seguridad a las familias alteñas. ¡Todo esto es para ustedes, niños y niñas de El Alto! Gracias al pueblo alteño, servidores públicos, empresas y chasquis voluntarios. ¡Nos vemos este 23 de diciembre! #GAMEA #ElAlto #Juguetes #Navidad #NiñosyNiñas ¡Todo esto es para ustedes, niños y niñas de El Alto! Gracias al pueblo alteño, servidores públicos, empresas y chasquis voluntarios. ¡Nos vemos este 23 de diciembre! #GAMEA #ElAlto #Juguetes #Navidad #NiñosyNiñas Alcalde Ratero renuncieeee Y donde y cuando se repartirá A usted siempre le gustó ser solidario con las familias humildes....¡¡¡ Gracias por su generoso corazón!!! Los baches cuando Pff renuncie hay mis inseguridad Excelente trabajo en favor de la chiti sonrisa 14 distritos recorridos y juguetes decomisados ¡La Navidad se llena de esperanza y alegría para nuestros niños! Desde las 14 subalcaldías compartiremos momentos de felicidad, ilusión y sonrisas con la entrega de juguetes, porque cada pequeño merece vivir la magia de esta época. ¡Que ningún niño se quede sin sonreír! #ChitiSonrisa #ElAlto #Navidad2026 #GestiónConElPueblo #AlegríaParaNuestrosNiños ¡La Navidad se llena de esperanza y alegría para nuestros niños! Desde las 14 subalcaldías compartiremos momentos de felicidad, ilusión y sonrisas con la entrega de juguetes, porque cada pequeño merece vivir la magia de esta época. ¡Que ningún niño se quede sin sonreír! #ChitiSonrisa #ElAlto #Navidad2026 #GestiónConElPueblo #AlegríaParaNuestrosNiños Pero en cuáles Cuatro urbanizaciones del Distrito 3 cuentan con nuevas obras municipales que fortalecen los espacios deportivos, recreativos y de atención infantil. La Subalcaldía del Distrito 3 entregó estas infraestructuras en beneficio de las familias alteñas, con una inversión de Bs 751.731 #ElAlto #GAMEA #Obras Cuatro urbanizaciones del Distrito 3 cuentan con nuevas obras municipales que fortalecen los espacios deportivos, recreativos y de atención infantil. La Subalcaldía del Distrito 3 entregó estas infraestructuras en beneficio de las familias alteñas, con una inversión de Bs 751.731 #ElAlto #GAMEA #Obras Alcaldía entrega este miércoles 24.315 juguetes para la Navidad de los niños alteños La campaña navideña “Por la Chiti Sonrisa de los Niños Alteños” logró reunir un total de 24.315 juguetes, que serán distribuidos este 23 de diciembre de manera simultánea en las 14 subalcaldías de la ciudad, a partir de las 10:00. Alcaldía entrega este miércoles 24.315 juguetes para la Navidad de los niños alteños La campaña navideña “Por la Chiti Sonrisa de los Niños Alteños” logró reunir un total de 24.315 juguetes, que serán distribuidos este 23 de diciembre de manera simultánea en las 14 subalcaldías de la ciudad, a partir de las 10:00. Los juguetes no se comen. ¡Dale una segunda vida a tus llantas y botellas plásticas! Llévalas a la Dirección de Gestión Integral de Residuos, detrás del Mercado Ciudad Satélite, y cámbialas por un plantín. Horario de atención: 08:00 a 12:00 y de 14:00 a 18:00. ¡Reciclemos hoy por una ciudad más limpia! #ElAlto #Reciclaje #CiudadLimpia #MedioAmbiente #GestiónMunicipal ¡Dale una segunda vida a tus llantas y botellas plásticas! Llévalas a la Dirección de Gestión Integral de Residuos, detrás del Mercado Ciudad Satélite, y cámbialas por un plantín. Horario de atención: 08:00 a 12:00 y de 14:00 a 18:00. ¡Reciclemos hoy por una ciudad más limpia! #ElAlto #Reciclaje #CiudadLimpia #MedioAmbiente #GestiónMunicipal Cuatro urbanizaciones del Distrito 3 se benefician con nuevas obras municipales Cuatro obras destinadas a mejorar los espacios deportivos, recreativos y de atención infantil fueron entregadas por la Subalcaldía del Distrito 3, con una inversión t",
-      "original_text": "Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno Autónomo Municipal de El Alto, a través de la... Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno... Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno Autónomo Municipal de El Alto, a través de la Subalcaldía del Distrito Municipal 14, realizó la entrega definitiva de nueve proyectos de enlosetado y construcción de cordones de acera en diferentes Urbanizaciones, obras destinadas a mejorar la transitabilidad vehicular y peatonal, además de brindar mejores condiciones de seguridad a las familias alteñas. Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno Autónomo Municipal de El Alto, a través de la Subalcaldía del Distrito Municipal 14, realizó la entrega definitiva de nueve proyectos de enlosetado y construcción de cordones de acera en diferentes Urbanizaciones, obras destinadas a mejorar la transitabilidad vehicular y peatonal, además de brindar mejores condiciones de seguridad a las familias alteñas. ¡Todo esto es para ustedes, niños y niñas de El Alto! Gracias al pueblo alteño, servidores públicos, empresas y chasquis voluntarios. ¡Nos vemos este 23 de diciembre! #GAMEA #ElAlto #Juguetes #Navidad #NiñosyNiñas ¡Todo esto es para ustedes, niños y niñas de El Alto! Gracias al pueblo alteño, servidores públicos, empresas y chasquis voluntarios. ¡Nos vemos este 23 de diciembre! #GAMEA #ElAlto #Juguetes #Navidad #NiñosyNiñas Alcalde Ratero renuncieeee Y donde y cuando se repartirá A usted siempre le gustó ser solidario con las familias humildes....¡¡¡ Gracias por su generoso corazón!!! Los baches cuando Pff renuncie hay mis inseguridad Excelente trabajo en favor de la chiti sonrisa 14 distritos recorridos y juguetes decomisados ¡La Navidad se llena de esperanza y alegría para nuestros niños! Desde las 14 subalcaldías compartiremos momentos de felicidad, ilusión y sonrisas con la entrega de juguetes, porque cada pequeño merece vivir la magia de esta época. ¡Que ningún niño se quede sin sonreír! #ChitiSonrisa #ElAlto #Navidad2026 #GestiónConElPueblo #AlegríaParaNuestrosNiños ¡La Navidad se llena de esperanza y alegría para nuestros niños! Desde las 14 subalcaldías compartiremos momentos de felicidad, ilusión y sonrisas con la entrega de juguetes, porque cada pequeño merece vivir la magia de esta época. ¡Que ningún niño se quede sin sonreír! #ChitiSonrisa #ElAlto #Navidad2026 #GestiónConElPueblo #AlegríaParaNuestrosNiños Pero en cuáles Cuatro urbanizaciones del Distrito 3 cuentan con nuevas obras municipales que fortalecen los espacios deportivos, recreativos y de atención infantil. La Subalcaldía del Distrito 3 entregó estas infraestructuras en beneficio de las familias alteñas, con una inversión de Bs 751.731 #ElAlto #GAMEA #Obras Cuatro urbanizaciones del Distrito 3 cuentan con nuevas obras municipales que fortalecen los espacios deportivos, recreativos y de atención infantil. La Subalcaldía del Distrito 3 entregó estas infraestructuras en beneficio de las familias alteñas, con una inversión de Bs 751.731 #ElAlto #GAMEA #Obras Alcaldía entrega este miércoles 24.315 juguetes para la Navidad de los niños alteños La campaña navideña “Por la Chiti Sonrisa de los Niños Alteños” logró reunir un total de 24.315 juguetes, que serán distribuidos este 23 de diciembre de manera simultánea en las 14 subalcaldías de la ciudad, a partir de las 10:00. Alcaldía entrega este miércoles 24.315 juguetes para la Navidad de los niños alteños La campaña navideña “Por la Chiti Sonrisa de los Niños Alteños” logró reunir un total de 24.315 juguetes, que serán distribuidos este 23 de diciembre de manera simultánea en las 14 subalcaldías de la ciudad, a partir de las 10:00. Los juguetes no se comen. ¡Dale una segunda vida a tus llantas y botellas plásticas! Llévalas a la Dirección de Gestión Integral de Residuos, detrás del Mercado Ciudad Satélite, y cámbialas por un plantín. Horario de atención: 08:00 a 12:00 y de 14:00 a 18:00. ¡Reciclemos hoy por una ciudad más limpia! #ElAlto #Reciclaje #CiudadLimpia #MedioAmbiente #GestiónMunicipal ¡Dale una segunda vida a tus llantas y botellas plásticas! Llévalas a la Dirección de Gestión Integral de Residuos, detrás del Mercado Ciudad Satélite, y cámbialas por un plantín. Horario de atención: 08:00 a 12:00 y de 14:00 a 18:00. ¡Reciclemos hoy por una ciudad más limpia! #ElAlto #Reciclaje #CiudadLimpia #MedioAmbiente #GestiónMunicipal Cuatro urbanizaciones del Distrito 3 se benefician con nuevas obras municipales Cuatro obras destinadas a mejorar los espacios deportivos, recreativos y de atención infantil fueron entregadas por la Subalcaldía del Distrito 3, con una inversión total de Bs 751.731, en beneficio de vecinos de diferentes Urbanizaciones. Cuatro urbanizaciones del Distrito 3 se benefician con nuevas obras municipales Cuatro obras destinadas a mejorar los espacios deportivos, recreativos y de atención infantil fueron entregadas por la Subalcaldía del Distrito 3, con una inversión total de Bs 751.731, en beneficio de vecinos de diferentes Urbanizaciones. ¡La Plazuela Exaltación vuelve a brillar! Después de 15 años de descuido, hoy las familias y los niños cuentan con un espacio recuperado para disfrutar y compartir. #ElAlto #ObrasParaElPueblo #Distrito1 #VillaExaltación #GestiónMunicipal ¡La Plazuela Exaltación vuelve a brillar! Después de 15 años de descuido, hoy las familias y los niños cuentan con un espacio recuperado para disfrutar y compartir. #ElAlto #ObrasParaElPueblo #Distrito1 #VillaExaltación #GestiónMunicipal Realizan la entrega del mejoramiento de la Plazuela Exaltación del Distrito 1 PRENSA GAMEA/22.12.26 En atención al requerimiento vecinal, la Subalcaldía del Distrito 1 hizo la entrega definitiva de la obra: Mejoramiento de la Plazuela Exaltación 1ra Sección. Realizan la entrega del mejoramiento de la Plazuela Exaltación del Distrito 1 PRENSA GAMEA/22.12.26 En atención al requerimiento vecinal, la Subalcaldía del Distrito 1 hizo la entrega definitiva de la obra: Mejoramiento de la Plazuela Exaltación 1ra Sección. ¡Conoce la calidad del aire en El Alto! Según el índice de Contaminación Atmosférica (ICA), durante el mes de noviembre, registra en un nivel de 32, correspondiente a una calidad del aire bueno y un riesgo bajo. Se recomienda a la población mantener el cuidado del medioambiente y contribuir a reducir la contaminación para proteger la salud de los alteños. #ElAlto #ElAltoBolivia #CalidadDelAire #Ica ¡Conoce la calidad del aire en El Alto! Según el índice de Contaminación Atmosférica (ICA), durante el mes de noviembre, registra en un nivel de 32, correspondiente a una calidad del aire bueno y un riesgo bajo. Se recomienda a la población mantener el cuidado del medioambiente y contribuir a reducir la contaminación para proteger la salud de los alteños. #ElAlto #ElAltoBolivia #CalidadDelAire #Ica Alcaldía exige a Trébol reanudar el recojo de residuos acumulados sin condicionar el diálogo El Alcalde, Eliser Roca Tancara, exigió a la empresa Trebol S.A. reanudar de inmediato el recojo de residuos acumulados durante cuatro días en la ciudad y afirmó estar dispuesto a dialogar sin condicionamientos y en beneficio de la población. Alcaldía exige a Trébol reanudar el recojo de residuos acumulados sin condicionar el diálogo El Alcalde, Eliser Roca Tancara, exigió a la empresa Trebol S.A. reanudar de inmediato el recojo de residuos acumulados durante cuatro días en la ciudad y afirmó estar dispuesto a dialogar sin condicionamientos y en beneficio de la población. Se. Puede. Reciclar. Y. Hay. Está. La. Solucion Parece el pollo paz",
-      "roads": [],
-      "places": [],
+      "description": "Municipio concluyó entrega de ayuda humanitaria a pacientes de cuatro hospitales de El Alto A pocos días de la Navidad y como una expresión de solidaridad, el municipio concluyó con la entrega de... Municipio concluyó entrega de ayuda humanitaria a pacientes de cuatro hospitales de El Alto A pocos días de la Navidad y como una expresión de... Municipio concluyó entrega de ayuda humanitaria a pacientes de cuatro hospitales de El Alto A pocos días de la Navidad y como una expresión de solidaridad, el municipio concluyó con la entrega de ayuda humanitaria a los pacientes en condición de vulnerabilidad de cuatro hospitales de la ciudad de El Alto. Municipio concluyó entrega de ayuda humanitaria a pacientes de cuatro hospitales de El Alto A pocos días de la Navidad y como una expresión de solidaridad, el municipio concluyó con la entrega de ayuda humanitaria a los pacientes en condición de vulnerabilidad de cuatro hospitales de la ciudad de El Alto. Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno Autónomo Municipal de El Alto, a través de la Subalcaldía del Distrito Municipal 14, realizó la entrega definitiva de nueve proyectos de enlosetado y construcción de cordones de acera en diferentes Urbanizaciones, obras destinadas a mejorar la transitabilidad vehicular y peatonal, además de brindar mejores condiciones de seguridad a las familias alteñas. Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno Autónomo Municipal de El Alto, a través de la Subalcaldía del Distrito Municipal 14, realizó la entrega definitiva de nueve proyectos de enlosetado y construcción de cordones de acera en diferentes Urbanizaciones, obras destinadas a mejorar la transitabilidad vehicular y peatonal, además de brindar mejores condiciones de seguridad a las familias alteñas. Obras que benefician a la población, siga trabajando hermano Alcalde ¡Todo esto es para ustedes, niños y niñas de El Alto! Gracias al pueblo alteño, servidores públicos, empresas y chasquis voluntarios. ¡Nos vemos este 23 de diciembre! #GAMEA #ElAlto #Juguetes #Navidad #NiñosyNiñas ¡Todo esto es para ustedes, niños y niñas de El Alto! Gracias al pueblo alteño, servidores públicos, empresas y chasquis voluntarios. ¡Nos vemos este 23 de diciembre! #GAMEA #ElAlto #Juguetes #Navidad #NiñosyNiñas Los baches cuando Alcalde Ratero renuncieeee Y donde y cuando se repartirá Obras? Jajajaja todo e ra obligado jamali jamón serrano A usted siempre le gustó ser solidario con las familias humildes....¡¡¡ Gracias por su generoso corazón!!! En qué lugar se repartirá Cuando bienes a hacer inspección a la Av. Adrian Castillo de la zona Alto Lima Donde y que hora se repartirá?? ¡La Navidad se llena de esperanza y alegría para nuestros niños! Desde las 14 subalcaldías compartiremos momentos de felicidad, ilusión y sonrisas con la entrega de juguetes, porque cada pequeño merece vivir la magia de esta época. ¡Que ningún niño se quede sin sonreír! #ChitiSonrisa #ElAlto #Navidad2026 #GestiónConElPueblo #AlegríaParaNuestrosNiños ¡La Navidad se llena de esperanza y alegría para nuestros niños! Desde las 14 subalcaldías compartiremos momentos de felicidad, ilusión y sonrisas con la entrega de juguetes, porque cada pequeño merece vivir la magia de esta época. ¡Que ningún niño se quede sin sonreír! #ChitiSonrisa #ElAlto #Navidad2026 #GestiónConElPueblo #AlegríaParaNuestrosNiños Feliz Navidad para todo el pueblo Alteño... Pero en cuáles Pero dónde??? Informen por favor del distrito 3 Muy bien, adelante señor alcalde. En el distrito 4 entregará juguetes a los niños mañana a las 10:00 AM Cuatro urbanizaciones del Distrito 3 cuentan con nuevas obras municipales que fortalecen los espacios deportivos, recreativos y de atención infantil. La Subalcaldía del Distrito 3 entregó estas infraestructuras en beneficio de las familias alteñas, con una inversión de Bs 751.731 #ElAlto #GAMEA #Obras Cuatro urbanizaciones del Distrito 3 cuentan con nuevas obras municipales que fortalecen los espacios deportivos, recreativos y de atención infantil. La Subalcaldía del Distrito 3 entregó estas infraestructuras en beneficio de las familias alteñas, con una inversión de Bs 751.731 #ElAlto #GAMEA #Obras Alcaldía entrega este miércoles 24.315 juguetes para la Navidad de los niños alteños La campaña navideña “Por la Chiti Sonrisa de los Niños Alteños” logró reunir un total de 24.315 juguetes, que serán distribuidos este 23 de diciembre de manera simultánea en las 14 subalcaldías de la ciudad, a partir de las 10:00. Alcaldía entrega este miércoles 24.315 juguetes para la Navidad de los niños alteños La campaña navideña “Por la Chiti Sonrisa de los Niños Alteños” logró reunir un total de 24.315 juguetes, que serán distribuidos este 23 de diciembre de manera simultánea en las 14 subalcaldías de la ciudad, a partir de las 10:00. Espero que t",
+      "original_text": "Municipio concluyó entrega de ayuda humanitaria a pacientes de cuatro hospitales de El Alto A pocos días de la Navidad y como una expresión de solidaridad, el municipio concluyó con la entrega de... Municipio concluyó entrega de ayuda humanitaria a pacientes de cuatro hospitales de El Alto A pocos días de la Navidad y como una expresión de... Municipio concluyó entrega de ayuda humanitaria a pacientes de cuatro hospitales de El Alto A pocos días de la Navidad y como una expresión de solidaridad, el municipio concluyó con la entrega de ayuda humanitaria a los pacientes en condición de vulnerabilidad de cuatro hospitales de la ciudad de El Alto. Municipio concluyó entrega de ayuda humanitaria a pacientes de cuatro hospitales de El Alto A pocos días de la Navidad y como una expresión de solidaridad, el municipio concluyó con la entrega de ayuda humanitaria a los pacientes en condición de vulnerabilidad de cuatro hospitales de la ciudad de El Alto. Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno Autónomo Municipal de El Alto, a través de la Subalcaldía del Distrito Municipal 14, realizó la entrega definitiva de nueve proyectos de enlosetado y construcción de cordones de acera en diferentes Urbanizaciones, obras destinadas a mejorar la transitabilidad vehicular y peatonal, además de brindar mejores condiciones de seguridad a las familias alteñas. Distrito 14 transforma sus calles con nueve obras viales y una inversión de Bs 1.6 millones Con una inversión total de Bs 1.684.650, el Gobierno Autónomo Municipal de El Alto, a través de la Subalcaldía del Distrito Municipal 14, realizó la entrega definitiva de nueve proyectos de enlosetado y construcción de cordones de acera en diferentes Urbanizaciones, obras destinadas a mejorar la transitabilidad vehicular y peatonal, además de brindar mejores condiciones de seguridad a las familias alteñas. Obras que benefician a la población, siga trabajando hermano Alcalde ¡Todo esto es para ustedes, niños y niñas de El Alto! Gracias al pueblo alteño, servidores públicos, empresas y chasquis voluntarios. ¡Nos vemos este 23 de diciembre! #GAMEA #ElAlto #Juguetes #Navidad #NiñosyNiñas ¡Todo esto es para ustedes, niños y niñas de El Alto! Gracias al pueblo alteño, servidores públicos, empresas y chasquis voluntarios. ¡Nos vemos este 23 de diciembre! #GAMEA #ElAlto #Juguetes #Navidad #NiñosyNiñas Los baches cuando Alcalde Ratero renuncieeee Y donde y cuando se repartirá Obras? Jajajaja todo e ra obligado jamali jamón serrano A usted siempre le gustó ser solidario con las familias humildes....¡¡¡ Gracias por su generoso corazón!!! En qué lugar se repartirá Cuando bienes a hacer inspección a la Av. Adrian Castillo de la zona Alto Lima Donde y que hora se repartirá?? ¡La Navidad se llena de esperanza y alegría para nuestros niños! Desde las 14 subalcaldías compartiremos momentos de felicidad, ilusión y sonrisas con la entrega de juguetes, porque cada pequeño merece vivir la magia de esta época. ¡Que ningún niño se quede sin sonreír! #ChitiSonrisa #ElAlto #Navidad2026 #GestiónConElPueblo #AlegríaParaNuestrosNiños ¡La Navidad se llena de esperanza y alegría para nuestros niños! Desde las 14 subalcaldías compartiremos momentos de felicidad, ilusión y sonrisas con la entrega de juguetes, porque cada pequeño merece vivir la magia de esta época. ¡Que ningún niño se quede sin sonreír! #ChitiSonrisa #ElAlto #Navidad2026 #GestiónConElPueblo #AlegríaParaNuestrosNiños Feliz Navidad para todo el pueblo Alteño... Pero en cuáles Pero dónde??? Informen por favor del distrito 3 Muy bien, adelante señor alcalde. En el distrito 4 entregará juguetes a los niños mañana a las 10:00 AM Cuatro urbanizaciones del Distrito 3 cuentan con nuevas obras municipales que fortalecen los espacios deportivos, recreativos y de atención infantil. La Subalcaldía del Distrito 3 entregó estas infraestructuras en beneficio de las familias alteñas, con una inversión de Bs 751.731 #ElAlto #GAMEA #Obras Cuatro urbanizaciones del Distrito 3 cuentan con nuevas obras municipales que fortalecen los espacios deportivos, recreativos y de atención infantil. La Subalcaldía del Distrito 3 entregó estas infraestructuras en beneficio de las familias alteñas, con una inversión de Bs 751.731 #ElAlto #GAMEA #Obras Alcaldía entrega este miércoles 24.315 juguetes para la Navidad de los niños alteños La campaña navideña “Por la Chiti Sonrisa de los Niños Alteños” logró reunir un total de 24.315 juguetes, que serán distribuidos este 23 de diciembre de manera simultánea en las 14 subalcaldías de la ciudad, a partir de las 10:00. Alcaldía entrega este miércoles 24.315 juguetes para la Navidad de los niños alteños La campaña navideña “Por la Chiti Sonrisa de los Niños Alteños” logró reunir un total de 24.315 juguetes, que serán distribuidos este 23 de diciembre de manera simultánea en las 14 subalcaldías de la ciudad, a partir de las 10:00. Espero que todos los niños de los 14 distritos reciban sus regalos. Aplausos super Que dia. Van regalar. En distrtrito 3 Los juguetes no se comen. Haga algo por los animalitos del Alto es un pena total en que situación están!!! Campañas masivas de esterilización a costo Social de una vez!!! ¡Dale una segunda vida a tus llantas y botellas plásticas! Llévalas a la Dirección de Gestión Integral de Residuos, detrás del Mercado Ciudad Satélite, y cámbialas por un plantín. Horario de atención: 08:00 a 12:00 y de 14:00 a 18:00. ¡Reciclemos hoy por una ciudad más limpia! #ElAlto #Reciclaje #CiudadLimpia #MedioAmbiente #GestiónMunicipal ¡Dale una segunda vida a tus llantas y botellas plásticas! Llévalas a la Dirección de Gestión Integral de Residuos, detrás del Mercado Ciudad Satélite, y cámbialas por un plantín. Horario de atención: 08:00 a 12:00 y de 14:00 a 18:00. ¡Reciclemos hoy por una ciudad más limpia! #ElAlto #Reciclaje #CiudadLimpia #MedioAmbiente #GestiónMunicipal Cuatro urbanizaciones del Distrito 3 se benefician con nuevas obras municipales Cuatro obras destinadas a mejorar los espacios deportivos, recreativos y de atención infantil fueron entregadas por la Subalcaldía del Distrito 3, con una inversión total de Bs 751.731, en beneficio de vecinos de diferentes Urbanizaciones. Cuatro urbanizaciones del Distrito 3 se benefician con nuevas obras municipales Cuatro obras destinadas a mejorar los espacios deportivos, recreativos y de atención infantil fueron entregadas por la Subalcaldía del Distrito 3, con una inversión total de Bs 751.731, en beneficio de vecinos de diferentes Urbanizaciones. ¡La Plazuela Exaltación vuelve a brillar! Después de 15 años de descuido, hoy las familias y los niños cuentan con un espacio recuperado para disfrutar y compartir. #ElAlto #ObrasParaElPueblo #Distrito1 #VillaExaltación #GestiónMunicipal ¡La Plazuela Exaltación vuelve a brillar! Después de 15 años de descuido, hoy las familias y los niños cuentan con un espacio recuperado para disfrutar y compartir. #ElAlto #ObrasParaElPueblo #Distrito1 #VillaExaltación #GestiónMunicipal Realizan la entrega del mejoramiento de la Plazuela Exaltación del Distrito 1 PRENSA GAMEA/22.12.26 En atención al requerimiento vecinal, la Subalcaldía del Distrito 1 hizo la entrega definitiva de la obra: Mejoramiento de la Plazuela Exaltación 1ra Sección. Realizan la entrega del mejoramiento de la Plazuela Exaltación del Distrito 1 PRENSA GAMEA/22.12.26 En atención al requerimiento vecinal, la Subalcaldía del Distrito 1 hizo la entrega definitiva de la obra: Mejoramiento de la Plazuela Exaltación 1ra Sección. ¡Conoce la calidad del aire en El Alto! Según el índice de Contaminación Atmosférica (ICA), durante el mes de noviembre, registra en un nivel de 32, correspondiente a una calidad del aire bueno y un riesgo bajo. Se recomienda a la población mantener el cuidado del medioambiente y contribuir a reducir la contaminación para proteger la salud de los alteños. #ElAlto #ElAltoBolivia #CalidadDelAire #Ica ¡Conoce la calidad del aire en El Alto! Según el índice de Contaminación Atmosférica (ICA), durante el mes de noviembre, registra en un nivel de 32, correspondiente a una calidad del aire bueno y un riesgo bajo. Se recomienda a la población mantener el cuidado del medioambiente y contribuir a reducir la contaminación para proteger la salud de los alteños. #ElAlto #ElAltoBolivia #CalidadDelAire #Ica Desde que está el alcalde el aire está más contaminado",
+      "roads": [
+        "Av. Adrian Castillo de la"
+      ],
+      "places": [
+        "zona Alto Lima Donde y que hora se repartirá?? ¡La Navidad se llena de esperanza y alegría para nuestros niños!"
+      ],
       "kilometer_mentions": [],
       "directions": [
         "de Gestión Integral de Residuos",
-        "Distrito 14 transforma sus c -> lles con nueve obras viales y una inversi",
-        "de Bs 1.6 millones Con una inversión tot -> l de Bs 1.684.650",
-        "el Gobierno Autónomo Municipal de El -> lto",
-        "a través de la... Distrito 14 transform -> sus calles con nueve obras viales y una i",
-        "el Gobierno... Distrito 14 transform -> sus calles con nueve obras viales y una i",
-        "a través de la Subalcaldí -> del Distrito Municipal 14",
-        "realizó la entrega definitiv -> de nueve proyectos de enlosetado y constr"
+        "Municipio concluyó entrega de ayuda hum -> nitaria a pacientes de cuatro hospitales",
+        "de El Alto A pocos días de la Navid -> d y como una expresión de solidaridad",
+        "el municipio concluyó con la entreg -> de... Municipio concluyó entrega de ayuda",
+        "humanitaria a pacientes de cuatro hospit -> les de El Alto A pocos días de la Navidad",
+        "y como un -> expresión de... Municipio concluyó entreg",
+        "de ayuda humanitaria a pacientes de cu -> tro hospitales de El Alto A pocos días de",
+        "la Navidad y como una expresión de solid -> ridad"
       ],
       "alternative_routes": [
         "a la población mantener el cuidado del medioambiente y contribuir a reducir la contaminación para proteger la salud de los alteños"
@@ -231,32 +246,32 @@
       ],
       "latitude": null,
       "longitude": null,
-      "location_query": "El Alto, La Paz, Bolivia",
+      "location_query": "Av. Adrian Castillo de la, El Alto, La Paz, Bolivia",
       "image_urls": [
-        "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/982030418_1169074392496415_3008730118471824465_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=51glYyPBKVUQ7kNvwFJ155O&_nc_oc=AdoQIf7mCgwn47LnnO4JI8wAPZvGROdEWnj4fFbXgFKH-Z6rilbl-KPwe7NLxaYQLHs&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=AMFWrKnS50nRZi4nhnIQzQ&_nc_ss=7f389&oh=00_AQVAbtOJIbYygYEnRZqEFv5i61iyEfocBJXyW99Ke4uGQQ&oe=6B30FEC3",
-        "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/982030418_1169074392496415_3008730118471824465_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=51glYyPBKVUQ7kNvwFJ155O&_nc_oc=AdoQIf7mCgwn47LnnO4JI8wAPZvGROdEWnj4fFbXgFKH-Z6rilbl-KPwe7NLxaYQLHs&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=O9p-a5uiyFO9W9fY5THBQg&_nc_ss=7f389&oh=00_AQWdjoUspxhcxB5kUDuEiNux1wNCtLbFaWjIacg-4CWygg&oe=6B30FEC3",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/973471615_1185169640554716_7666851948986888353_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=b6SZsFUuo1oQ7kNvwHqjFlx&_nc_oc=AdpBq0haTqhIdoLMTE9yT2-i6zpNu-yG2WjbqsAK-v-yroXcIvkIweZ7IC6Xhy9d6TQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=O9p-a5uiyFO9W9fY5THBQg&_nc_ss=7f389&oh=00_AQXff4yzgmEzKBN1uRBcKuocsf3vLWeta8BJeGCeDp_C0w&oe=6B310F04",
-        "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/939101224_1200340645823246_1020049478990877645_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PtuLraIIZhEQ7kNvwGPcdK9&_nc_oc=Adq1J1wv21oJD8Y9_BwrKG36bPEb1uq39s5q9OnvPtZW3Znr9cUYEBrI2vmZqx1yDRE&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=O9p-a5uiyFO9W9fY5THBQg&_nc_ss=7f389&oh=00_AQX_8r5wUAg2dETv6E1Rqjoa32M2YAJNMJVdFH_wW3OQVQ&oe=6B30E08F",
-        "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/981029105_1227249569835349_2940335191596122889_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_HzuFdADZwAQ7kNvwFmq53N&_nc_oc=Adp8aGoj1WWSYDuSJ6v8slhHA1q5bhwHO5RJeGcQRx0QAOHF_NeGSuA97Yfvm8w--k0&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=O9p-a5uiyFO9W9fY5THBQg&_nc_ss=7f389&oh=00_AQXaZU3wcCJe9MNc2hwp870BwdfoGpIH1jIHogMyxbrrJg&oe=6B30EC89",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/974746739_1155810320562256_8112570053416429487_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xzdtOqE6VHsQ7kNvwEhCFJ1&_nc_oc=AdqXeT_JhigmgxNomU7O7OiLp-yEJ3nqd-dXrxVdzv53aBmIDpL7__3Mt5NQ_f6W8s0&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=O9p-a5uiyFO9W9fY5THBQg&_nc_ss=7f389&oh=00_AQWwgHFCoX4rU9Ye6zzpBkzhgub69V70chZ4DoEogpc0JQ&oe=6B30E82B"
+        "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/974746748_1641481737781611_1621782129540073292_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=p600x600&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=eUAutUML9wgQ7kNvwFGCgRb&_nc_oc=AdoSETz6TXtov5yDV5HI7uTNRGVJrQCqxeGoxk80_MW97vPcZg33nliEjuiJNwOWELA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=76ZNyTjFePe1CC_lSwkGxQ&_nc_ss=7f389&oh=00_AQX910xB5q75WD3M0GCqyjJGFNPV1B_koh6bY-yvwrEH1w&oe=6B316BCC",
+        "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/974746748_1641481737781611_1621782129540073292_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=eUAutUML9wgQ7kNvwFGCgRb&_nc_oc=AdoSETz6TXtov5yDV5HI7uTNRGVJrQCqxeGoxk80_MW97vPcZg33nliEjuiJNwOWELA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=F63b01VaMULsyR82gVfxoQ&_nc_ss=7f389&oh=00_AQVJU7Ay4n8CLmWUoEaw20QACh3JBMhXRe8TRC_IOnExvg&oe=6B316BCC",
+        "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/938275869_1195345296295182_1895618175948750391_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=MtyYX4qk7x8Q7kNvwEQdPCv&_nc_oc=AdoSl7G9AVyQrkdgbBiA2DLcRSN9LWYnouAlA_3mXg34gO6ROgQoAHPnPJZcv_8pqu0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=F63b01VaMULsyR82gVfxoQ&_nc_ss=7f389&oh=00_AQUfeIopgKN2TcA_m5kOZv-ptux6CwjAHclDTurFYHfwYg&oe=6B3134D6",
+        "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981940568_1162098933392494_3026194486336869600_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vqedXk1Sa2QQ7kNvwE3e_eJ&_nc_oc=Adr12CGM9F_B9j_fWjONkcmPzdLqZlbf9EVi5kSBA9wl0Ggc_41QCTeG4Amj704RAjA&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=F63b01VaMULsyR82gVfxoQ&_nc_ss=7f389&oh=00_AQWV-7JcgdIb7tLBKcupLy9sohS1lIlJbuxdvxYJMfEwXA&oe=6B315703",
+        "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/969949535_1230446636309734_8959193429980337460_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=kQhoXD2U7asQ7kNvwF7HY-4&_nc_oc=AdowlvwP4AisHq26IZQNyua3JTzJYL1LRJQ_W59f5gMZbmcOexkCVqn08qLGo3dDNlU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=F63b01VaMULsyR82gVfxoQ&_nc_ss=7f389&oh=00_AQWT386Q2qzzQBMB7Y3R0vxiDGx-v-oqXIG0Q99fTaw5wQ&oe=6B313601",
+        "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981466547_1077960388657866_2764097537648509_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Wl089sC50tIQ7kNvwFIlLGb&_nc_oc=Ado4SHFkR_Xem_uK6rStb3gcTwXCy6_rP_lE4aiVz9x0Kjo1TdB0LSL2ZWCkVqfqzos&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=F63b01VaMULsyR82gVfxoQ&_nc_ss=7f389&oh=00_AQU6y5NRWAzuc_l7Tghmr8UrQNTftvpxXSJVrC45zQj9Cg&oe=6B315CB2"
       ],
       "video_url": null,
       "video_thumbnail_url": null,
       "video_type": null,
       "is_official": true,
-      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/982030418_1169074392496415_3008730118471824465_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=51glYyPBKVUQ7kNvwFJ155O&_nc_oc=AdoQIf7mCgwn47LnnO4JI8wAPZvGROdEWnj4fFbXgFKH-Z6rilbl-KPwe7NLxaYQLHs&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=AMFWrKnS50nRZi4nhnIQzQ&_nc_ss=7f389&oh=00_AQVAbtOJIbYygYEnRZqEFv5i61iyEfocBJXyW99Ke4uGQQ&oe=6B30FEC3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/974746748_1641481737781611_1621782129540073292_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=p600x600&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=eUAutUML9wgQ7kNvwFGCgRb&_nc_oc=AdoSETz6TXtov5yDV5HI7uTNRGVJrQCqxeGoxk80_MW97vPcZg33nliEjuiJNwOWELA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=76ZNyTjFePe1CC_lSwkGxQ&_nc_ss=7f389&oh=00_AQX910xB5q75WD3M0GCqyjJGFNPV1B_koh6bY-yvwrEH1w&oe=6B316BCC",
       "has_image": true,
       "has_video": false,
       "media": {
         "images": [
-          "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/982030418_1169074392496415_3008730118471824465_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=51glYyPBKVUQ7kNvwFJ155O&_nc_oc=AdoQIf7mCgwn47LnnO4JI8wAPZvGROdEWnj4fFbXgFKH-Z6rilbl-KPwe7NLxaYQLHs&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=AMFWrKnS50nRZi4nhnIQzQ&_nc_ss=7f389&oh=00_AQVAbtOJIbYygYEnRZqEFv5i61iyEfocBJXyW99Ke4uGQQ&oe=6B30FEC3",
-          "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/982030418_1169074392496415_3008730118471824465_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=51glYyPBKVUQ7kNvwFJ155O&_nc_oc=AdoQIf7mCgwn47LnnO4JI8wAPZvGROdEWnj4fFbXgFKH-Z6rilbl-KPwe7NLxaYQLHs&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=O9p-a5uiyFO9W9fY5THBQg&_nc_ss=7f389&oh=00_AQWdjoUspxhcxB5kUDuEiNux1wNCtLbFaWjIacg-4CWygg&oe=6B30FEC3",
-          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/973471615_1185169640554716_7666851948986888353_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=b6SZsFUuo1oQ7kNvwHqjFlx&_nc_oc=AdpBq0haTqhIdoLMTE9yT2-i6zpNu-yG2WjbqsAK-v-yroXcIvkIweZ7IC6Xhy9d6TQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=O9p-a5uiyFO9W9fY5THBQg&_nc_ss=7f389&oh=00_AQXff4yzgmEzKBN1uRBcKuocsf3vLWeta8BJeGCeDp_C0w&oe=6B310F04",
-          "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/939101224_1200340645823246_1020049478990877645_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PtuLraIIZhEQ7kNvwGPcdK9&_nc_oc=Adq1J1wv21oJD8Y9_BwrKG36bPEb1uq39s5q9OnvPtZW3Znr9cUYEBrI2vmZqx1yDRE&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=O9p-a5uiyFO9W9fY5THBQg&_nc_ss=7f389&oh=00_AQX_8r5wUAg2dETv6E1Rqjoa32M2YAJNMJVdFH_wW3OQVQ&oe=6B30E08F",
-          "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/981029105_1227249569835349_2940335191596122889_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_HzuFdADZwAQ7kNvwFmq53N&_nc_oc=Adp8aGoj1WWSYDuSJ6v8slhHA1q5bhwHO5RJeGcQRx0QAOHF_NeGSuA97Yfvm8w--k0&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=O9p-a5uiyFO9W9fY5THBQg&_nc_ss=7f389&oh=00_AQXaZU3wcCJe9MNc2hwp870BwdfoGpIH1jIHogMyxbrrJg&oe=6B30EC89",
-          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/974746739_1155810320562256_8112570053416429487_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xzdtOqE6VHsQ7kNvwEhCFJ1&_nc_oc=AdqXeT_JhigmgxNomU7O7OiLp-yEJ3nqd-dXrxVdzv53aBmIDpL7__3Mt5NQ_f6W8s0&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=O9p-a5uiyFO9W9fY5THBQg&_nc_ss=7f389&oh=00_AQWwgHFCoX4rU9Ye6zzpBkzhgub69V70chZ4DoEogpc0JQ&oe=6B30E82B"
+          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/974746748_1641481737781611_1621782129540073292_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=p600x600&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=eUAutUML9wgQ7kNvwFGCgRb&_nc_oc=AdoSETz6TXtov5yDV5HI7uTNRGVJrQCqxeGoxk80_MW97vPcZg33nliEjuiJNwOWELA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=76ZNyTjFePe1CC_lSwkGxQ&_nc_ss=7f389&oh=00_AQX910xB5q75WD3M0GCqyjJGFNPV1B_koh6bY-yvwrEH1w&oe=6B316BCC",
+          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/974746748_1641481737781611_1621782129540073292_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=eUAutUML9wgQ7kNvwFGCgRb&_nc_oc=AdoSETz6TXtov5yDV5HI7uTNRGVJrQCqxeGoxk80_MW97vPcZg33nliEjuiJNwOWELA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=F63b01VaMULsyR82gVfxoQ&_nc_ss=7f389&oh=00_AQVJU7Ay4n8CLmWUoEaw20QACh3JBMhXRe8TRC_IOnExvg&oe=6B316BCC",
+          "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/938275869_1195345296295182_1895618175948750391_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=MtyYX4qk7x8Q7kNvwEQdPCv&_nc_oc=AdoSl7G9AVyQrkdgbBiA2DLcRSN9LWYnouAlA_3mXg34gO6ROgQoAHPnPJZcv_8pqu0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=F63b01VaMULsyR82gVfxoQ&_nc_ss=7f389&oh=00_AQUfeIopgKN2TcA_m5kOZv-ptux6CwjAHclDTurFYHfwYg&oe=6B3134D6",
+          "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981940568_1162098933392494_3026194486336869600_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vqedXk1Sa2QQ7kNvwE3e_eJ&_nc_oc=Adr12CGM9F_B9j_fWjONkcmPzdLqZlbf9EVi5kSBA9wl0Ggc_41QCTeG4Amj704RAjA&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=F63b01VaMULsyR82gVfxoQ&_nc_ss=7f389&oh=00_AQWV-7JcgdIb7tLBKcupLy9sohS1lIlJbuxdvxYJMfEwXA&oe=6B315703",
+          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/969949535_1230446636309734_8959193429980337460_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=kQhoXD2U7asQ7kNvwF7HY-4&_nc_oc=AdowlvwP4AisHq26IZQNyua3JTzJYL1LRJQ_W59f5gMZbmcOexkCVqn08qLGo3dDNlU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=F63b01VaMULsyR82gVfxoQ&_nc_ss=7f389&oh=00_AQWT386Q2qzzQBMB7Y3R0vxiDGx-v-oqXIG0Q99fTaw5wQ&oe=6B313601",
+          "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/981466547_1077960388657866_2764097537648509_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Wl089sC50tIQ7kNvwFIlLGb&_nc_oc=Ado4SHFkR_Xem_uK6rStb3gcTwXCy6_rP_lE4aiVz9x0Kjo1TdB0LSL2ZWCkVqfqzos&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=F63b01VaMULsyR82gVfxoQ&_nc_ss=7f389&oh=00_AQU6y5NRWAzuc_l7Tghmr8UrQNTftvpxXSJVrC45zQj9Cg&oe=6B315CB2"
         ],
-        "main_image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/982030418_1169074392496415_3008730118471824465_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=51glYyPBKVUQ7kNvwFJ155O&_nc_oc=AdoQIf7mCgwn47LnnO4JI8wAPZvGROdEWnj4fFbXgFKH-Z6rilbl-KPwe7NLxaYQLHs&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=AMFWrKnS50nRZi4nhnIQzQ&_nc_ss=7f389&oh=00_AQVAbtOJIbYygYEnRZqEFv5i61iyEfocBJXyW99Ke4uGQQ&oe=6B30FEC3",
+        "main_image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/974746748_1641481737781611_1621782129540073292_n.png?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=p600x600&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=eUAutUML9wgQ7kNvwFGCgRb&_nc_oc=AdoSETz6TXtov5yDV5HI7uTNRGVJrQCqxeGoxk80_MW97vPcZg33nliEjuiJNwOWELA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=76ZNyTjFePe1CC_lSwkGxQ&_nc_ss=7f389&oh=00_AQX910xB5q75WD3M0GCqyjJGFNPV1B_koh6bY-yvwrEH1w&oe=6B316BCC",
         "videos": []
       },
       "status_conflict": false,
@@ -267,7 +282,7 @@
           "source_id": "fb_alcaldia_el_alto",
           "source_name": "Gobierno Autónomo Municipal de El Alto",
           "tier": 1,
-          "url": "https://www.facebook.com/ElAltoAlcaldia/posts/pfbid0sXfv12R5rBzQPdPbRz8yZZ2sjeRyL4YCb6NC6Fv2945QWf2gNVaiYhLKbpy4hBJDl?__cft__[0]=AZj31FQYd0EIQGqmfeP5A2foL1JghDEOk7v99tezRGBeU8AU7BgbqSWF3KHTgjyVUef7A3UVFPC9I35lnaOzuDOm0pkaOd7OxQGituHR0x4CxYrv5n532qni5K7nD9B1rUhSwkyJ7U6JFu3z7rD1ufBRxWYJE73Ds7B5C239GkNJRaTVuiCil-dr4NI&__tn__=%2CO%2CP-R"
+          "url": "https://www.facebook.com/ElAltoAlcaldia/posts/pfbid026HTjzNGcJWvM5wjxod39Ky7zp75VbHVUa97xw4c8hbedihmjYcD4Rovis2ArfQ78l?__cft__[0]=AZjdU3paPDOXLUBYmSF-9ikQ7zhzC-c07GlwO3r3d3ILhqki3zfcjixzbD5sgZY0H57aBunRjEubM2blFEK0FlcDRwOeDotV5bmeVzFuxhwV5-E3auoosmwOYyEmIkl3VQ6Bhm5zB2FxW2OvCnv7McWZDPNx0jTbINDL8FcwKFmIHk8YpuE1HAK08RQ&__tn__=%2CO%2CP-R"
         }
       ],
       "latest_update_at": null,
@@ -279,8 +294,8 @@
           "class": "facebook_official",
           "tier": 1,
           "page_url": "https://www.facebook.com/ElAltoAlcaldia/",
-          "post_url": "https://www.facebook.com/ElAltoAlcaldia/posts/pfbid0sXfv12R5rBzQPdPbRz8yZZ2sjeRyL4YCb6NC6Fv2945QWf2gNVaiYhLKbpy4hBJDl?__cft__[0]=AZj31FQYd0EIQGqmfeP5A2foL1JghDEOk7v99tezRGBeU8AU7BgbqSWF3KHTgjyVUef7A3UVFPC9I35lnaOzuDOm0pkaOd7OxQGituHR0x4CxYrv5n532qni5K7nD9B1rUhSwkyJ7U6JFu3z7rD1ufBRxWYJE73Ds7B5C239GkNJRaTVuiCil-dr4NI&__tn__=%2CO%2CP-R",
-          "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=IqCzBd8cfqQQ7kNvwFhqS2J&_nc_oc=AdrBbeWwZI6fpdtxu7peqnQiAKr53IKm-Ax-xQmFLUrpgR4DYJT8r7f4zolR-4lJ4TQ&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=K2RWNf-9OuKxHDAT2yAj_A&_nc_ss=7f389&oh=00_AQWX92cspaWzQs9elaswpJTAWZIuFVedo3pHnj9rTKNv5A&oe=6B310780",
+          "post_url": "https://www.facebook.com/ElAltoAlcaldia/posts/pfbid026HTjzNGcJWvM5wjxod39Ky7zp75VbHVUa97xw4c8hbedihmjYcD4Rovis2ArfQ78l?__cft__[0]=AZjdU3paPDOXLUBYmSF-9ikQ7zhzC-c07GlwO3r3d3ILhqki3zfcjixzbD5sgZY0H57aBunRjEubM2blFEK0FlcDRwOeDotV5bmeVzFuxhwV5-E3auoosmwOYyEmIkl3VQ6Bhm5zB2FxW2OvCnv7McWZDPNx0jTbINDL8FcwKFmIHk8YpuE1HAK08RQ&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=IqCzBd8cfqQQ7kNvwGtnJpN&_nc_oc=AdqnYTJ1XQMAV9WdaWXJdQOpX0Ahc-wb4nnUVUrsnHJcpdH7cVYXxwalP1v7c8JF9j8&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=_9mx5XS_GNGNKZ0LUriH3g&_nc_ss=7f389&oh=00_AQVrhdrd_D9gIf4h3_DNXq4ibw73m0p3O8rYsw_YzyPZwQ&oe=6B313FC0",
           "published_at": null
         }
       ],
@@ -288,7 +303,7 @@
       "verification": "una_fuente",
       "corroborated": false,
       "all_urls": [
-        "https://www.facebook.com/ElAltoAlcaldia/posts/pfbid0sXfv12R5rBzQPdPbRz8yZZ2sjeRyL4YCb6NC6Fv2945QWf2gNVaiYhLKbpy4hBJDl?__cft__[0]=AZj31FQYd0EIQGqmfeP5A2foL1JghDEOk7v99tezRGBeU8AU7BgbqSWF3KHTgjyVUef7A3UVFPC9I35lnaOzuDOm0pkaOd7OxQGituHR0x4CxYrv5n532qni5K7nD9B1rUhSwkyJ7U6JFu3z7rD1ufBRxWYJE73Ds7B5C239GkNJRaTVuiCil-dr4NI&__tn__=%2CO%2CP-R"
+        "https://www.facebook.com/ElAltoAlcaldia/posts/pfbid026HTjzNGcJWvM5wjxod39Ky7zp75VbHVUa97xw4c8hbedihmjYcD4Rovis2ArfQ78l?__cft__[0]=AZjdU3paPDOXLUBYmSF-9ikQ7zhzC-c07GlwO3r3d3ILhqki3zfcjixzbD5sgZY0H57aBunRjEubM2blFEK0FlcDRwOeDotV5bmeVzFuxhwV5-E3auoosmwOYyEmIkl3VQ6Bhm5zB2FxW2OvCnv7McWZDPNx0jTbINDL8FcwKFmIHk8YpuE1HAK08RQ&__tn__=%2CO%2CP-R"
       ],
       "merged_items": 1,
       "incident_id": "inc_888be5465bc910",
@@ -339,9 +354,145 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-22T21:20:10-04:00",
+      "last_seen_at": "2026-12-23T03:51:37-04:00",
       "seen_this_run": true,
       "history_count": 3
+    },
+    {
+      "id": "4f1e55185065ec14",
+      "source_id": "fb_transito_nacional",
+      "source_name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
+      "source_url": "https://www.facebook.com/bolivia.transito/",
+      "source_class": "facebook_official",
+      "source_tier": 1,
+      "source_icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=izJbECGZ0WYQ7kNvwEzHWMK&_nc_oc=Adr_odjBGtynlFwM_yiWgI-g3WOGqAz3APwbQqOxHgrWe7_P1Mfy3U6o7bwH2XBxtw4&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=OdmLtYm2Lxntc07rlZnKWw&_nc_ss=7f389&oh=00_AQWAwGse38WcF3hJdgg5c50NUHcb0c0x4tMP-XlS0dAuzw&oe=6B315FEB",
+      "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02R6uaJbT8bCEyNa8mFLoPMBNLUgBF8f5TmLLgmri3zNjtwKfDtMV5xxFEWWsF8RDCl?__cft__[0]=AZgTQAheRVF8s-YKLsSRy_TxhvFlJlsbzCxIFh435yW1YRVBT95pQoFPD2AxMAnJ_S4ViLu_jKKbCiBcGg6yD1g-TpiTsTen0k5A9qTFAddO_l8EGYh1SEjH694n3ujjhs7bVO65eHKbL4ytjdBDYa048Eq47-puglLvaVuKsF0cbGwsgv62OFfjkdI&__tn__=%2CO%2CP-R",
+      "published_at": null,
+      "scraped_at": "2026-12-23T03:51:37-04:00",
+      "department": "Bolivia",
+      "municipality": null,
+      "city": null,
+      "event_type": "accidente",
+      "cause": "accidente",
+      "status": "precaucion",
+      "closure_scope": null,
+      "severity": "media",
+      "confidence": 0.89,
+      "relevance_score": 55,
+      "filter_reasons": [
+        "contexto_vial:4",
+        "evento:accidente",
+        "terminos_viales:2",
+        "fuente_oficial_facebook"
+      ],
+      "title": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
+      "description": "\"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y... \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección... \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial desarrollamos controles estáticos y actividades preventivas en el Parque Tematico. ​Compartimos material informativo y conversamos con conductores, peatones y pasajeros bajo nuestro lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​Sabemos que en estas fechas hay más apuro y circulación en las calles, por eso seguimos trabajando para evitar hechos de tránsito y cuidar la vida de todos. ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial desarrollamos controles estáticos y actividades preventivas en el Parque Tematico. ​Compartimos material informativo y conversamos con conductores, peatones y pasajeros bajo nuestro lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​Sabemos que en estas fechas hay más apuro y circulación en las calles, por eso seguimos trabajando para evitar hechos de tránsito y cuidar la vida de todos. ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño",
+      "original_text": "\"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y... \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección... \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial desarrollamos controles estáticos y actividades preventivas en el Parque Tematico. ​Compartimos material informativo y conversamos con conductores, peatones y pasajeros bajo nuestro lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​Sabemos que en estas fechas hay más apuro y circulación en las calles, por eso seguimos trabajando para evitar hechos de tránsito y cuidar la vida de todos. ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño \"200 AÑOS PROTEGIENDO TU NAVIDAD\" Fase II ​A solo dos días de Nochebuena, la prevención sigue firme en Tarija. Hoy martes 22 de diciembre, la Dirección Departamental de Tránsito, Transporte y Seguridad Vial desarrollamos controles estáticos y actividades preventivas en el Parque Tematico. ​Compartimos material informativo y conversamos con conductores, peatones y pasajeros bajo nuestro lema \"Soy un Conductor, Peatón y Pasajero, Prudente, Consciente e Inteligente\". ​Sabemos que en estas fechas hay más apuro y circulación en las calles, por eso seguimos trabajando para evitar hechos de tránsito y cuidar la vida de todos. ​#PolicíaBoliviana #TránsitoTarija #200AñosProtegiendoTuNavidad #SeguridadVial #PrevenciónVial #Tarija #FiestasDeFinDeAño",
+      "roads": [],
+      "places": [],
+      "kilometer_mentions": [],
+      "directions": [
+        "Departamental de Tránsito",
+        "AÑOS PROTEGIENDO TU N -> VIDAD",
+        "A solo dos dí -> s de Nochebuena",
+        "la prevención sigue firme en T -> rija. Hoy martes 22 de diciembre",
+        "la Dirección Departament -> l de Tránsito",
+        "Transporte y Seguridad Vial desarroll -> mos controles estáticos y actividades pre",
+        "en el Parque Tem -> tico",
+        "Compartimos material inform -> tivo y conversamos con conductores"
+      ],
+      "alternative_routes": [],
+      "affected_vehicles": [],
+      "time_mentions": [],
+      "keywords": [
+        "tránsito",
+        "calle"
+      ],
+      "latitude": null,
+      "longitude": null,
+      "location_query": "Bolivia",
+      "image_urls": [
+        "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=w9bWCZgLHCQQ7kNvwFdb7tZ&_nc_oc=AdpFsZ3dmHrF8Vs-Rfxg3WRrsLlg_mNQH21BFjSo5Zvrad5J2VrPIzOjGnA_ioHVdLM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=fo-QSYesDGVdivyrNGw5hQ&_nc_ss=7f389&oh=00_AQVzTTwM4wG7pahFha31SA4KxW_fFWpflLsN6ChsbSlR9Q&oe=6B313683",
+        "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=w9bWCZgLHCQQ7kNvwFdb7tZ&_nc_oc=AdpFsZ3dmHrF8Vs-Rfxg3WRrsLlg_mNQH21BFjSo5Zvrad5J2VrPIzOjGnA_ioHVdLM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=BkJy4TQ3imUL9LAkWCwRew&_nc_ss=7f389&oh=00_AQW1P7p-zdwnLs1Qh-aooU88OPsa4bBNsM1CysailVae2w&oe=6B313683",
+        "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/965579692_1511393584510025_6671398024439418000_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=EdbvRkR1AroQ7kNvwGdn-Ae&_nc_oc=AdqICyZsk4YUOWp1KqdDW6zFxQ7WSKmJPLczxFoBVNihSCbctldje2jsw7gtymdf3yk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=BkJy4TQ3imUL9LAkWCwRew&_nc_ss=7f389&oh=00_AQUoPSbKeWXfBGfvAIOaN3a5t4cAddcHaRIXgnf2gp-zcA&oe=6B316BB0",
+        "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938851133_1511393647843352_5748019891702063926_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=H_mwDTLhEd0Q7kNvwEeqm8U&_nc_oc=Adp4H-vx0NMGHo3GLvIt2gwLG7Brh-KyQC1n4OFnwOoq87EyMB3iH3jRVxTjOhDFSPo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=BkJy4TQ3imUL9LAkWCwRew&_nc_ss=7f389&oh=00_AQXHXcJX9_XpY6RsLi0ENbEhSPBkkskyHftF6vaZzU4d-Q&oe=6B314DAE",
+        "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/980993539_1511393717843345_1283112452806910140_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1qhbgDdLTCQQ7kNvwFJI5ca&_nc_oc=Adr3qJ9Tusb6BJCZcJM1tAbOUNwrsfLQvtvWOu0FB_Q1I4GIRHlo_zFFkUeTyOMOSoI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=BkJy4TQ3imUL9LAkWCwRew&_nc_ss=7f389&oh=00_AQVOceg_rfw34zin6v6Ssf8gTcTxFEmvup4dCn2e_HlyTA&oe=6B316936",
+        "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/981319191_1511393907843326_1050538309804798848_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=y7yqB8p6_agQ7kNvwExry4q&_nc_oc=Adoiz5vQen-yGApnfJvjtbaq6MeWDJfuSmTl5Y649El_YZ28eQQ4NtBfrj5qJNNJklU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=BkJy4TQ3imUL9LAkWCwRew&_nc_ss=7f389&oh=00_AQXtyihQXWBzynspesRpzDjTo_kLUi9DDLbBgw9bijJnqw&oe=6B314DB4"
+      ],
+      "video_url": null,
+      "video_thumbnail_url": null,
+      "video_type": null,
+      "is_official": true,
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=w9bWCZgLHCQQ7kNvwFdb7tZ&_nc_oc=AdpFsZ3dmHrF8Vs-Rfxg3WRrsLlg_mNQH21BFjSo5Zvrad5J2VrPIzOjGnA_ioHVdLM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=fo-QSYesDGVdivyrNGw5hQ&_nc_ss=7f389&oh=00_AQVzTTwM4wG7pahFha31SA4KxW_fFWpflLsN6ChsbSlR9Q&oe=6B313683",
+      "has_image": true,
+      "has_video": false,
+      "media": {
+        "images": [
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=w9bWCZgLHCQQ7kNvwFdb7tZ&_nc_oc=AdpFsZ3dmHrF8Vs-Rfxg3WRrsLlg_mNQH21BFjSo5Zvrad5J2VrPIzOjGnA_ioHVdLM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=fo-QSYesDGVdivyrNGw5hQ&_nc_ss=7f389&oh=00_AQVzTTwM4wG7pahFha31SA4KxW_fFWpflLsN6ChsbSlR9Q&oe=6B313683",
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=w9bWCZgLHCQQ7kNvwFdb7tZ&_nc_oc=AdpFsZ3dmHrF8Vs-Rfxg3WRrsLlg_mNQH21BFjSo5Zvrad5J2VrPIzOjGnA_ioHVdLM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=BkJy4TQ3imUL9LAkWCwRew&_nc_ss=7f389&oh=00_AQW1P7p-zdwnLs1Qh-aooU88OPsa4bBNsM1CysailVae2w&oe=6B313683",
+          "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/965579692_1511393584510025_6671398024439418000_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=EdbvRkR1AroQ7kNvwGdn-Ae&_nc_oc=AdqICyZsk4YUOWp1KqdDW6zFxQ7WSKmJPLczxFoBVNihSCbctldje2jsw7gtymdf3yk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=BkJy4TQ3imUL9LAkWCwRew&_nc_ss=7f389&oh=00_AQUoPSbKeWXfBGfvAIOaN3a5t4cAddcHaRIXgnf2gp-zcA&oe=6B316BB0",
+          "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938851133_1511393647843352_5748019891702063926_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=H_mwDTLhEd0Q7kNvwEeqm8U&_nc_oc=Adp4H-vx0NMGHo3GLvIt2gwLG7Brh-KyQC1n4OFnwOoq87EyMB3iH3jRVxTjOhDFSPo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=BkJy4TQ3imUL9LAkWCwRew&_nc_ss=7f389&oh=00_AQXHXcJX9_XpY6RsLi0ENbEhSPBkkskyHftF6vaZzU4d-Q&oe=6B314DAE",
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/980993539_1511393717843345_1283112452806910140_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=1qhbgDdLTCQQ7kNvwFJI5ca&_nc_oc=Adr3qJ9Tusb6BJCZcJM1tAbOUNwrsfLQvtvWOu0FB_Q1I4GIRHlo_zFFkUeTyOMOSoI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=BkJy4TQ3imUL9LAkWCwRew&_nc_ss=7f389&oh=00_AQVOceg_rfw34zin6v6Ssf8gTcTxFEmvup4dCn2e_HlyTA&oe=6B316936",
+          "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/981319191_1511393907843326_1050538309804798848_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=y7yqB8p6_agQ7kNvwExry4q&_nc_oc=Adoiz5vQen-yGApnfJvjtbaq6MeWDJfuSmTl5Y649El_YZ28eQQ4NtBfrj5qJNNJklU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=BkJy4TQ3imUL9LAkWCwRew&_nc_ss=7f389&oh=00_AQXtyihQXWBzynspesRpzDjTo_kLUi9DDLbBgw9bijJnqw&oe=6B314DB4"
+        ],
+        "main_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939141420_1511393521176698_5421342015334492403_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=w9bWCZgLHCQQ7kNvwFdb7tZ&_nc_oc=AdpFsZ3dmHrF8Vs-Rfxg3WRrsLlg_mNQH21BFjSo5Zvrad5J2VrPIzOjGnA_ioHVdLM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=fo-QSYesDGVdivyrNGw5hQ&_nc_ss=7f389&oh=00_AQVzTTwM4wG7pahFha31SA4KxW_fFWpflLsN6ChsbSlR9Q&oe=6B313683",
+        "videos": []
+      },
+      "status_conflict": false,
+      "status_evidence": [
+        {
+          "status": "precaucion",
+          "published_at": null,
+          "source_id": "fb_transito_nacional",
+          "source_name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
+          "tier": 1,
+          "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02R6uaJbT8bCEyNa8mFLoPMBNLUgBF8f5TmLLgmri3zNjtwKfDtMV5xxFEWWsF8RDCl?__cft__[0]=AZgTQAheRVF8s-YKLsSRy_TxhvFlJlsbzCxIFh435yW1YRVBT95pQoFPD2AxMAnJ_S4ViLu_jKKbCiBcGg6yD1g-TpiTsTen0k5A9qTFAddO_l8EGYh1SEjH694n3ujjhs7bVO65eHKbL4ytjdBDYa048Eq47-puglLvaVuKsF0cbGwsgv62OFfjkdI&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "latest_update_at": null,
+      "videos": [],
+      "sources": [
+        {
+          "id": "fb_transito_nacional",
+          "name": "Dirección Nacional de Tránsito, Transporte y Seguridad Vial",
+          "class": "facebook_official",
+          "tier": 1,
+          "page_url": "https://www.facebook.com/bolivia.transito/",
+          "post_url": "https://www.facebook.com/bolivia.transito/posts/pfbid02R6uaJbT8bCEyNa8mFLoPMBNLUgBF8f5TmLLgmri3zNjtwKfDtMV5xxFEWWsF8RDCl?__cft__[0]=AZgTQAheRVF8s-YKLsSRy_TxhvFlJlsbzCxIFh435yW1YRVBT95pQoFPD2AxMAnJ_S4ViLu_jKKbCiBcGg6yD1g-TpiTsTen0k5A9qTFAddO_l8EGYh1SEjH694n3ujjhs7bVO65eHKbL4ytjdBDYa048Eq47-puglLvaVuKsF0cbGwsgv62OFfjkdI&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=izJbECGZ0WYQ7kNvwEzHWMK&_nc_oc=Adr_odjBGtynlFwM_yiWgI-g3WOGqAz3APwbQqOxHgrWe7_P1Mfy3U6o7bwH2XBxtw4&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=OdmLtYm2Lxntc07rlZnKWw&_nc_ss=7f389&oh=00_AQWAwGse38WcF3hJdgg5c50NUHcb0c0x4tMP-XlS0dAuzw&oe=6B315FEB",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "verification": "una_fuente",
+      "corroborated": false,
+      "all_urls": [
+        "https://www.facebook.com/bolivia.transito/posts/pfbid02R6uaJbT8bCEyNa8mFLoPMBNLUgBF8f5TmLLgmri3zNjtwKfDtMV5xxFEWWsF8RDCl?__cft__[0]=AZgTQAheRVF8s-YKLsSRy_TxhvFlJlsbzCxIFh435yW1YRVBT95pQoFPD2AxMAnJ_S4ViLu_jKKbCiBcGg6yD1g-TpiTsTen0k5A9qTFAddO_l8EGYh1SEjH694n3ujjhs7bVO65eHKbL4ytjdBDYa048Eq47-puglLvaVuKsF0cbGwsgv62OFfjkdI&__tn__=%2CO%2CP-R"
+      ],
+      "merged_items": 1,
+      "incident_id": "inc_827db6813f1169",
+      "first_seen_at": "2026-12-23T03:51:37-04:00",
+      "history": [
+        {
+          "at": "2026-12-23T03:51:37-04:00",
+          "detected_at": "2026-12-23T03:51:37-04:00",
+          "reason": "primera_deteccion",
+          "status": "precaucion",
+          "lifecycle_status": "activo",
+          "severity": "media",
+          "closure_scope": null,
+          "source_count": 1,
+          "sources": [
+            "Dirección Nacional de Tránsito, Transporte y Seguridad Vial"
+          ],
+          "url": "https://www.facebook.com/bolivia.transito/posts/pfbid02R6uaJbT8bCEyNa8mFLoPMBNLUgBF8f5TmLLgmri3zNjtwKfDtMV5xxFEWWsF8RDCl?__cft__[0]=AZgTQAheRVF8s-YKLsSRy_TxhvFlJlsbzCxIFh435yW1YRVBT95pQoFPD2AxMAnJ_S4ViLu_jKKbCiBcGg6yD1g-TpiTsTen0k5A9qTFAddO_l8EGYh1SEjH694n3ujjhs7bVO65eHKbL4ytjdBDYa048Eq47-puglLvaVuKsF0cbGwsgv62OFfjkdI&__tn__=%2CO%2CP-R"
+        }
+      ],
+      "lifecycle_status": "activo",
+      "is_active": true,
+      "last_seen_at": "2026-12-23T03:51:37-04:00",
+      "seen_this_run": true,
+      "history_count": 1
     },
     {
       "id": "15005dea1361c829",
@@ -353,7 +504,7 @@
       "source_icon_url": "https://www.gmsantacruz.gob.bo/images/LOGO-DEL-GAMSCS-ok-02.png",
       "url": "https://www.gmsantacruz.gob.bo/Noticias/Detalle/?id=1101",
       "published_at": null,
-      "scraped_at": "2026-12-22T21:20:10-04:00",
+      "scraped_at": "2026-12-23T03:51:37-04:00",
       "department": "Santa Cruz",
       "municipality": "Santa Cruz de la Sierra",
       "city": "Santa Cruz de la Sierra",
@@ -482,7 +633,7 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-22T21:20:10-04:00",
+      "last_seen_at": "2026-12-23T03:51:37-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
@@ -496,7 +647,7 @@
       "source_icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "url": "https://www.abc.gob.bo/",
       "published_at": null,
-      "scraped_at": "2026-12-22T21:20:10-04:00",
+      "scraped_at": "2026-12-23T03:51:37-04:00",
       "department": "La Paz",
       "municipality": "El Alto",
       "city": "Cochabamba",
@@ -655,7 +806,7 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-22T21:20:10-04:00",
+      "last_seen_at": "2026-12-23T03:51:37-04:00",
       "seen_this_run": true,
       "history_count": 2
     },
@@ -669,7 +820,7 @@
       "source_icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "url": "https://www.abc.gob.bo/lista-comunicados-page/",
       "published_at": null,
-      "scraped_at": "2026-12-22T21:20:10-04:00",
+      "scraped_at": "2026-12-23T03:51:37-04:00",
       "department": "Santa Cruz",
       "municipality": "Cochabamba",
       "city": "Cochabamba",
@@ -795,28 +946,28 @@
       ],
       "lifecycle_status": "activo",
       "is_active": true,
-      "last_seen_at": "2026-12-22T21:20:10-04:00",
+      "last_seen_at": "2026-12-23T03:51:37-04:00",
       "seen_this_run": true,
       "history_count": 1
     },
     {
-      "id": "0314ecce70550331",
+      "id": "478fafcf2e65c61b",
       "source_id": "fb_abc",
       "source_name": "ABC Carreteras Bolivia",
       "source_url": "https://www.facebook.com/CarreterasBo/",
       "source_class": "facebook_official",
       "source_tier": 1,
-      "source_icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ulc6mmUnTg8Q7kNvwGA7p6k&_nc_oc=AdrANrLKl41mJKID-EmBq1-ZukRuxIF29vxUvo5v6TyGykvGPSoWn-knmE9xPN-qioM&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=biysm-rQa_8T4Gx-z3YLbw&_nc_ss=7f389&oh=00_AQVZ5IuRBeaSoIGb8FrkzoEXY2RosYlW4rjLedlTyLPw7g&oe=6B30E69B",
-      "url": "https://www.facebook.com/CarreterasBo/posts/pfbid02L7wHy6nNHWNV63VLUMqYGHpY9u8vvDyfd62zW3xjnwidRNsJgdMjsYeqgXEwmfDnl?comment_id=30010559155236151&__cft__[0]=AZidnKkal4ICIra4BduYwjLJ37eh5nhIfJulSBj6qKbM-ylW3MZmoRp9ymqsRBwQ8hrHsmIJnKqaOzFAbsk39-hyH4HYjKNv7yJ5h1t0xT6Cd5k4jy6nOVaOey3HEu84XRHNpl45Q1aUKuyMxqsfMmSMaUWVFNcnnzzY6HHUPLZP1787Dz0hYv5W-pw&__tn__=R-R",
+      "source_icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=s7qDGtLCqSQQ7kNvwFpXCDx&_nc_oc=Adq-o0jGz81HAHW_lRB1Ink78KE3mvLsyZJaO6exEBWf34I4kOG7zZtPfWOuMz9YcN0&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=wfWyLRoM1aCMZAx7UsOxHQ&_nc_ss=7f389&oh=00_AQUUMZM4D9kFJ9Lq93yUADTVN4WkVCBZanb2DoA1gPMJug&oe=6B31571B",
+      "url": "https://www.facebook.com/CarreterasBo/posts/pfbid0RpQdEq9eoSx9KCvPWzRZ2uTqiauxobXLT48fd3GuHS3rQsWCgEKqd27sqf4uyNKfl?__cft__[0]=AZiU_2nOioV5_dTbltk0XVkZ4mCwWBvdxr4tWjZt516uZWiBNrStVdVKIZC0EOhGkuBR9_4MW5NOFsao33gS5FtRIn6NopqVHX7SYSUJ_Kcc238m6hhKA_UZX9B7H9elTh1ECa4Uhkm5q_NNQRSkOugpEZlDHYBaM8h-VIjZ9D00qm-TvrvjowrXwtc&__tn__=%2CO%2CP-R",
       "published_at": null,
-      "scraped_at": "2026-12-22T21:20:10-04:00",
+      "scraped_at": "2026-12-23T03:51:37-04:00",
       "department": "Cochabamba",
       "municipality": "Quillacollo",
       "city": "Cochabamba",
       "event_type": "obras",
       "cause": "protesta_bloqueo",
-      "status": "precaucion",
-      "closure_scope": null,
+      "status": "habilitado",
+      "closure_scope": "sin_cierre",
       "severity": "baja",
       "confidence": 0.98,
       "relevance_score": 91,
@@ -828,107 +979,110 @@
         "terminos_viales:17",
         "fuente_oficial_facebook"
       ],
-      "title": "Silvia Barrios Marze comentó: Para cuando Cochabamba a santa cruz",
-      "description": "🚧 COCHABAMBA | TRABAJOS DE BACHEO EN LA AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC), informa que se realizará trabajos de... COCHABAMBA | TRABAJOS DE BACHEO EN LA AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC), informa que se realizará trabajos de bacheo este miércoles 23 de diciembre en la carretera Quillacollo – Bombeo, a la altura de la plaza Bolívar. Horarios de intervención: 08:00 a 12:00: carril norte. 13:00 a 18:00: carril sur. Se recomienda tomar como vía alterna la avenida Circunvalación, circular con precaución, respetar la señalización y seguir las indicaciones del personal desplegado. ¡Conduzca con precaución! La ABC y el Ministerio de Obras Públicas, trabajan por carreteras más seguras y transitables. #UnaNuevaBolivia #SimpreBolivia #ABCintegrandoLaPatria #ElCaminoEsBolivia COCHABAMBA | TRABAJOS DE BACHEO EN LA AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC), informa que se realizará trabajos de bacheo este miércoles 23 de diciembre en la carretera Quillacollo – Bombeo, a la altura de la plaza Bolívar. Horarios de intervención: 08:00 a 12:00: carril norte. 13:00 a 18:00: carril sur. Se recomienda tomar como vía alterna la avenida Circunvalación, circular con precaución, respetar la señalización y seguir las indicaciones del personal desplegado. ¡Conduzca con precaución! La ABC y el Ministerio de Obras Públicas, trabajan por carreteras más seguras y transitables. #UnaNuevaBolivia #SimpreBolivia #ABCintegrandoLaPatria #ElCaminoEsBolivia Para cuando Cochabamba a santa cruz PROGRAMA MULTIGESTIÓN: ABC FORTALECE LA INTEGRACIÓN VIAL EN ROBORÉ CON UNA INVERSIÓN DE BS 7 MILLONES EN CONSERVACIÓN DE LA CARRETERA EN SANTA CRUZ La Administradora Boliviana de Carreteras (ABC), en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda, consolida espacios de diálogo y coordinación con las autoridades municipales, en el marco de las políticas del Gobierno nacional orientadas a fortalecer la integración caminera y el desarrollo productivo del país. En el municipio de Roboré, el gerente regional de la ABC en Santa Cruz, Ing. Miguel Rojas, sostuvo una reunión informativa con el alcalde, Cap. Richart Oscar González Roca, donde socializaron los alcances técnicos y presupuestarios del Programa Multigestión de Conservación Vial, del tramo San José de Chiquitos- Puerto Suárez- Arroyo Concepcion, que contempla una inversión de Bs 7 millones para la atención de 373 kilómetros de carretera. Durante el encuentro, el gerente regional explicó técnicamente las intervenciones previstas para mejorar las condiciones de transitabilidad, destacando la importancia estratégica del corredor Bioceánico para la integración territorial, comercial y productiva de la región. Asimismo, informó que las microempresas de conservación vial ya iniciaron trabajos de limpieza de bermas, contribuyendo al mantenimiento rutinario de la carretera, la recuperación de espacios laterales de seguridad y la prevención de riesgos viales. Por su parte, las autoridades municipales y la población expresaron su agradecimiento por los trabajos iniciados, de la limpieza de los accesos al pueblo, los trabajos en el sector de Chochis de conservación vial, solicitaron los trabajos continúen de manera coordinada, y agradecieronla apertura institucional y la predisposición de la ABC para informar y coordinar acciones que respondan a las necesidades de la región. Con inversión, planificación y presencia efectiva en territorio, la ABC reafirma su compromiso de transformar los compromisos institucionales en acciones concretas, fortaleciendo la conectividad y generando mejores oportunidades de desarrollo para Roboré, la Chiquitanía y toda Bolivia. #UnaNuevaBolivia #SiempreBolivia #ABCIntegraLaPatria #ElCaminoEsBolivia PROGRAMA MULTIGESTIÓN: ABC FORTALECE LA INTEGRACIÓN VIAL EN ROBORÉ CON UNA INVERSIÓN DE BS 7 MILLONES EN CONSERVACIÓN DE LA CARRETERA EN SANTA CRUZ La Administradora Boliviana de Carreteras (ABC), en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda, consolida espacios de diálogo y coordinación con las autoridades municipales, en el marco de las políticas del Gobierno nacional orientadas a fortalecer la integración caminera y el desarrollo productivo del país. En el municipio de Roboré, el gerente regional de la ABC en Santa Cruz, Ing. Miguel Rojas, sostuvo una reunión informativa con el alcalde, Cap. Richart Oscar González Roca, donde socializaron los alcances técnicos y presupuestarios del Programa Multigestión de Conservación Vial, del tramo San José de Chiquitos- Puerto Suárez- Arroyo Concepcion, que contempla una inversión de Bs 7 millones para la atención de 373 kilómetros de carretera. Durante el encuentro, el gerente regional explicó técnicamente las intervenciones previstas para mejorar las condiciones de transitabilidad, destacando la importancia estratégica del corredor Bioceánico para la integración territorial, comercial y productiva d",
-      "original_text": "🚧 COCHABAMBA | TRABAJOS DE BACHEO EN LA AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC), informa que se realizará trabajos de... COCHABAMBA | TRABAJOS DE BACHEO EN LA AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC), informa que se realizará trabajos de bacheo este miércoles 23 de diciembre en la carretera Quillacollo – Bombeo, a la altura de la plaza Bolívar. Horarios de intervención: 08:00 a 12:00: carril norte. 13:00 a 18:00: carril sur. Se recomienda tomar como vía alterna la avenida Circunvalación, circular con precaución, respetar la señalización y seguir las indicaciones del personal desplegado. ¡Conduzca con precaución! La ABC y el Ministerio de Obras Públicas, trabajan por carreteras más seguras y transitables. #UnaNuevaBolivia #SimpreBolivia #ABCintegrandoLaPatria #ElCaminoEsBolivia COCHABAMBA | TRABAJOS DE BACHEO EN LA AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC), informa que se realizará trabajos de bacheo este miércoles 23 de diciembre en la carretera Quillacollo – Bombeo, a la altura de la plaza Bolívar. Horarios de intervención: 08:00 a 12:00: carril norte. 13:00 a 18:00: carril sur. Se recomienda tomar como vía alterna la avenida Circunvalación, circular con precaución, respetar la señalización y seguir las indicaciones del personal desplegado. ¡Conduzca con precaución! La ABC y el Ministerio de Obras Públicas, trabajan por carreteras más seguras y transitables. #UnaNuevaBolivia #SimpreBolivia #ABCintegrandoLaPatria #ElCaminoEsBolivia Para cuando Cochabamba a santa cruz PROGRAMA MULTIGESTIÓN: ABC FORTALECE LA INTEGRACIÓN VIAL EN ROBORÉ CON UNA INVERSIÓN DE BS 7 MILLONES EN CONSERVACIÓN DE LA CARRETERA EN SANTA CRUZ La Administradora Boliviana de Carreteras (ABC), en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda, consolida espacios de diálogo y coordinación con las autoridades municipales, en el marco de las políticas del Gobierno nacional orientadas a fortalecer la integración caminera y el desarrollo productivo del país. En el municipio de Roboré, el gerente regional de la ABC en Santa Cruz, Ing. Miguel Rojas, sostuvo una reunión informativa con el alcalde, Cap. Richart Oscar González Roca, donde socializaron los alcances técnicos y presupuestarios del Programa Multigestión de Conservación Vial, del tramo San José de Chiquitos- Puerto Suárez- Arroyo Concepcion, que contempla una inversión de Bs 7 millones para la atención de 373 kilómetros de carretera. Durante el encuentro, el gerente regional explicó técnicamente las intervenciones previstas para mejorar las condiciones de transitabilidad, destacando la importancia estratégica del corredor Bioceánico para la integración territorial, comercial y productiva de la región. Asimismo, informó que las microempresas de conservación vial ya iniciaron trabajos de limpieza de bermas, contribuyendo al mantenimiento rutinario de la carretera, la recuperación de espacios laterales de seguridad y la prevención de riesgos viales. Por su parte, las autoridades municipales y la población expresaron su agradecimiento por los trabajos iniciados, de la limpieza de los accesos al pueblo, los trabajos en el sector de Chochis de conservación vial, solicitaron los trabajos continúen de manera coordinada, y agradecieronla apertura institucional y la predisposición de la ABC para informar y coordinar acciones que respondan a las necesidades de la región. Con inversión, planificación y presencia efectiva en territorio, la ABC reafirma su compromiso de transformar los compromisos institucionales en acciones concretas, fortaleciendo la conectividad y generando mejores oportunidades de desarrollo para Roboré, la Chiquitanía y toda Bolivia. #UnaNuevaBolivia #SiempreBolivia #ABCIntegraLaPatria #ElCaminoEsBolivia PROGRAMA MULTIGESTIÓN: ABC FORTALECE LA INTEGRACIÓN VIAL EN ROBORÉ CON UNA INVERSIÓN DE BS 7 MILLONES EN CONSERVACIÓN DE LA CARRETERA EN SANTA CRUZ La Administradora Boliviana de Carreteras (ABC), en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda, consolida espacios de diálogo y coordinación con las autoridades municipales, en el marco de las políticas del Gobierno nacional orientadas a fortalecer la integración caminera y el desarrollo productivo del país. En el municipio de Roboré, el gerente regional de la ABC en Santa Cruz, Ing. Miguel Rojas, sostuvo una reunión informativa con el alcalde, Cap. Richart Oscar González Roca, donde socializaron los alcances técnicos y presupuestarios del Programa Multigestión de Conservación Vial, del tramo San José de Chiquitos- Puerto Suárez- Arroyo Concepcion, que contempla una inversión de Bs 7 millones para la atención de 373 kilómetros de carretera. Durante el encuentro, el gerente regional explicó técnicamente las intervenciones previstas para mejorar las condiciones de transitabilidad, destacando la importancia estratégica del corredor Bioceánico para la integración territorial, comercial y productiva de la región. Asimismo, informó que las microempresas de conservación vial ya iniciaron trabajos de limpieza de bermas, contribuyendo al mantenimiento rutinario de la carretera, la recuperación de espacios laterales de seguridad y la prevención de riesgos viales. Por su parte, las autoridades municipales y la población expresaron su agradecimiento por los trabajos iniciados, de la limpieza de los accesos al pueblo, los trabajos en el sector de Chochis de conservación vial, solicitaron los trabajos continúen de manera coordinada, y agradecieronla apertura institucional y la predisposición de la ABC para informar y coordinar acciones que respondan a las necesidades de la región. Con inversión, planificación y presencia efectiva en territorio, la ABC reafirma su compromiso de transformar los compromisos institucionales en acciones concretas, fortaleciendo la conectividad y generando mejores oportunidades de desarrollo para Roboré, la Chiquitanía y toda Bolivia. #SiempreBolivia #ABCIntegraLaPatria CUMPLIENDO EL PROGRAMA DE REACTIVACIÓN DE OBRAS VIALES, LA ABC REALIZA EL SELLADO DE JUNTAS EN LA DOBLE VÍA ORURO – CHALLAPATA En el marco del programa de reactivación de obras viales impulsado por el Ministerio de Obras Públicas, a través de la Administradora Boliviana de Carreteras (ABC), en el departamento de Oruro se prioriza los trabajos técnicos de sellado de juntas longitudinales y transversales del pavimento rígido en el proyecto de construcción de la Doble Vía Oruro – Challapata, Tramo I (Cruce Vinto – Cruce Huanuni). Estas labores especializadas son fundamentales para garantizar la durabilidad, hermeticidad y óptimo desempeño estructural de la losa de hormigón, ya que evitan la filtración de agua superficial y el ingreso de material incompresible hacia las capas inferiores de la vía, previniendo fisuras y deterioros prematuros, especialmente durante la temporada de lluvias. Los trabajos de sello se ejecutan en la plataforma de pavimento rígido en el sector de la comunidad de Sora por la empresa contratista bajo estricta supervisión técnica, se ha desplegado en el frente de obra una cuadrilla técnica conformada por tres ingenieros, un capataz y cinco ayudantes, quienes cuentan con el respaldo de maquinaria especializada que incluye dos compresoras, dos hidrolavadoras y un equipo para el colocado de sello, garantizando así la limpieza, precisión y calidad en el acabado de las juntas. La ABC prioriza la reactivación de esta obra de gran importancia para el departamento. Para ello, se aceleran los trabajos de acabado y protección de la plataforma rígida mediante el sellado preciso de las juntas longitudinales y transversales, lo que asegura una carretera resistente, segura y con estándares de calidad para el transporte pesado y los usuarios que transitan hacia el sur del departamento y el país. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia CUMPLIENDO EL PROGRAMA DE REACTIVACIÓN DE OBRAS VIALES, LA ABC REALIZA EL SELLADO DE JUNTAS EN LA DOBLE VÍA ORURO – CHALLAPATA En el marco del programa de reactivación de obras viales impulsado por el Ministerio de Obras Públicas, a través de la Administradora Boliviana de Carreteras (ABC), en el departamento de Oruro se prioriza los trabajos técnicos de sellado de juntas longitudinales y transversales del pavimento rígido en el proyecto de construcción de la Doble Vía Oruro – Challapata, Tramo I (Cruce Vinto – Cruce Huanuni). Estas labores especializadas son fundamentales para garantizar la durabilidad, hermeticidad y óptimo desempeño estructural de la losa de hormigón, ya que evitan la filtración de agua superficial y el ingreso de material incompresible hacia las capas inferiores de la vía, previniendo fisuras y deterioros prematuros, especialmente durante la temporada de lluvias. Los trabajos de sello se ejecutan en la plataforma de pavimento rígido en el sector de la comunidad de Sora por la empresa contratista bajo estricta supervisión técnica, se ha desplegado en el frente de obra una cuadrilla técnica conformada por tres ingenieros, un capataz y cinco ayudantes, quienes cuentan con el respaldo de maquinaria especializada que incluye dos compresoras, dos hidrolavadoras y un equipo para el colocado de sello, garantizando así la limpieza, precisión y calidad en el acabado de las juntas. La ABC prioriza la reactivación de esta obra de gran importancia para el departamento. Para ello, se aceleran los trabajos de acabado y protección de la plataforma rígida mediante el sellado preciso de las juntas longitudinales y transversales, lo que asegura una carretera resistente, segura y con estándares de calidad para el transporte pesado y los usuarios que transitan hacia el sur del departamento y el país. Cuando ya estábamos dispuestos abrirlo al 100% de los 8 kilómetros que nos prometieron Hace más de 40 días el gerente de la abc nacional se comprometió hacer el sellado con la empresa pero no cumplió, ahora que se está abriendo para poder circular por ahí recién lo hace? Acelera ?? si están trabajando 10 personas deberían contratar más gente para q avancen y se habilite la vía Mentira todo es un show Trabajan unos 5 personas los demás con cascos sacando fotos Mañudos de Primera Ya no saben que inventar ABC Y ASAMBLEÍSTAS DEL BENI INSPECCIONAN PUNTOS CRÍTICOS Y ACTIVAN CONTINGENCIA EN PUERTO VARADOR – VILLA ISORA ​Con el propósito de evaluar el impacto del incremento del caudal del río Mamoré y coordinar acciones durante la temporada de lluvias, la Administradora Boliviana de Carreteras (ABC) realizó una inspección técnica conjunta con asambleístas departamentales en el tramo San Ignacio de Moxos – Puerto Varador. ​En el recorrido —del que participaron el gerente regional de la ABC, Adán Guardia Julio; José Luis Calle Apaza, Ronald Molina Bejarano de la comisión de Obras Públicas de la Asamblea Departamental— se verificó que en Puerto Varador el cruce vehicular continúa operando mediante pontones, mientras que en el sector del río Mamoré el cordón de protección contuvo temporalmente el avance del agua. En el lado de Villa Isora, en cambio, se constataron alrededor de dos kilómetros deteriorados por las lluvias recientes. En ese sentido, ​Guardia explicó que los trabajos de recuperación comenzarán conforme al cronograma previsto e incluirán mejoramiento, nivelación y compactación con motoniveladora, vibrocompactador y otros equipos pesados. \"Ya están en camino las maquinarias para nivelar la plataforma de este tramo y garantizar la transitabilidad para estas fiestas de fin de año; tenemos un plan de contingencia durante Navidad y Año Nuevo por mandato del ministro Mauricio Zamora y del presidente Ernesto Farfán de aplicar el plan de emergencia en todos nuestros tramos\", afirmó la autoridad de la ABC Beni, afirmando que son trabajos en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda. ​Por su parte, Calle Apaza destacó la coordinación abierta tras la reunión previa con la ABC y señaló que el man",
+      "title": "Administradora Boliviana de Carreteras",
+      "description": "🚧 SANTA CRUZ | ATENCIÓN, USUARIOS DE LA RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en el sector Petacas, se realizará un corte... 🚧 SANTA CRUZ | ATENCIÓN, USUARIOS DE LA RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en... SANTA CRUZ | ATENCIÓN, USUARIOS DE LA RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en el sector Petacas, se realizará un corte programado de tránsito el día miercoles 23 de diciembre de 13:00 a 15:00. Asimismo, del 24 al 27 de diciembre, la circulación estará habilitada las 24 horas, sin cortes programados. Trabajamos 24/7 para garantizar carreteras seguras. Planifica tu viaje y toma tus previsiones. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia SANTA CRUZ | ATENCIÓN, USUARIOS DE LA RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en el sector Petacas, se realizará un corte programado de tránsito el día miercoles 23 de diciembre de 13:00 a 15:00. Asimismo, del 24 al 27 de diciembre, la circulación estará habilitada las 24 horas, sin cortes programados. Trabajamos 24/7 para garantizar carreteras seguras. Planifica tu viaje y toma tus previsiones. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia GOBIERNO NACIONAL RATIFICA AVANCES EN EN EL CORREDOR SALTO – MONTEAGUDO, CHUQUISACA ​El Gobierno Nacional junto al Ministerio de Obras Públicas, a través de la Administradora Boliviana de Carreteras (ABC), ratifica que las gestiones avanzan en los tres subtramos de la carretera El Salto – Monteagudo, parte estratégica de la Diagonal Jaime Mendoza y de la ruta RVF-06, demostrando con hechos que la obra sigue todos los pasos necesarios para su construcción. ​En el Tramo I (El Salto – Puente Limón), de poco más de 14 kilómetros y con una inversión estimada de Bs 463 millones, el proyecto ya cuenta con financiamiento asegurado de la CAF y la ley aprobada desde noviembre de 2025. Además, la supervisión ya fue adjudicada y está próxima a firmar contrato, mientras se prepara la publicación para contratar la fiscalización. ​Respecto al Tramo II (Puente Limón – Molino), una zona de topografía compleja que incluye los túneles Cazaderos y Cazaderitos, el estudio técnico ya fue concluido y remitido a la regional Chuquisaca. Actualmente se actualiza su presupuesto a los costos vigentes y, desde noviembre de este año, se inició formalmente ante el Ministerio de Obras Públicas la búsqueda de un financiador internacional para viabilizar su ejecución. ​Por su parte, el Tramo III (Molino – San Miguel – Circunvalación Monteagudo), de casi 15 kilómetros y con una inversión de Bs 376 millones, ya cuenta con su diseño aprobado en pavimento rígido y seis puentes, además de la ley de préstamo promulgada con el Banco Mundial. Tras acordar los ajustes técnicos del trazado este año, se ultiman los documentos para licitar la obra y su supervisión en 2027. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia GOBIERNO NACIONAL RATIFICA AVANCES EN EN EL CORREDOR SALTO – MONTEAGUDO, CHUQUISACA ​El Gobierno Nacional junto al Ministerio de Obras Públicas, a través de la Administradora Boliviana de Carreteras (ABC), ratifica que las gestiones avanzan en los tres subtramos de la carretera El Salto – Monteagudo, parte estratégica de la Diagonal Jaime Mendoza y de la ruta RVF-06, demostrando con hechos que la obra sigue todos los pasos necesarios para su construcción. ​En el Tramo I (El Salto – Puente Limón), de poco más de 14 kilómetros y con una inversión estimada de Bs 463 millones, el proyecto ya cuenta con financiamiento asegurado de la CAF y la ley aprobada desde noviembre de 2025. Además, la supervisión ya fue adjudicada y está próxima a firmar contrato, mientras se prepara la publicación para contratar la fiscalización. ​Respecto al Tramo II (Puente Limón – Molino), una zona de topografía compleja que incluye los túneles Cazaderos y Cazaderitos, el estudio técnico ya fue concluido y remitido a la regional Chuquisaca. Actualmente se actualiza su presupuesto a los costos vigentes y, desde noviembre de este año, se inició formalmente ante el Ministerio de Obras Públicas la búsqueda de un financiador internacional para viabilizar su ejecución. ​Por su parte, el Tramo III (Molino – San Miguel – Circunvalación Monteagudo), de casi 15 kilómetros y con una inversión de Bs 376 millones, ya cuenta con su diseño aprobado en pavimento rígido y seis puentes, además de la ley de préstamo promulgada con el Banco Mundial. Tras acordar los ajustes técnicos del trazado este año, se ultiman los documentos para licitar la obra y su supervisión en 2027. COCHABAMBA | TRABAJOS DE BACHEO EN LA AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC), informa que se realizará trabajos de bacheo este miércoles 23 de dicie",
+      "original_text": "🚧 SANTA CRUZ | ATENCIÓN, USUARIOS DE LA RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en el sector Petacas, se realizará un corte... 🚧 SANTA CRUZ | ATENCIÓN, USUARIOS DE LA RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en... SANTA CRUZ | ATENCIÓN, USUARIOS DE LA RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en el sector Petacas, se realizará un corte programado de tránsito el día miercoles 23 de diciembre de 13:00 a 15:00. Asimismo, del 24 al 27 de diciembre, la circulación estará habilitada las 24 horas, sin cortes programados. Trabajamos 24/7 para garantizar carreteras seguras. Planifica tu viaje y toma tus previsiones. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia SANTA CRUZ | ATENCIÓN, USUARIOS DE LA RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en el sector Petacas, se realizará un corte programado de tránsito el día miercoles 23 de diciembre de 13:00 a 15:00. Asimismo, del 24 al 27 de diciembre, la circulación estará habilitada las 24 horas, sin cortes programados. Trabajamos 24/7 para garantizar carreteras seguras. Planifica tu viaje y toma tus previsiones. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia GOBIERNO NACIONAL RATIFICA AVANCES EN EN EL CORREDOR SALTO – MONTEAGUDO, CHUQUISACA ​El Gobierno Nacional junto al Ministerio de Obras Públicas, a través de la Administradora Boliviana de Carreteras (ABC), ratifica que las gestiones avanzan en los tres subtramos de la carretera El Salto – Monteagudo, parte estratégica de la Diagonal Jaime Mendoza y de la ruta RVF-06, demostrando con hechos que la obra sigue todos los pasos necesarios para su construcción. ​En el Tramo I (El Salto – Puente Limón), de poco más de 14 kilómetros y con una inversión estimada de Bs 463 millones, el proyecto ya cuenta con financiamiento asegurado de la CAF y la ley aprobada desde noviembre de 2025. Además, la supervisión ya fue adjudicada y está próxima a firmar contrato, mientras se prepara la publicación para contratar la fiscalización. ​Respecto al Tramo II (Puente Limón – Molino), una zona de topografía compleja que incluye los túneles Cazaderos y Cazaderitos, el estudio técnico ya fue concluido y remitido a la regional Chuquisaca. Actualmente se actualiza su presupuesto a los costos vigentes y, desde noviembre de este año, se inició formalmente ante el Ministerio de Obras Públicas la búsqueda de un financiador internacional para viabilizar su ejecución. ​Por su parte, el Tramo III (Molino – San Miguel – Circunvalación Monteagudo), de casi 15 kilómetros y con una inversión de Bs 376 millones, ya cuenta con su diseño aprobado en pavimento rígido y seis puentes, además de la ley de préstamo promulgada con el Banco Mundial. Tras acordar los ajustes técnicos del trazado este año, se ultiman los documentos para licitar la obra y su supervisión en 2027. #UnaNuevaBolivia #SiempreBolivia #ABCIntegrandoLaPatria #ElCaminoEsBolivia GOBIERNO NACIONAL RATIFICA AVANCES EN EN EL CORREDOR SALTO – MONTEAGUDO, CHUQUISACA ​El Gobierno Nacional junto al Ministerio de Obras Públicas, a través de la Administradora Boliviana de Carreteras (ABC), ratifica que las gestiones avanzan en los tres subtramos de la carretera El Salto – Monteagudo, parte estratégica de la Diagonal Jaime Mendoza y de la ruta RVF-06, demostrando con hechos que la obra sigue todos los pasos necesarios para su construcción. ​En el Tramo I (El Salto – Puente Limón), de poco más de 14 kilómetros y con una inversión estimada de Bs 463 millones, el proyecto ya cuenta con financiamiento asegurado de la CAF y la ley aprobada desde noviembre de 2025. Además, la supervisión ya fue adjudicada y está próxima a firmar contrato, mientras se prepara la publicación para contratar la fiscalización. ​Respecto al Tramo II (Puente Limón – Molino), una zona de topografía compleja que incluye los túneles Cazaderos y Cazaderitos, el estudio técnico ya fue concluido y remitido a la regional Chuquisaca. Actualmente se actualiza su presupuesto a los costos vigentes y, desde noviembre de este año, se inició formalmente ante el Ministerio de Obras Públicas la búsqueda de un financiador internacional para viabilizar su ejecución. ​Por su parte, el Tramo III (Molino – San Miguel – Circunvalación Monteagudo), de casi 15 kilómetros y con una inversión de Bs 376 millones, ya cuenta con su diseño aprobado en pavimento rígido y seis puentes, además de la ley de préstamo promulgada con el Banco Mundial. Tras acordar los ajustes técnicos del trazado este año, se ultiman los documentos para licitar la obra y su supervisión en 2027. COCHABAMBA | TRABAJOS DE BACHEO EN LA AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC), informa que se realizará trabajos de bacheo este miércoles 23 de diciembre en la carretera Quillacollo – Bombeo, a la altura de la plaza Bolívar. Horarios de intervención: 08:00 a 12:00: carril norte. 13:00 a 18:00: carril sur. Se recomienda tomar como vía alterna la avenida Circunvalación, circular con precaución, respetar la señalización y seguir las indicaciones del personal desplegado. ¡Conduzca con precaución! La ABC y el Ministerio de Obras Públicas, trabajan por carreteras más seguras y transitables. #UnaNuevaBolivia #SimpreBolivia #ABCintegrandoLaPatria #ElCaminoEsBolivia COCHABAMBA | TRABAJOS DE BACHEO EN LA AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC), informa que se realizará trabajos de bacheo este miércoles 23 de diciembre en la carretera Quillacollo – Bombeo, a la altura de la plaza Bolívar. Horarios de intervención: 08:00 a 12:00: carril norte. 13:00 a 18:00: carril sur. Se recomienda tomar como vía alterna la avenida Circunvalación, circular con precaución, respetar la señalización y seguir las indicaciones del personal desplegado. ¡Conduzca con precaución! La ABC y el Ministerio de Obras Públicas, trabajan por carreteras más seguras y transitables. #SimpreBolivia Para cuando Cochabamba a santa cruz PROGRAMA MULTIGESTIÓN: ABC FORTALECE LA INTEGRACIÓN VIAL EN ROBORÉ CON UNA INVERSIÓN DE BS 7 MILLONES EN CONSERVACIÓN DE LA CARRETERA EN SANTA CRUZ La Administradora Boliviana de Carreteras (ABC), en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda, consolida espacios de diálogo y coordinación con las autoridades municipales, en el marco de las políticas del Gobierno nacional orientadas a fortalecer la integración caminera y el desarrollo productivo del país. En el municipio de Roboré, el gerente regional de la ABC en Santa Cruz, Ing. Miguel Rojas, sostuvo una reunión informativa con el alcalde, Cap. Richart Oscar González Roca, donde socializaron los alcances técnicos y presupuestarios del Programa Multigestión de Conservación Vial, del tramo San José de Chiquitos- Puerto Suárez- Arroyo Concepcion, que contempla una inversión de Bs 7 millones para la atención de 373 kilómetros de carretera. Durante el encuentro, el gerente regional explicó técnicamente las intervenciones previstas para mejorar las condiciones de transitabilidad, destacando la importancia estratégica del corredor Bioceánico para la integración territorial, comercial y productiva de la región. Asimismo, informó que las microempresas de conservación vial ya iniciaron trabajos de limpieza de bermas, contribuyendo al mantenimiento rutinario de la carretera, la recuperación de espacios laterales de seguridad y la prevención de riesgos viales. Por su parte, las autoridades municipales y la población expresaron su agradecimiento por los trabajos iniciados, de la limpieza de los accesos al pueblo, los trabajos en el sector de Chochis de conservación vial, solicitaron los trabajos continúen de manera coordinada, y agradecieronla apertura institucional y la predisposición de la ABC para informar y coordinar acciones que respondan a las necesidades de la región. Con inversión, planificación y presencia efectiva en territorio, la ABC reafirma su compromiso de transformar los compromisos institucionales en acciones concretas, fortaleciendo la conectividad y generando mejores oportunidades de desarrollo para Roboré, la Chiquitanía y toda Bolivia. #UnaNuevaBolivia #SiempreBolivia #ABCIntegraLaPatria #ElCaminoEsBolivia PROGRAMA MULTIGESTIÓN: ABC FORTALECE LA INTEGRACIÓN VIAL EN ROBORÉ CON UNA INVERSIÓN DE BS 7 MILLONES EN CONSERVACIÓN DE LA CARRETERA EN SANTA CRUZ La Administradora Boliviana de Carreteras (ABC), en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda, consolida espacios de diálogo y coordinación con las autoridades municipales, en el marco de las políticas del Gobierno nacional orientadas a fortalecer la integración caminera y el desarrollo productivo del país. En el municipio de Roboré, el gerente regional de la ABC en Santa Cruz, Ing. Miguel Rojas, sostuvo una reunión informativa con el alcalde, Cap. Richart Oscar González Roca, donde socializaron los alcances técnicos y presupuestarios del Programa Multigestión de Conservación Vial, del tramo San José de Chiquitos- Puerto Suárez- Arroyo Concepcion, que contempla una inversión de Bs 7 millones para la atención de 373 kilómetros de carretera. Durante el encuentro, el gerente regional explicó técnicamente las intervenciones previstas para mejorar las condiciones de transitabilidad, destacando la importancia estratégica del corredor Bioceánico para la integración territorial, comercial y productiva de la región. Asimismo, informó que las microempresas de conservación vial ya iniciaron trabajos de limpieza de bermas, contribuyendo al mantenimiento rutinario de la carretera, la recuperación de espacios laterales de seguridad y la prevención de riesgos viales. Por su parte, las autoridades municipales y la población expresaron su agradecimiento por los trabajos iniciados, de la limpieza de los accesos al pueblo, los trabajos en el sector de Chochis de conservación vial, solicitaron los trabajos continúen de manera coordinada, y agradecieronla apertura institucional y la predisposición de la ABC para informar y coordinar acciones que respondan a las necesidades de la región. Con inversión, planificación y presencia efectiva en territorio, la ABC reafirma su compromiso de transformar los compromisos institucionales en acciones concretas, fortaleciendo la conectividad y generando mejores oportunidades de desarrollo para Roboré, la Chiquitanía y toda Bolivia. #ABCIntegraLaPatria CUMPLIENDO EL PROGRAMA DE REACTIVACIÓN DE OBRAS VIALES, LA ABC REALIZA EL SELLADO DE JUNTAS EN LA DOBLE VÍA ORURO – CHALLAPATA En el marco del programa de reactivación de obras viales impulsado por el Ministerio de Obras Públicas, a través de la Administradora Boliviana de Carreteras (ABC), en el departamento de Oruro se prioriza los trabajos técnicos de sellado de juntas longitudinales y transversales del pavimento rígido en el proyecto de construcción de la Doble Vía Oruro – Challapata, Tramo I (Cruce Vinto – Cruce Huanuni). Estas labores especializadas son fundamentales para garantizar la durabilidad, hermeticidad y óptimo desempeño estructural de la losa de hormigón, ya que evitan la filtración de agua superficial y el ingreso de material incompresible hacia las capas inferiores de la vía, previniendo fisuras y deterioros prematuros, especialmente durante la temporada de lluvias. Los trabajos de sello se ejecutan en la plataforma de pavimento rígido en el sector de la comunidad de Sora por la empresa contratista bajo estricta supervisión técnica, se ha desplegado en el frente de obra una cuadrilla técnica conformada por tres ingenieros, un capataz y cinco ayudantes, quienes cuentan con el respaldo de maquinaria especializada que incluye dos compresoras, dos hidrolavadoras y un equipo para el colocado de sello, garantizando así la limpieza, precisión y calidad en el acabado",
       "roads": [
+        "RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en el",
+        "RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en",
+        "carretera El Salto – Monteagudo",
+        "Diagonal Jaime Mendoza y de la ruta RVF-06",
+        "Tramo I (El Salto – Puente Limón)",
+        "Tramo II (Puente Limón – Molino)",
+        "Tramo III (Molino – San Miguel – Circunvalación Monteagudo)",
         "AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC)",
         "carretera Quillacollo – Bombeo",
         "avenida Circunvalación",
         "CARRETERA EN SANTA CRUZ La Administradora Boliviana de Carreteras (ABC)",
-        "tramo San José de Chiquitos- Puerto Suárez- Arroyo Concepcion",
-        "DOBLE VÍA ORURO – CHALLAPATA En el marco del programa de reactivación de obras viales impulsado",
-        "Doble Vía Oruro – Challapata",
-        "Tramo I (Cruce Vinto – Cruce Huanuni)",
-        "carretera resistente",
-        "tramo San Ignacio de Moxos – Puerto Varador",
-        "Calle Apaza",
-        "tramo y garantizar la transitabilidad para estas fiestas de fin de año"
+        "tramo San José de Chiquitos- Puerto Suárez- Arroyo Concepcion"
       ],
       "places": [
+        "sector Petacas",
+        "Puente Limón)",
+        "Puente Limón – Molino)",
+        "zona de topografía compleja que incluye los túneles Cazaderos y Cazaderitos",
         "altura de la plaza Bolívar",
         "sector de Chochis de conservación vial",
         "Cruce Vinto – Cruce Huanuni)",
         "sector de la comunidad de Sora",
         "cruce vehicular continúa operando mediante pontones",
-        "sector del río Mamoré el cordón de protección contuvo temporalmente el avance del agua",
-        "SECTOR CRUCE CONDO K – HUARI Ante el deterioro de la carpeta de vial y la aparición de nuevos baches en la plataforma",
-        "sector Cruce Condo K – Huari",
-        "sector transporte",
-        "SECTOR PONGO"
+        "sector del río Mamoré el cordón de protección contuvo temporalmente el avance del agua"
       ],
       "kilometer_mentions": [],
       "directions": [
-        "COCHAB -> MBA",
-        "TRABAJOS DE BACHEO EN LA AVENIDA BLANCO G -> LINDO La Administradora Boliviana de Carr",
-        "informa que se realizará trab -> jos de... COCHABAMBA",
-        "informa que se realizará trabajos de b -> cheo este miércoles 23 de diciembre en la",
-        "carretera Quill -> collo",
-        "a la altura de la plaza Bolívar. Hor -> rios de intervención",
-        "carril sur. Se recomienda tomar como vía -> lterna la avenida Circunvalación",
-        "circular con prec -> ución"
+        "SANT -> CRUZ",
+        "USUARIOS DE LA RUT -> BERMEJO",
+        "LA ANGOSTURA La ABC informa sobre trab -> jos de estabilización e instalación de ma",
+        "metálica en el sector Pet -> cas",
+        "se realiz -> rá un corte",
+        "metálica en... SANT -> CRUZ",
+        "se realizará un corte program -> do de tránsito el día miercoles 23 de dic",
+        "del 24 -> l 27 de diciembre"
       ],
       "alternative_routes": [
         "tomar como vía alterna la avenida Circunvalación, circular con precaución, respetar la señalización y seguir las indicaciones del personal desplegado",
-        "ahí recién lo hace? Acelera ?? si están trabajando 10 personas deberían contratar más gente para q avancen y se habilite la vía Mentira todo es un show Trabajan unos 5 pe"
+        "ahí recién lo hace? Lo que se quiere es que concluya con el vaciado del pavimento rígido, el otro es un trabajo secundario que puede ir paralelamente al trabajo principal"
       ],
       "affected_vehicles": [
         "transporte_pesado"
       ],
       "time_mentions": [
+        "13:00",
+        "15:00",
         "08:00",
         "12:00",
-        "13:00",
         "18:00"
       ],
       "keywords": [
         "paro",
         "bache",
-        "tráfico",
+        "tránsito",
         "carretera",
+        "ruta",
         "avenida",
         "calle",
+        "puente",
         "tramo",
         "doble vía",
         "acceso",
         "ingreso",
         "kilómetro",
-        "red vial fundamental",
         "rvf",
         "transitabilidad",
         "vía alterna",
-        "bacheo",
-        "maquinaria pesada"
+        "bacheo"
       ],
       "latitude": null,
       "longitude": null,
-      "location_query": "AVENIDA BLANCO GALINDO La Administradora Boliviana de Carreteras (ABC), Quillacollo, Cochabamba, Bolivia",
+      "location_query": "RUTA BERMEJO – LA ANGOSTURA La ABC informa sobre trabajos de estabilización e instalación de malla metálica en el, Quillacollo, Cochabamba, Bolivia",
       "image_urls": [
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/981320044_1192922033250791_83973261129676974_n.png?stp=dst-jpg_tt6&cstp=mx1862x2048&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V3K1xzSk4nMQ7kNvwGd1USE&_nc_oc=Adr3xJB3i4_UWh6Na3ASVjGVJqvKjzjU7lVHa-gFQVMnYjsIQj8Ef64ZRjj9OlySbT4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=kNlp50uCD28up-JoBj6ezg&_nc_ss=7f389&oh=00_AQUmhwmyMCYZaK1WQga6k5JzljEFmRDQ8_JbGREBw17emg&oe=6B30EB76"
+        "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/982592172_1524908592823619_8306257404000270513_n.png?stp=dst-jpg_tt6&cstp=mx1227x1600&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=5EfGf-TYA7QQ7kNvwH7Xa_m&_nc_oc=AdqO_64XhohZumXnoWEpgLH4pGYVZ_TWL6aLxLTbILATFdkVSJpeSnUVToyQ0CQI8eo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=ejH6L5bCSfg9pcc4do9E4w&_nc_ss=7f389&oh=00_AQXf5eOlgOm5jGzsPc1hPUcZEK4ON95v9DV_ee0FbJhWyA&oe=6B3148FE",
+        "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/982592172_1524908592823619_8306257404000270513_n.png?stp=dst-jpg_tt6&cstp=mx1227x1600&ctp=p526x296&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=5EfGf-TYA7QQ7kNvwH7Xa_m&_nc_oc=AdqO_64XhohZumXnoWEpgLH4pGYVZ_TWL6aLxLTbILATFdkVSJpeSnUVToyQ0CQI8eo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Q0fVUq97zlFZeFhikCTBqw&_nc_ss=7f389&oh=00_AQXz9NeGBDynw8XrrOTfkiQCjH6Pz5biB1X97bbPUuwNXw&oe=6B3148FE"
       ],
       "video_url": null,
       "video_thumbnail_url": null,
       "video_type": null,
       "is_official": true,
-      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/981320044_1192922033250791_83973261129676974_n.png?stp=dst-jpg_tt6&cstp=mx1862x2048&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V3K1xzSk4nMQ7kNvwGd1USE&_nc_oc=Adr3xJB3i4_UWh6Na3ASVjGVJqvKjzjU7lVHa-gFQVMnYjsIQj8Ef64ZRjj9OlySbT4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=kNlp50uCD28up-JoBj6ezg&_nc_ss=7f389&oh=00_AQUmhwmyMCYZaK1WQga6k5JzljEFmRDQ8_JbGREBw17emg&oe=6B30EB76",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/982592172_1524908592823619_8306257404000270513_n.png?stp=dst-jpg_tt6&cstp=mx1227x1600&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=5EfGf-TYA7QQ7kNvwH7Xa_m&_nc_oc=AdqO_64XhohZumXnoWEpgLH4pGYVZ_TWL6aLxLTbILATFdkVSJpeSnUVToyQ0CQI8eo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=ejH6L5bCSfg9pcc4do9E4w&_nc_ss=7f389&oh=00_AQXf5eOlgOm5jGzsPc1hPUcZEK4ON95v9DV_ee0FbJhWyA&oe=6B3148FE",
       "has_image": true,
       "has_video": false,
       "media": {
         "images": [
-          "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/981320044_1192922033250791_83973261129676974_n.png?stp=dst-jpg_tt6&cstp=mx1862x2048&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V3K1xzSk4nMQ7kNvwGd1USE&_nc_oc=Adr3xJB3i4_UWh6Na3ASVjGVJqvKjzjU7lVHa-gFQVMnYjsIQj8Ef64ZRjj9OlySbT4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=kNlp50uCD28up-JoBj6ezg&_nc_ss=7f389&oh=00_AQUmhwmyMCYZaK1WQga6k5JzljEFmRDQ8_JbGREBw17emg&oe=6B30EB76"
+          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/982592172_1524908592823619_8306257404000270513_n.png?stp=dst-jpg_tt6&cstp=mx1227x1600&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=5EfGf-TYA7QQ7kNvwH7Xa_m&_nc_oc=AdqO_64XhohZumXnoWEpgLH4pGYVZ_TWL6aLxLTbILATFdkVSJpeSnUVToyQ0CQI8eo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=ejH6L5bCSfg9pcc4do9E4w&_nc_ss=7f389&oh=00_AQXf5eOlgOm5jGzsPc1hPUcZEK4ON95v9DV_ee0FbJhWyA&oe=6B3148FE",
+          "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/982592172_1524908592823619_8306257404000270513_n.png?stp=dst-jpg_tt6&cstp=mx1227x1600&ctp=p526x296&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=5EfGf-TYA7QQ7kNvwH7Xa_m&_nc_oc=AdqO_64XhohZumXnoWEpgLH4pGYVZ_TWL6aLxLTbILATFdkVSJpeSnUVToyQ0CQI8eo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Q0fVUq97zlFZeFhikCTBqw&_nc_ss=7f389&oh=00_AQXz9NeGBDynw8XrrOTfkiQCjH6Pz5biB1X97bbPUuwNXw&oe=6B3148FE"
         ],
-        "main_image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/981320044_1192922033250791_83973261129676974_n.png?stp=dst-jpg_tt6&cstp=mx1862x2048&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=V3K1xzSk4nMQ7kNvwGd1USE&_nc_oc=Adr3xJB3i4_UWh6Na3ASVjGVJqvKjzjU7lVHa-gFQVMnYjsIQj8Ef64ZRjj9OlySbT4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=kNlp50uCD28up-JoBj6ezg&_nc_ss=7f389&oh=00_AQUmhwmyMCYZaK1WQga6k5JzljEFmRDQ8_JbGREBw17emg&oe=6B30EB76",
+        "main_image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.99422-6/982592172_1524908592823619_8306257404000270513_n.png?stp=dst-jpg_tt6&cstp=mx1227x1600&ctp=p600x600&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=5EfGf-TYA7QQ7kNvwH7Xa_m&_nc_oc=AdqO_64XhohZumXnoWEpgLH4pGYVZ_TWL6aLxLTbILATFdkVSJpeSnUVToyQ0CQI8eo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=ejH6L5bCSfg9pcc4do9E4w&_nc_ss=7f389&oh=00_AQXf5eOlgOm5jGzsPc1hPUcZEK4ON95v9DV_ee0FbJhWyA&oe=6B3148FE",
         "videos": []
       },
       "status_conflict": false,
       "status_evidence": [
         {
-          "status": "precaucion",
+          "status": "habilitado",
           "published_at": null,
           "source_id": "fb_abc",
           "source_name": "ABC Carreteras Bolivia",
           "tier": 1,
-          "url": "https://www.facebook.com/CarreterasBo/posts/pfbid02L7wHy6nNHWNV63VLUMqYGHpY9u8vvDyfd62zW3xjnwidRNsJgdMjsYeqgXEwmfDnl?comment_id=30010559155236151&__cft__[0]=AZidnKkal4ICIra4BduYwjLJ37eh5nhIfJulSBj6qKbM-ylW3MZmoRp9ymqsRBwQ8hrHsmIJnKqaOzFAbsk39-hyH4HYjKNv7yJ5h1t0xT6Cd5k4jy6nOVaOey3HEu84XRHNpl45Q1aUKuyMxqsfMmSMaUWVFNcnnzzY6HHUPLZP1787Dz0hYv5W-pw&__tn__=R-R"
+          "url": "https://www.facebook.com/CarreterasBo/posts/pfbid0RpQdEq9eoSx9KCvPWzRZ2uTqiauxobXLT48fd3GuHS3rQsWCgEKqd27sqf4uyNKfl?__cft__[0]=AZiU_2nOioV5_dTbltk0XVkZ4mCwWBvdxr4tWjZt516uZWiBNrStVdVKIZC0EOhGkuBR9_4MW5NOFsao33gS5FtRIn6NopqVHX7SYSUJ_Kcc238m6hhKA_UZX9B7H9elTh1ECa4Uhkm5q_NNQRSkOugpEZlDHYBaM8h-VIjZ9D00qm-TvrvjowrXwtc&__tn__=%2CO%2CP-R"
         }
       ],
       "latest_update_at": null,
@@ -940,8 +1094,8 @@
           "class": "facebook_official",
           "tier": 1,
           "page_url": "https://www.facebook.com/CarreterasBo/",
-          "post_url": "https://www.facebook.com/CarreterasBo/posts/pfbid02L7wHy6nNHWNV63VLUMqYGHpY9u8vvDyfd62zW3xjnwidRNsJgdMjsYeqgXEwmfDnl?comment_id=30010559155236151&__cft__[0]=AZidnKkal4ICIra4BduYwjLJ37eh5nhIfJulSBj6qKbM-ylW3MZmoRp9ymqsRBwQ8hrHsmIJnKqaOzFAbsk39-hyH4HYjKNv7yJ5h1t0xT6Cd5k4jy6nOVaOey3HEu84XRHNpl45Q1aUKuyMxqsfMmSMaUWVFNcnnzzY6HHUPLZP1787Dz0hYv5W-pw&__tn__=R-R",
-          "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ulc6mmUnTg8Q7kNvwGA7p6k&_nc_oc=AdrANrLKl41mJKID-EmBq1-ZukRuxIF29vxUvo5v6TyGykvGPSoWn-knmE9xPN-qioM&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=biysm-rQa_8T4Gx-z3YLbw&_nc_ss=7f389&oh=00_AQVZ5IuRBeaSoIGb8FrkzoEXY2RosYlW4rjLedlTyLPw7g&oe=6B30E69B",
+          "post_url": "https://www.facebook.com/CarreterasBo/posts/pfbid0RpQdEq9eoSx9KCvPWzRZ2uTqiauxobXLT48fd3GuHS3rQsWCgEKqd27sqf4uyNKfl?__cft__[0]=AZiU_2nOioV5_dTbltk0XVkZ4mCwWBvdxr4tWjZt516uZWiBNrStVdVKIZC0EOhGkuBR9_4MW5NOFsao33gS5FtRIn6NopqVHX7SYSUJ_Kcc238m6hhKA_UZX9B7H9elTh1ECa4Uhkm5q_NNQRSkOugpEZlDHYBaM8h-VIjZ9D00qm-TvrvjowrXwtc&__tn__=%2CO%2CP-R",
+          "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=s7qDGtLCqSQQ7kNvwFpXCDx&_nc_oc=Adq-o0jGz81HAHW_lRB1Ink78KE3mvLsyZJaO6exEBWf34I4kOG7zZtPfWOuMz9YcN0&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=wfWyLRoM1aCMZAx7UsOxHQ&_nc_ss=7f389&oh=00_AQUUMZM4D9kFJ9Lq93yUADTVN4WkVCBZanb2DoA1gPMJug&oe=6B31571B",
           "published_at": null
         }
       ],
@@ -949,7 +1103,7 @@
       "verification": "una_fuente",
       "corroborated": false,
       "all_urls": [
-        "https://www.facebook.com/CarreterasBo/posts/pfbid02L7wHy6nNHWNV63VLUMqYGHpY9u8vvDyfd62zW3xjnwidRNsJgdMjsYeqgXEwmfDnl?comment_id=30010559155236151&__cft__[0]=AZidnKkal4ICIra4BduYwjLJ37eh5nhIfJulSBj6qKbM-ylW3MZmoRp9ymqsRBwQ8hrHsmIJnKqaOzFAbsk39-hyH4HYjKNv7yJ5h1t0xT6Cd5k4jy6nOVaOey3HEu84XRHNpl45Q1aUKuyMxqsfMmSMaUWVFNcnnzzY6HHUPLZP1787Dz0hYv5W-pw&__tn__=R-R"
+        "https://www.facebook.com/CarreterasBo/posts/pfbid0RpQdEq9eoSx9KCvPWzRZ2uTqiauxobXLT48fd3GuHS3rQsWCgEKqd27sqf4uyNKfl?__cft__[0]=AZiU_2nOioV5_dTbltk0XVkZ4mCwWBvdxr4tWjZt516uZWiBNrStVdVKIZC0EOhGkuBR9_4MW5NOFsao33gS5FtRIn6NopqVHX7SYSUJ_Kcc238m6hhKA_UZX9B7H9elTh1ECa4Uhkm5q_NNQRSkOugpEZlDHYBaM8h-VIjZ9D00qm-TvrvjowrXwtc&__tn__=%2CO%2CP-R"
       ],
       "merged_items": 1,
       "incident_id": "inc_5e4d0671231a76",
@@ -982,13 +1136,27 @@
             "ABC Carreteras Bolivia"
           ],
           "url": "https://www.facebook.com/CarreterasBo/posts/pfbid02L7wHy6nNHWNV63VLUMqYGHpY9u8vvDyfd62zW3xjnwidRNsJgdMjsYeqgXEwmfDnl?comment_id=30010559155236151&__cft__[0]=AZidnKkal4ICIra4BduYwjLJ37eh5nhIfJulSBj6qKbM-ylW3MZmoRp9ymqsRBwQ8hrHsmIJnKqaOzFAbsk39-hyH4HYjKNv7yJ5h1t0xT6Cd5k4jy6nOVaOey3HEu84XRHNpl45Q1aUKuyMxqsfMmSMaUWVFNcnnzzY6HHUPLZP1787Dz0hYv5W-pw&__tn__=R-R"
+        },
+        {
+          "at": "2026-12-23T03:51:37-04:00",
+          "detected_at": "2026-12-23T03:51:37-04:00",
+          "reason": "actualizacion",
+          "status": "habilitado",
+          "lifecycle_status": "finalizado",
+          "severity": "baja",
+          "closure_scope": "sin_cierre",
+          "source_count": 1,
+          "sources": [
+            "ABC Carreteras Bolivia"
+          ],
+          "url": "https://www.facebook.com/CarreterasBo/posts/pfbid0RpQdEq9eoSx9KCvPWzRZ2uTqiauxobXLT48fd3GuHS3rQsWCgEKqd27sqf4uyNKfl?__cft__[0]=AZiU_2nOioV5_dTbltk0XVkZ4mCwWBvdxr4tWjZt516uZWiBNrStVdVKIZC0EOhGkuBR9_4MW5NOFsao33gS5FtRIn6NopqVHX7SYSUJ_Kcc238m6hhKA_UZX9B7H9elTh1ECa4Uhkm5q_NNQRSkOugpEZlDHYBaM8h-VIjZ9D00qm-TvrvjowrXwtc&__tn__=%2CO%2CP-R"
         }
       ],
-      "lifecycle_status": "activo",
-      "is_active": true,
-      "last_seen_at": "2026-12-22T21:20:10-04:00",
+      "lifecycle_status": "finalizado",
+      "is_active": false,
+      "last_seen_at": "2026-12-23T03:51:37-04:00",
       "seen_this_run": true,
-      "history_count": 2
+      "history_count": 3
     },
     {
       "id": "04f6c72213cec628",
@@ -1000,7 +1168,7 @@
       "source_icon_url": "http://www.abc.gob.bo/wp-content/uploads/2026/06/Gob-ABC.png",
       "url": "https://www.abc.gob.bo/nota_prensa/el-gobierno-reactiva-con-mas-de-bs-76-5-millones-adicionales-la-obra-de-ampliacion-a-8-carriles-senkata-apacheta-carretera-la-paz-oruro-y-entrega-estudio-de-la-avenida-periferica-en-el-al/",
       "published_at": null,
-      "scraped_at": "2026-12-22T21:20:10-04:00",
+      "scraped_at": "2026-12-23T03:51:37-04:00",
       "department": "La Paz",
       "municipality": "El Alto",
       "city": "La Paz",
@@ -1118,7 +1286,7 @@
       ],
       "lifecycle_status": "desconocido",
       "is_active": null,
-      "last_seen_at": "2026-12-22T21:20:10-04:00",
+      "last_seen_at": "2026-12-23T03:51:37-04:00",
       "seen_this_run": true,
       "history_count": 1
     }
@@ -1133,7 +1301,7 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ulc6mmUnTg8Q7kNvwGA7p6k&_nc_oc=AdrANrLKl41mJKID-EmBq1-ZukRuxIF29vxUvo5v6TyGykvGPSoWn-knmE9xPN-qioM&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=biysm-rQa_8T4Gx-z3YLbw&_nc_ss=7f389&oh=00_AQVZ5IuRBeaSoIGb8FrkzoEXY2RosYlW4rjLedlTyLPw7g&oe=6B30E69B",
+      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/937512015_1604414355048395_103227730635978917_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=s7qDGtLCqSQQ7kNvwFpXCDx&_nc_oc=Adq-o0jGz81HAHW_lRB1Ink78KE3mvLsyZJaO6exEBWf34I4kOG7zZtPfWOuMz9YcN0&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=wfWyLRoM1aCMZAx7UsOxHQ&_nc_ss=7f389&oh=00_AQUUMZM4D9kFJ9Lq93yUADTVN4WkVCBZanb2DoA1gPMJug&oe=6B31571B",
       "status": "ok"
     },
     {
@@ -1145,7 +1313,7 @@
       "tier": 1,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=izJbECGZ0WYQ7kNvwFW3TZA&_nc_oc=AdryMTfwVlxS3QdzsWXSma5NKl4_R5gzou2uw1e3GG4fHmnmzXDfdATXJb0TPBxVGA8&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=NrQNB8-38u3wcDzM_zR5hA&_nc_ss=7f389&oh=00_AQUzcxlUaGuJyusMyQJjiRlFrCrnZdfef5FiTVCo3_2LzA&oe=6B30EF6B",
+      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/271046919_233152389000824_2567961024839318148_n.jpg?stp=dst-jpg_tt6&cstp=mx1456x1456&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_aid=0&_nc_ohc=izJbECGZ0WYQ7kNvwEzHWMK&_nc_oc=Adr_odjBGtynlFwM_yiWgI-g3WOGqAz3APwbQqOxHgrWe7_P1Mfy3U6o7bwH2XBxtw4&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=OdmLtYm2Lxntc07rlZnKWw&_nc_ss=7f389&oh=00_AQWAwGse38WcF3hJdgg5c50NUHcb0c0x4tMP-XlS0dAuzw&oe=6B315FEB",
       "status": "ok"
     },
     {
@@ -1181,8 +1349,8 @@
       "tier": 1,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/845506952_1548647057282865_4991712260108151286_n.jpg?stp=dst-jpg_tt6&cstp=mx2001x2048&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=VpvXzmkj0z4Q7kNvwEYZsUE&_nc_oc=AdruYHHMrqkuML8igQ5Rfrjz1s6lIebnyzxqwqmCT4tpShpxoZV2T0L1O4NGCuC-O-E&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=7-K1GdxSJ_eYQjo8I5pyjQ&_nc_ss=7f389&oh=00_AQWTXWkSRMVM4-Pnpi9BEoLejO8snbzt51GtlMPcanhiwg&oe=6B30FB00",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_gobernacion_lapaz",
@@ -1193,7 +1361,7 @@
       "tier": 1,
       "region": "La Paz",
       "city": null,
-      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/768347805_1502232895265442_2186557397682008895_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=KkHEmA24Gw4Q7kNvwFZD6FH&_nc_oc=AdqQAca_OYrehtsLBRCz8YbGp-IBpLlC4532jOF0n-AsHjl8FBu6VOpMYfvk_0sU2AY&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=ewKQ1vev8gYnMFyLViKILg&_nc_ss=7f389&oh=00_AQXy46PN-tTnp-5303Z_AcQ22UBsBLbN2TUTmgtuvti4Xg&oe=6B30F3F8",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/768347805_1502232895265442_2186557397682008895_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=KkHEmA24Gw4Q7kNvwGOe3cV&_nc_oc=AdoL30Voif-qaAL05ZuNjjkjzFCyizcCa2KgCMHetnfbM0dDH9lx-lE5yIxgsJ-KDN0&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=nXKwDR67ACQeNFZbRb60MA&_nc_ss=7f389&oh=00_AQVYUmnaY0I4SNNKM6JYq4uSZTmvHrhxpCj0IS3YOQ-UHA&oe=6B316478",
       "status": "ok"
     },
     {
@@ -1205,7 +1373,7 @@
       "tier": 1,
       "region": "La Paz",
       "city": "El Alto",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=IqCzBd8cfqQQ7kNvwFhqS2J&_nc_oc=AdrBbeWwZI6fpdtxu7peqnQiAKr53IKm-Ax-xQmFLUrpgR4DYJT8r7f4zolR-4lJ4TQ&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=K2RWNf-9OuKxHDAT2yAj_A&_nc_ss=7f389&oh=00_AQWX92cspaWzQs9elaswpJTAWZIuFVedo3pHnj9rTKNv5A&oe=6B310780",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/690650532_1286492256998748_2223459163960067785_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=IqCzBd8cfqQQ7kNvwGtnJpN&_nc_oc=AdqnYTJ1XQMAV9WdaWXJdQOpX0Ahc-wb4nnUVUrsnHJcpdH7cVYXxwalP1v7c8JF9j8&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=_9mx5XS_GNGNKZ0LUriH3g&_nc_ss=7f389&oh=00_AQVrhdrd_D9gIf4h3_DNXq4ibw73m0p3O8rYsw_YzyPZwQ&oe=6B313FC0",
       "status": "ok"
     },
     {
@@ -1229,7 +1397,7 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": null,
-      "icon_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-1/279669759_364273245744401_480300021015194641_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=jG9NpL9MGLEQ7kNvwELfz8w&_nc_oc=Adqpyg2ayDA8Tj98PxJncOh9H6l19C0O0vb7l4NsscRjUcKv7CyQ3rL5h51P1UnDdyA&_nc_zt=24&_nc_ht=scontent-lga3-1.xx&_nc_gid=fVvLoTUJuNu2nwY-0xMGbQ&_nc_ss=7f389&oh=00_AQXsBtXT45pNrX4HVxajyAZnkFPZVOCBeSqva2NCFx3JSQ&oe=6B30EE17",
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/279669759_364273245744401_480300021015194641_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x1280&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=jG9NpL9MGLEQ7kNvwFHmj-f&_nc_oc=AdrR4MBAzijE-MgMwcYtCqDD0yxjo86bRnHo-rCKD1zAmJwPJLpSmq8vvvuJdBQp0I8&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=aeXW0HYKjDX7aDmAYy97ig&_nc_ss=7f389&oh=00_AQXCuK6AnaOuSKdyQTR6lUNURYKAJM_j2bLjAJmptCBkxw&oe=6B315E97",
       "status": "ok"
     },
     {
@@ -1253,7 +1421,7 @@
       "tier": 1,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/938411627_1753683729471912_9008669669627821608_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1600&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=_oWVRfJDqNYQ7kNvwHUi2_A&_nc_oc=Adq4DTD2apSGMHR57Vz8BnoC4tRk9rCo7Xbu8qNNlHUDNFMu6ZSigaZ-ckX5Th0s9Yg&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=Eml_QFEnv_Xe07wHThs67A&_nc_ss=7f389&oh=00_AQXmqYxhBVMuwJddb4IX8_HXtA0L-Uo1cFN8657By8Yw8A&oe=6B30FF4F",
+      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/938411627_1753683729471912_9008669669627821608_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1600&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=_oWVRfJDqNYQ7kNvwFQcLQz&_nc_oc=Adr2_TkcuY944djQL7ulHGv-V9qujbLYCYgL68aN7DyCE8VpRYASiQOfMm8ZzKPNwzM&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=54vXI5KfAxMgtdh7Q7E0Gw&_nc_ss=7f389&oh=00_AQVmSvdPrkddbz603bVTFkRLGw7aIQE4MfeXRfZRZ3KW7w&oe=6B31378F",
       "status": "ok"
     },
     {
@@ -1277,7 +1445,7 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Xo6k7Kakv8MQ7kNvwF4AQT5&_nc_oc=AdpmYWwgh-wJ99DGdkvI7jA7XwHtVSjNLlqAP_P5NUPcy6p84kJ5CCejQPyjfE4w6Ds&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=iWfHsC0J4VuiiDs_zu9A_g&_nc_ss=7f389&oh=00_AQUsVJoG0tSNRveLadizE0R0vuxnr_NXbuMhc1ZxBjo0sA&oe=6B30E5D7",
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/687957513_1411363784368660_5571870812287095388_n.avif?stp=dst-jpg_tt6&cstp=mx1308x1312&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Xo6k7Kakv8MQ7kNvwG4USB9&_nc_oc=AdqwoABpDZWqSUjEymTlYFyNh4KDVXuKEPcANViSDQQ2e4rHy7sd5JvJO77VmFj5zK8&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=sSbKeBAjzv4hehBTCKT-SQ&_nc_ss=7f389&oh=00_AQUgDFZjkSnCeJrVaL0g_XZIgyw5aHvcjjsDnXrjX1YVzQ&oe=6B315657",
       "status": "ok"
     },
     {
@@ -1289,8 +1457,8 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/696497519_1292090033039124_5001391766428296422_n.jpg?stp=dst-jpg_tt6&cstp=mx1313x1313&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=LP9il81_6mIQ7kNvwGg9nK_&_nc_oc=Adq1Rt6x8FImxe7syXnriS1pYiZL4DSH4KQWNlxJW_UhQ9wF5f2JZmsVxQmWjk6SF8Q&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=ZeqpWaMbAzFRJPxLSoF_bg&_nc_ss=7f389&oh=00_AQVx3iz6ljasGsdq84L1h-FL6l650ccE7EHnPTYSeKjp5w&oe=6B30D951",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_gob_scz",
@@ -1301,8 +1469,8 @@
       "tier": 1,
       "region": "Santa Cruz",
       "city": null,
-      "icon_url": null,
-      "status": "error"
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/251165941_250619730439123_5998897293322859333_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=5OKvCO2YNG4Q7kNvwHqKWrH&_nc_oc=AdpeLKJoped0k2y6h9ys-6mN6qAiWEw7xos4emgCbzGd0mf4YgbSi4mkXvsscuwC7Sg&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=NBRz2-PXq7B4z2znp4epbQ&_nc_ss=7f389&oh=00_AQUQCqGyXVU--f2DfBIlhtFYnbTq73KZub-9-6Musqqiew&oe=6B316BBE",
+      "status": "ok"
     },
     {
       "id": "web_abc",
@@ -1397,8 +1565,8 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t1.30497-1/453178253_471506465671661_2781666950760530985_n.png?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=d00ff1&_nc_ohc=sewgbhP4ZcEQ7kNvwHgAO62&_nc_oc=AdqC71uFnJ1UcsFQ4O0JTjTV_iLubkICstXjLM0Z3tHcjvV7wqRIboWuCJDkP0ofqX4&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_ss=7f389&oh=00_AQXnnnOQCys2CRbnNpcY-_My8wiUEATwH-UNxYPque34vg&oe=6B52A8BA",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_unitel",
@@ -1409,7 +1577,7 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ekyx4VME2p0Q7kNvwGcKSSy&_nc_oc=AdpcuPi36iLNvjytIWy6Md_n-me9MZKVE7oYIhZh-lmwPpBOmvSVgWz33de6NiFPPZE&_nc_zt=24&_nc_ht=scontent-lga3-3.xx&_nc_gid=ofkvW7Qh6SOK7KErrfaEHA&_nc_ss=7f389&oh=00_AQVqHi5nvWLBzDXy4sa0JdPa0IhcFGysCnudeQ1nDHUXzQ&oe=6B30F98D",
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/723118216_1489874823173298_1844608982376631622_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=ekyx4VME2p0Q7kNvwGaql3o&_nc_oc=Adpz8SJOj1vwTlk4iYcLX8_QYpbzANhrSgVfaRj80vnxWabFpJ3dxdk_s8XyXAPNICE&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=rRtV1vOgizAI4PLrYeJaIw&_nc_ss=7f389&oh=00_AQXk8UfWkxuKqtdOUwadcKSQkZ6YRihn6rZSOJH7bixI_g&oe=6B316A0D",
       "status": "ok"
     },
     {
@@ -1421,7 +1589,7 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-1/445368692_847415944090863_7823262783277165368_n.jpg?stp=dst-jpg_tt6&cstp=mx800x792&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=nEBqhiosJMYQ7kNvwH05d9p&_nc_oc=Adoy_mc7bL53WRAL-RmCkVCY4RF05UGpq9ndbJXMj_kZNqAFK4u6NSAMcDCzf18muiI&_nc_zt=24&_nc_ht=scontent-atl3-1.xx&_nc_gid=TG2gsCO8wsYdDmjJVhaprA&_nc_ss=7f389&oh=00_AQVMIV91J-9Tq_aiQXgh8lU-r_GI1Fl0HmHlwUzg41mupA&oe=6B310B8C",
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/445368692_847415944090863_7823262783277165368_n.jpg?stp=dst-jpg_tt6&cstp=mx800x792&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=nEBqhiosJMYQ7kNvwFHB6Qj&_nc_oc=AdoSXF64-Hsjl7TmF_kO8K3FkpKOIRsdCeyiuS2fjzBWCc79TlH5nH_11O3WkwNrNeo&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=CavbJ5_VEWcy39ESN2dLEQ&_nc_ss=7f389&oh=00_AQXGNS39Gb6nMStOmcFVFz2wJzGfDxVicVYEXLBdHjoYQA&oe=6B3143CC",
       "status": "ok"
     },
     {
@@ -1433,7 +1601,7 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=xWNOoZCbLMoQ7kNvwG3RWbb&_nc_oc=AdpAuq-pT-UjsrITdsVo1t2uP2r5dOUBObDVwkDbvK_pvpq7yAySi2jwQnGuo7sMvFE&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=UFX0LO-JM8bZuKoIN3IE1A&_nc_ss=7f389&oh=00_AQW3WVpEVdgHvhp6M4VHykslaAVPGegvDnO_1-OG9VTzsw&oe=6B30EDC5",
+      "icon_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/449981739_785364213791880_8203762920756596729_n.jpg?stp=dst-jpg_tt6&cstp=mx2000x2000&ctp=s720x720&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=xWNOoZCbLMoQ7kNvwEXIqZ9&_nc_oc=AdrvTqxaNpP8k5kJOoriJHzhbf3amvXi2aJAaEeo11tu4DY7ElPKlUTXq6Ni7_8jzYY&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=wGKwwp_2SFZCHAStstPrNg&_nc_ss=7f389&oh=00_AQVa1nAbDkR-NMR64_PRgY7gpRx_i8SfeTHEeeCJC6SLOg&oe=6B315E45",
       "status": "ok"
     },
     {
@@ -1445,8 +1613,8 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "error"
+      "icon_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-1/593884347_1275640727931509_2516368209297954917_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=yiOTynug41QQ7kNvwE54GfA&_nc_oc=AdrnWMMJG1UU737PFHimJwyv5aCcWQlkWjosP2-Fm5qZb8XkBk0bdF2WMw8hE4bV6CI&_nc_zt=24&_nc_ht=scontent-lga3-2.xx&_nc_gid=35ZspuB7U_q6URPkjS0d2A&_nc_ss=7f389&oh=00_AQWRvNob5B51l_zj0RyeqDkzXBhkFuO2dHP0-hoJIPrxdQ&oe=6B3165C1",
+      "status": "ok"
     },
     {
       "id": "fb_opinion",
@@ -1457,8 +1625,8 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": null,
-      "status": "error"
+      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/684866589_1381114427380048_3328968822147263420_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=XR6Zy03Qe3UQ7kNvwHuf3aA&_nc_oc=Adrg6spJ6DILfZyS5jYeMPPn8IaPXXxmika2_VWXdW1LAyHH1je9s-_3z9Ns9mQchIo&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=6snGUcgjvMooQJf-boMeTw&_nc_ss=7f389&oh=00_AQVp4Um0SrnEqAZLBhZceuViXzCJwHAaSCtJJIDXqxJq4g&oe=6B313766",
+      "status": "ok"
     },
     {
       "id": "fb_eldeber",
@@ -1469,7 +1637,7 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=VYURNUIvoJUQ7kNvwF9qQST&_nc_oc=Adry9lotbHSD-bdwtejZT6xKEqGoFOE0--nxFMaY4FtnqXbLvJTm9tkqX4BR5p4-9sc&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=QqxvJMS0RcYSKBPxx0MZUg&_nc_ss=7f389&oh=00_AQXZIguvK4EhmyHMuPiL3GBwaqsE44vl-UafSxlRDbKAxQ&oe=6B310D2F",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/909387956_1637550955066687_1434031219653542318_n.avif?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=VYURNUIvoJUQ7kNvwFHTAxX&_nc_oc=Adq6yN0-km2PMnuqEvw-PX2bsYXcpjc3QLHif2_rEEz_ARMVAFQnJvaWKFH7D_--MXc&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=-uBu9WxGQHILjEb8MS4POw&_nc_ss=7f389&oh=00_AQUYXWb_sCCU-pZSAIwMAAgE0tMODGGY2knEXm6X58s5JA&oe=6B31456F",
       "status": "ok"
     },
     {
@@ -1481,8 +1649,8 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/671497781_122231114474544446_2152142393396283238_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Alk_lZIVwk8Q7kNvwGRnvcZ&_nc_oc=AdpgtOnpUVogNDyQ3-RijdkzGzNqMHwc9tB_L-WLnV7SUqO_HOUvFgYZEnY_vjAabnA&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=jaG12itp1ezHd-mDa9BTcg&_nc_ss=7f389&oh=00_AQV6Wd7IBY3A0ty8KmxHW2KblhK0fu3sggHSdkf_xqI-XA&oe=6B30D881",
-      "status": "ok"
+      "icon_url": null,
+      "status": "error"
     },
     {
       "id": "fb_erbol",
@@ -1493,7 +1661,7 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-1/455193141_907027488130978_7154724612594296265_n.jpg?stp=dst-jpg_tt6&cstp=mx593x593&ctp=s593x593&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=rPg23-5oxIYQ7kNvwGyJ-It&_nc_oc=AdqTJGNym2xjOlvncHHNEcV5E7UHorjsNxUT9TtvlItXYdHS_H_Bwnge9NLP6y8ULYk&_nc_zt=24&_nc_ht=scontent-atl3-2.xx&_nc_gid=5wjRkkU496pLXbMzZy_TOA&_nc_ss=7f389&oh=00_AQVQ-VLp2htoFnUeYptYIxIhgbdE8C-mSXS987AgGGVnRQ&oe=6B30E1A8",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/455193141_907027488130978_7154724612594296265_n.jpg?stp=dst-jpg_tt6&cstp=mx593x593&ctp=s593x593&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=rPg23-5oxIYQ7kNvwFobxeq&_nc_oc=Adr-Ld08CL_gXmU3nMWwo9U-SAd55pbGfx1SosuFYB-9fPpBe7BnjkzpfFAqLNjn0Y0&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=M_ysu9agTRjcN31pb1IlZw&_nc_ss=7f389&oh=00_AQW8BKZO6jRQbHSCOY6VyfO-Jk0W4dOi10_bzPaUYkH64A&oe=6B315228",
       "status": "ok"
     },
     {
@@ -1505,7 +1673,7 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/593818109_1293889389436272_929550741814242582_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=1&ccb=1-7&_nc_sid=3ab345&_nc_ohc=df2QeGExvVAQ7kNvwGoi3kl&_nc_oc=AdoiCr2FNc1TJ394fAhjiNKb8vY0tumeFbPl9cA6Bs6ZFbqZ6LOs879NLAUX0NgvwdY&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=CsYKC13x3MGOZjjpbVL_JA&_nc_ss=7f389&oh=00_AQXZmIYtkd2pJdzEGe9W2zPbll73m1WmjQ0EoTsqrtXimw&oe=6B310E22",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/593818109_1293889389436272_929550741814242582_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=df2QeGExvVAQ7kNvwGvonc4&_nc_oc=AdrYSvryk1JOiQrxtGxMzSTrSm972Q8xRszvUbLFHtmfXu53uZsSHB41C6sfNAuQVEs&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=H4vo3J6F8O7AggdPNEmbCQ&_nc_ss=7f389&oh=00_AQUicUAdFs6GHOilhlZ7a0OMSNeLBiuLGduYzcaHEp7Osw&oe=6B314662",
       "status": "ok"
     },
     {
@@ -1517,7 +1685,7 @@
       "tier": 3,
       "region": "Santa Cruz",
       "city": "Santa Cruz de la Sierra",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/902755443_1180396121052196_5761275687725298277_n.avif?stp=dst-jpg_tt6&cstp=mx753x753&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=4Ijc9Gtn_rcQ7kNvwEvpDod&_nc_oc=AdprTj9ZgiZnCBQL0ZWTCP1PKxTzANqyPss_a8fgqWbQHHG3kdPvqsg6jvP3IPjIQiY&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=I5QvjIJVr_2sqEsYGHMIzw&_nc_ss=7f389&oh=00_AQVCVI3oPCnVSWkyF6C0CVeGMpXVeEWWaX-hF3ZG87ii6w&oe=6B30FFBF",
+      "icon_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-1/902755443_1180396121052196_5761275687725298277_n.avif?stp=dst-jpg_tt6&cstp=mx753x753&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=EsuZ1MkGQNsQ7kNvwFeqvUq&_nc_oc=AdoQoPPO_LeWPZYYpZl9xUH5kVRQ03Lw_iQLwsTR0RHP_qGPqDJyuf0eYvmeUSIY-J4&_nc_zt=24&_nc_ht=scontent-lga3-1.xx&_nc_gid=-dPSZmlVN0Pj_pBEN2KIvQ&_nc_ss=7f389&oh=00_AQVyvw4uIzQhZPgAbkI0ZTEYMKrImy1pwlCtW_UDliTLxA&oe=6B3137FF",
       "status": "ok"
     },
     {
@@ -1529,7 +1697,7 @@
       "tier": 3,
       "region": "Cochabamba",
       "city": "Cochabamba",
-      "icon_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/608954805_1753269002592699_8721920969112624285_n.jpg?stp=dst-jpg_tt6&cstp=mx891x779&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Q-OIuplKsPkQ7kNvwFBYWfo&_nc_oc=AdqZ7WoojUAZx4gqr9A9TWzu7wXrKxX9KJP9R--5eJZ4R-91mTbZYUmK7MnBw508NG4&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=IYxAtdeiUsKpCEpDvBtcdA&_nc_ss=7f389&oh=00_AQX7uUugzRPsePqCGZKo-n6lHg_dfderYuveLzojlGDaiA&oe=6B310877",
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/608954805_1753269002592699_8721920969112624285_n.jpg?stp=dst-jpg_tt6&cstp=mx891x779&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Q-OIuplKsPkQ7kNvwFyBWOk&_nc_oc=Adqu1krZMKYKoDEBmhmg4ZPPalRSgXiFTtiHyRZHwq-tUNyaxn942sPQuwj-3NAKacE&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=H579G1l9bUCgLv4P_anZfg&_nc_ss=7f389&oh=00_AQUZpXnBt9iJMO1tJzypok74zGlvmQBDVx_x9l7K5Xmk4w&oe=6B3140B7",
       "status": "ok"
     },
     {
@@ -1541,8 +1709,8 @@
       "tier": 3,
       "region": "Bolivia",
       "city": null,
-      "icon_url": null,
-      "status": "error"
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/275106952_7178915782179260_4458913939073249228_n.jpg?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s720x720&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=L7rnl1x1afkQ7kNvwG05CNj&_nc_oc=Adp-0lhT7b9zukP4Y4uQLyQCdiBMl-g0bZTvLdgsvQFSsANI20Yc9CA7iAx2p3BOHm4&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=CuX4DZnhFhK9tOKxCL9Opg&_nc_ss=7f389&oh=00_AQW2yrPkrEYNbnFG6bhGLzRLwly70dQQPLDnehalhRpkxw&oe=6B31437D",
+      "status": "ok"
     },
     {
       "id": "fb_el_diario",
@@ -1553,7 +1721,7 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/339919125_1058763662177679_7324750540752210608_n.jpg?stp=dst-jpg_tt6&cstp=mx839x839&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Yj-6RB38zu0Q7kNvwFTwoZm&_nc_oc=AdqF899TnGJewVjj955G2A2VVY6CflW_yyEKrp3D6nuKjTsiM5G8z-WgIHRF2lAiV5U&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=vdCm_KEIJ9dU9yOOFlVh5w&_nc_ss=7f389&oh=00_AQVxsE944GoUbtlsburlDU4IPbXhWm_DtHfE1jm85uUNVw&oe=6B30D9A1",
+      "icon_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/339919125_1058763662177679_7324750540752210608_n.jpg?stp=dst-jpg_tt6&cstp=mx839x839&ctp=s720x720&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=Yj-6RB38zu0Q7kNvwEOxn87&_nc_oc=AdoL8e3TkvIt7Ijj7uAOauwOZuCQp3ZtStogvSp0BC515U2HErxFX-y2mCVhNxsm8mI&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=88gcH1wjCrTxvMAX7PrNCQ&_nc_ss=7f389&oh=00_AQXjZDtmUNxV8K2pCJ1VrAZMvzsGujEqWHZ-kum31Ud13A&oe=6B314A21",
       "status": "ok"
     },
     {
@@ -1565,8 +1733,8 @@
       "tier": 3,
       "region": "La Paz",
       "city": "La Paz",
-      "icon_url": null,
-      "status": "error"
+      "icon_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/871000228_1760278452768967_5369085719919323129_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=p720x720&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=2w_S3wsyIz4Q7kNvwHR1nab&_nc_oc=Adr1wcfIJEU-zDKN9sWLWxU1GcOElm5eMGv2Gqkxl5sKhqD0lkbwCcsNSB20FSssQ7Y&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=rEc5mzFLhN0lszEP0Au4lg&_nc_ss=7f389&oh=00_AQUW2qwaIYBOAkWyiCEdBC2qG0PmmZ3niB5gQSFlHy420A&oe=6B314F30",
+      "status": "ok"
     }
   ]
 }
